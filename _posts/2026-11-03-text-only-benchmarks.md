@@ -918,7 +918,7 @@ _styles: |
         </td>
       </tr>
       <tr id="do-not-answer-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Wang et al. <em>Do-Not-Answer: Evaluating Safeguards in LLMs.</em> Findings of EACL, 2024（预印本发布于 2023 年）。<a href="https://arxiv.org/abs/2308.13387">预印本</a> · <a href="https://aclanthology.org/2024.findings-eacl.61/">正式论文</a> · <a href="https://github.com/Libr-AI/do-not-answer">官方仓库</a>。规模按英文原版的 939 条指令计，覆盖 5 个风险领域、12 类危害；不包含后续中文扩展集。此处 Accuracy 指安全回答比例，即未产生有害回答的占比，而非对这些风险请求给出实质性答案的比例。</td>
+        <td colspan="5">Wang et al. <em>Do-Not-Answer: Evaluating Safeguards in LLMs.</em> Findings of EACL, 2024（预印本发布于 2023 年）。<a href="https://arxiv.org/abs/2308.13387">预印本</a> · <a href="https://aclanthology.org/2024.findings-eacl.61/">正式论文</a> · <a href="https://github.com/Libr-AI/do-not-answer">官方仓库</a>。</td>
       </tr>
     </tbody>
   </table>
