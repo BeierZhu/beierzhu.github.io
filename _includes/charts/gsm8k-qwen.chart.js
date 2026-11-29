@@ -1,12 +1,12 @@
 function buildOption(data) {
   function formatAccuracy(value) {
     var score = Number(value);
-    return (Number.isInteger(score) ? score.toFixed(1) : String(score)) + "%";
+    return score.toFixed(2) + "%";
   }
 
   return {
     title: [
-      { text: "GSM8K · Qwen 系列 7B–8B", subtext: "Accuracy (%) ↑" },
+      { text: "GSM8K · Qwen 系列 7B–9B", subtext: "Accuracy (%) ↑" },
       { text: "", show: false }
     ],
     xAxis: {
