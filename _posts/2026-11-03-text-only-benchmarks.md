@@ -850,7 +850,7 @@ _styles: |
       </tr>
       <tr id="ifeval-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em> 2023。<a href="https://arxiv.org/abs/2311.07911">论文链接</a> · <a href="https://github.com/google-research/google-research/tree/master/instruction_following_eval">官方仓库</a> · <a href="https://github.com/google-research/google-research/blob/master/instruction_following_eval/data/input_data.jsonl">评测题目</a>。
-<br>评测区分 Prompt 级与 Instruction 级准确率，并提供 strict 与 loose 两种判定方式；此处图表采用 Prompt-level Strict Accuracy，即严格判定下一个 Prompt 中的所有指令均满足才视为正确。样例对应官方数据 key 2637。</td>
+<br>样例对应官方数据 key 2637。</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="writingbench-citation" title="展开或收起引用">WritingBench</button></td>
