@@ -1,6 +1,8 @@
 [
-  { "model": "Qwen1.5-7B", "score": 38.3 },
-  { "model": "Qwen2-7B", "score": 54.7 },
-  { "model": "Qwen2.5-7B", "score": 71.2 },
-  { "model": "Qwen3-8B", "score": 85.0 }
+  { "model": "Qwen1-7B", "score": 35.12 },
+  { "model": "Qwen1.5-7B", "score": 38.63 },
+  { "model": "Qwen2-7B", "score": 52.68 },
+  { "model": "Qwen2.5-7B", "score": 71.72 },
+  { "model": "Qwen3-8B", "score": 83.92 },
+  { "model": "Qwen3.5-9B", "score": 85.95 }
 ]
