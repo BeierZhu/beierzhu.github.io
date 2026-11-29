@@ -290,7 +290,11 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  exclude:
+    - "robots.txt"
+    - "assets/js/search/*.js"
+    # Preserve the chart runtime's bytes for the browser's integrity check.
+    - "assets/js/atta-chart-preview.c6b800258f92.js"
   uglifier_args:
     harmony: true
 
