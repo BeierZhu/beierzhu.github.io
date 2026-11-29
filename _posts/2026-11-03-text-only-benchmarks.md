@@ -543,7 +543,7 @@ _styles: |
         </td>
       </tr>
       <tr id="gsm8k-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Cobbe et al. <em>Training Verifiers to Solve Math Word Problems.</em> 2021。<a href="https://arxiv.org/abs/2110.14168">论文链接</a> · <a href="https://github.com/openai/grade-school-math">官方仓库</a> · <a href="https://github.com/openai/grade-school-math/blob/master/grade_school_math/data/test.jsonl">评测题目</a>。规模采用官方测试划分的 1,319 道题，不含 7,473 道训练题；准确率按最终答案评估。</td>
+        <td colspan="5">Cobbe et al. <em>Training Verifiers to Solve Math Word Problems.</em> 2021。<a href="https://arxiv.org/abs/2110.14168">论文链接</a> · <a href="https://github.com/openai/grade-school-math">官方仓库</a> · <a href="https://github.com/openai/grade-school-math/blob/master/grade_school_math/data/test.jsonl">评测题目</a>。</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="math-citation" title="展开或收起引用">MATH</button></td>
