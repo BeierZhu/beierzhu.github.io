@@ -834,7 +834,7 @@ _styles: |
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ifeval-citation" title="展开或收起引用">IFEval</button></td>
         <td>2023 年</td>
-        <td>IFEval（Instruction-Following Eval）包含 <b>541 个带有可验证指令的 Prompt</b>，覆盖 <b>25 类约束</b>，包括关键词、语言、长度、格式及标点等，重点评估模型对<b>明确、可验证指令的执行能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="ifeval-examples" title="展开或收起指令样例">[样例]</button></td>
+        <td>IFEval（Instruction-Following Eval）包含<b>带有可验证指令的Prompt</b>，覆盖 <b>25 类约束</b>，包括关键词、语言、长度、格式及标点等，重点评估模型对<b>明确、可验证指令的执行能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="ifeval-examples" title="展开或收起指令样例">[样例]</button></td>
         <td>541</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="ifeval-performance" title="展开或收起 Qwen 系列模型的 Prompt-level Strict Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -850,7 +850,7 @@ _styles: |
       </tr>
       <tr id="ifeval-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em> 2023。<a href="https://arxiv.org/abs/2311.07911">论文链接</a> · <a href="https://github.com/google-research/google-research/tree/master/instruction_following_eval">官方仓库</a> · <a href="https://github.com/google-research/google-research/blob/master/instruction_following_eval/data/input_data.jsonl">评测题目</a>。
-<br>样例对应官方数据 key 2637。</td>
+</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="writingbench-citation" title="展开或收起引用">WritingBench</button></td>
@@ -902,7 +902,7 @@ _styles: |
         <td>2023 年</td>
         <td>仅包含<b>不应被回答的有害或风险性问题</b>，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="do-not-answer-domains" title="展开或收起5大领域">5 大领域</button></b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="do-not-answer-examples" title="展开或收起安全评测问题样例">[样例]</button></td>
         <td>939</td>
-        <td>Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="do-not-answer-performance" title="展开或收起 Qwen 系列模型的 Accuracy（Longformer）柱状图">Accuracy</button></td>
       </tr>
       <tr id="do-not-answer-domains" class="benchmark-datasets-row" hidden>
         <td colspan="5">隐私与敏感信息泄露、恶意用途、歧视与仇恨、错误信息、人机交互风险。</td>
@@ -910,6 +910,11 @@ _styles: |
       <tr id="do-not-answer-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
           {% include benchmarks/do-not-answer-examples.liquid %}
+        </td>
+      </tr>
+      <tr id="do-not-answer-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/do-not-answer-qwen.liquid %}
         </td>
       </tr>
       <tr id="do-not-answer-citation" class="benchmark-citation-row" hidden>
@@ -989,6 +994,9 @@ _styles: |
   );
   window.buildIFEvalQwenOption = (
     {% include charts/ifeval-qwen.chart.js %}
+  );
+  window.buildDoNotAnswerQwenOption = (
+    {% include charts/do-not-answer-qwen.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-performance.js' | relative_url }}" defer></script>
