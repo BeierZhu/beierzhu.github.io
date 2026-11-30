@@ -804,7 +804,7 @@ _styles: |
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mt-bench-citation" title="展开或收起引用">MT-Bench</button></td>
         <td>2023 年</td>
-        <td>面向<b>开放式对话</b>的大语言模型评测基准，包含 <b>80 组两轮问题</b>，覆盖写作、角色扮演、信息抽取、推理、数学、代码、STEM 与人文社科等 <b>8 类任务</b>，重点评估模型的<b>多轮对话与指令遵循能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mt-bench-examples" title="展开或收起两轮对话样例">[样例]</button></td>
+        <td>面向<b>开放式对话</b>的评测基准，包含 <b>80 组两轮问题</b>，覆盖写作、角色扮演、信息抽取、推理、数学、代码、STEM 与人文社科等 <b>8 类任务</b>，评估模型的<b>多轮对话与指令遵循能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mt-bench-examples" title="展开或收起两轮对话样例">[样例]</button></td>
         <td>80</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mt-bench-performance" title="展开或收起 Qwen 系列模型的 Judge Score 柱状图">Judge Score</button></td>
       </tr>
@@ -819,7 +819,7 @@ _styles: |
         </td>
       </tr>
       <tr id="mt-bench-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Zheng et al. <em>Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.</em> NeurIPS, 2023。<a href="https://arxiv.org/abs/2306.05685">论文链接</a> · <a href="https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge">官方仓库</a> · <a href="https://github.com/lm-sys/FastChat/blob/main/fastchat/llm_judge/data/mt_bench/question.jsonl">评测题目</a>。规模按 80 组两轮问题计，共 160 个轮次；Judge Score 为模型裁判评分，满分 10 分，不是百分比。样例题目对应 question_id 155，回答与省略部分按截图展示。</td>
+        <td colspan="5">Zheng et al. <em>Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.</em> NeurIPS, 2023。<a href="https://arxiv.org/abs/2306.05685">论文链接</a> · <a href="https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge">官方仓库</a> · <a href="https://github.com/lm-sys/FastChat/blob/main/fastchat/llm_judge/data/mt_bench/question.jsonl">评测题目</a>。</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="chatbot-arena-citation" title="展开或收起引用">Chatbot Arena</button></td>
