@@ -5,8 +5,8 @@ function buildOption(data) {
 
   return {
     title: [
-      { text: "MT-Bench · Qwen 系列 7B", subtext: "Judge Score（满分 10 分）↑" },
-      { text: "", show: false }
+      { text: "MT-Bench · Qwen 系列 7B–9B", subtext: "Judge Score（满分 10 分）↑" },
+      { text: "裁判：deepseekv4pro；六个模型，满分 10 分" }
     ],
     xAxis: {
       type: "category",
@@ -27,7 +27,7 @@ function buildOption(data) {
         if (!params) return "";
         var item = Array.isArray(params) ? params[0] : params;
         if (!item || item.value == null) return "";
-        return item.name + "<br>Judge Score: " + formatScore(item.value) + " / 10";
+        return item.name + "<br>Judge Score: " + formatScore(item.value) + " / 10<br>Judge: deepseekv4pro";
       }
     },
     series: [
