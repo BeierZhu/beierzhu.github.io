@@ -19,13 +19,13 @@ social: true # includes social icons at the bottom of the page
        
 <br/><br/> -->
 <div class="language-content language-block" data-language-content="en">
-<p><b>Experience</b>: I’m Beier Zhu (朱贝尔), currently a Professor at <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a> (USTC). Prior to joining USTC, I was a Research Fellow in the <a href="https://mreallab.github.io/">MReaL Lab</a> at <a href="https://www.ntu.edu.sg/">Nanyang Technological University</a> (NTU), working with <a href="https://personal.ntu.edu.sg/hanwangzhang/">Prof. Hanwang Zhang</a>. I obtained my PhD degree from <a href="https://www.ntu.edu.sg/">NTU</a>, supported by the prestigious <a href="https://aisingapore.org/research/phd-fellowship-programme/">AISG PhD</a> programme. Prior to that, I received my B.E. and M.E. degrees from <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a> in 2016 and 2019, respectively.</p>
+<p><b>Experience</b>: I’m Beier Zhu (朱贝尔), currently a Professor at <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a> (USTC). Prior to joining USTC, I was a Research Fellow in the <a href="https://mreallab.github.io/">MReaL Lab</a> at <a href="https://www.ntu.edu.sg/">Nanyang Technological University</a> (NTU), working with <a href="https://personal.ntu.edu.sg/hanwangzhang/">Prof. Hanwang Zhang</a>. I obtained my PhD degree from <a href="https://www.ntu.edu.sg/">NTU</a>. Prior to that, I received my B.E. and M.E. degrees from <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a> in 2016 and 2019, respectively.</p>
 
 <p><b>Research</b>: My research focuses on <b>foundation models</b>, with particular interests in multimodal reasoning, agentic intelligence, affective intelligence, controllable and efficient diffusion generation, and reliable model adaptation. I am also interested in <b>robust learning and principled optimization</b>, which provide theoretical foundations for improving foundation models.</p>
 </div>
 
 <div class="language-content language-block" data-language-content="zh">
-<p><b>经历</b>：我目前是<a href="https://en.ustc.edu.cn/">中国科学技术大学</a>教授。我曾是<a href="https://mreallab.github.io/">MReaL Lab</a>研究员，就职于<a href="https://www.ntu.edu.sg/">南洋理工大学</a>，并与<a href="https://personal.ntu.edu.sg/hanwangzhang/">张含望教授</a>合作。我在<a href="https://www.ntu.edu.sg/">南洋理工大学</a>获得博士学位，获<a href="https://aisingapore.org/research/phd-fellowship-programme/">AISG PhD</a>项目资助。此前，我于 2016 年和 2019 年分别获得<a href="https://www.tsinghua.edu.cn/en/">清华大学</a>学士和硕士学位。</p>
+<p><b>经历</b>：我目前是<a href="https://en.ustc.edu.cn/">中国科学技术大学</a>教授。我曾是<a href="https://mreallab.github.io/">MReaL Lab</a>研究员，就职于<a href="https://www.ntu.edu.sg/">南洋理工大学</a>，并与<a href="https://personal.ntu.edu.sg/hanwangzhang/">张含望教授</a>合作。我在<a href="https://www.ntu.edu.sg/">南洋理工大学</a>获得博士学位。此前，我于 2016 年和 2019 年分别获得<a href="https://www.tsinghua.edu.cn/en/">清华大学</a>学士和硕士学位。</p>
 
 <p><b>研究方向</b>：我的研究主要集中在<b>大模型</b>，尤其关注多模态推理、智能体智能、情感智能、可控且高效的扩散生成，以及可靠的模型适配。同时，我也研究<b>鲁棒机器学习和优化方法</b>，这些方向为改进基础模型提供理论基础。</p>
 </div>
@@ -34,7 +34,6 @@ social: true # includes social icons at the bottom of the page
 <!-- <div style="height: 1.5em;"></div> -->
 <!-- <div class="hiring-banner"> -->
   <!-- <b> 📢 We're hiring!</b> Positions for PhD and master students are available! Students who are interested are welcome to email beier.zhu@ustc.edu.cn -->
-   <!-- for inquiries, and please attach your CV.  -->
   <!-- <a href="/招生信息/">See 招生信息 →</a> -->
 <!-- </div> -->
 
