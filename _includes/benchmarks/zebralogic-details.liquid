@@ -1,0 +1,29 @@
+Lin et al. <em>ZebraLogic: On the Scaling Limits of LLMs for Logical Reasoning.</em> ICML, 2025.
+<a href="https://proceedings.mlr.press/v267/lin25i.html">论文正式发表页面（PMLR）</a> ·
+<a href="https://arxiv.org/abs/2502.01100">arXiv 论文</a> ·
+<a href="https://huggingface.co/blog/yuchenlin/zebra-logic">数据集与早期介绍</a> ·
+<a href="https://hf.co/spaces/WildEval/ZebraLogic">排行榜</a>。
+
+<p><b>可控的复杂度（Controllable Complexity）：</b>数据集包含 1,000 道逻辑谜题，房屋数量 N 和属性数量 M 均在 2–6 之间，共 25 种网格规模，每种规模包含 40 道题。通过控制房屋数量、属性数量及逻辑约束，构建不同复杂度的推理任务，并从两个维度衡量复杂度：</p>
+<ul>
+  <li><b>Search Space Size：</b>可能的属性分配组合数量，计算为 (N!)<sup>M</sup>。</li>
+  <li><b>Z3 Conflicts：</b>利用 SMT 求解器 Z3 统计求解过程中的冲突次数，衡量实际求解所需的回溯程度。</li>
+</ul>
+
+<p><b>客观的答案验证（Objective Evaluation）：</b>答案唯一，可通过程序化方式验证。</p>
+<ul>
+  <li><b>Puzzle-level Accuracy：</b>只有当整道题所有属性均填写正确时，才算答对。</li>
+  <li><b>Cell-level Accuracy：</b>统计所有网格单元格中填写正确的比例。</li>
+  <li><b>Pass@K：</b>通过多次采样，衡量 K 个候选答案中至少出现一个正确答案的比例。</li>
+</ul>
+
+<p><b>复杂逻辑推理（Non-monotonic Reasoning）：</b>部分题目不能仅依靠线索逐步推导，需要模型进行假设、发现矛盾、撤销假设和回溯（Backtracking），以找到满足全部约束的唯一解。</p>
+
+<p><b>主要发现：</b></p>
+<ul>
+  <li><b>复杂度诅咒（Curse of Complexity）：</b>随着搜索空间和 Z3 冲突次数增加，模型准确率显著下降。即使将模型规模扩大到 Llama-3.1-405B，也难以解决大规模逻辑谜题。</li>
+  <li><b>增加采样的收益有限：</b>Best-of-N 的 Oracle 选择能够显著提高潜在性能，但 Majority Voting 和 Reward Model 等实际选择策略提升有限，甚至 Pass@128 也无法突破复杂度限制。</li>
+  <li><b>增加推理 Token 更有潜力：</b>o1 系列能够随题目复杂度增加隐藏 CoT Token，并结合回溯机制进行推理，相比单纯增加采样次数更有希望解决复杂问题。</li>
+  <li><b>Self-Verification 提升有限：</b>通过多轮自我检查和修正能够带来一定收益，但整体提升幅度较小。</li>
+</ul>
+<p>论文中 o1-full 的整体 Puzzle-level Accuracy 达到 81.0%，DeepSeek-R1 达到 78.7%；但在 X-Large 题目上，两者准确率分别下降至 42.5% 和 28.5%。</p>

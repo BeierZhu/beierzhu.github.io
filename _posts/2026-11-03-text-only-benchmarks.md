@@ -261,6 +261,35 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="zebralogic-citation" title="展开或收起引用与详细信息">ZebraLogic</button>
+        </td>
+        <td>2025 年</td>
+        <td>以逻辑网格谜题（Zebra Puzzles）为核心，将人物、属性及其关系建模为约束满足问题（CSP），要求根据自然语言线索推导唯一的属性分配结果。<b>题目复杂度可控、答案唯一且可程序化验证</b>，重点考察多步逻辑演绎与回溯能力，以及模型规模和推理时计算量的影响。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="zebralogic-examples" title="展开或收起 ZebraLogic 样例">[样例]</button></td>
+        <td>1,000</td>
+        <td>Puzzle-level Accuracy / Cell-level Accuracy / Pass@K</td>
+      </tr>
+      <tr id="zebralogic-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/zebralogic-details.liquid %}
+        </td>
+      </tr>
+      <tr id="zebralogic-examples" class="benchmark-examples-row" hidden>
+        <td colspan="5">
+          <p><b>Question:</b> There are 3 houses, numbered 1 to 3 from left to right. Each house is occupied by a different person, with a unique favorite drink and hobby.</p>
+          <p><b>Clues:</b></p>
+          <ol>
+            <li>Arnold is not in the first house.</li>
+            <li>The person who likes milk is Eric.</li>
+            <li>The photography enthusiast is not in the first house.</li>
+            <li>The person who loves cooking is directly left of the person who likes milk.</li>
+            <li>The one who only drinks water is Arnold.</li>
+            <li>The person who likes milk is not in the second house.</li>
+          </ol>
+          <p><b>Task:</b> Determine the name, favorite drink, and hobby of each person in the three houses.</p>
+        </td>
+      </tr>
+      <tr class="benchmark-data-row">
+        <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="livebench-citation" title="展开或收起引用">LiveBench</button>
         </td>
         <td>2024 年</td>
