@@ -31,15 +31,15 @@ _styles: |
   <table aria-label="自动语音识别基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 51%">
+      <col style="width: 7%">
+      <col style="width: 54%">
       <col style="width: 15%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -48,7 +48,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="librispeech-citation" title="展开或收起引用">LibriSpeech</button></td>
-        <td>2015 年</td>
+        <td>2015</td>
         <td> 英语 ASR 基准，基于公共领域有声书构建，提供高质量的音频与文本转录对齐数据，并通过 Clean 和 Other 子集评估不同难度下的语音识别性能。</td>
         <td>音频：约 1K 小时<br> 说话人：2,484</td>
         <td>WER</td>
@@ -66,7 +66,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aishell1-citation" title="展开或收起引用">AISHELL-1</button></td>
-        <td>2017 年</td>
+        <td>2017</td>
         <td>中文普通话 ASR 基准，包含不同性别、年龄和地域口音的语音数据，提供人工转录文本及发音词典。</td>
         <td>语音：约 170 小时 <br>说话人：400</td>
         <td>CER</td>
@@ -83,7 +83,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aishell2-citation" title="展开或收起引用">AISHELL-2</button></td>
-        <td>2018 年</td>
+        <td>2018</td>
         <td>AISHELL-1 的大规模扩展，面向工业级中文普通话语音识别应用。</td>
         <td>语音：约 1K 小时 <br>说话人：1,991</td>
         <td>CER</td>
@@ -108,15 +108,15 @@ _styles: |
   <table aria-label="基础音频感知基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 51%">
+      <col style="width: 7%">
+      <col style="width: 54%">
       <col style="width: 15%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -125,7 +125,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="deaftest-citation" title="展开或收起引用">DeafTest</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>评估底层声学属性的感知能力，包含声音计数、响度比较、音高比较和时长比较四类任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="deaftest-examples" title="展开或收起 DeafTest 样例">[样例]</button></td>
         <td>问题：400<br>任务：4 类</td>
         <td>Accuracy</td>
@@ -160,15 +160,15 @@ _styles: |
   <table aria-label="音频理解与推理基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 51%">
+      <col style="width: 7%">
+      <col style="width: 54%">
       <col style="width: 15%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -177,7 +177,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmau-citation" title="展开或收起引用与详细信息">MMAU</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>大规模多任务音频理解与推理基准，覆盖语音、环境声音和音乐三个领域，设计信息提取与复杂推理任务，评估模型的细粒度音频感知、知识检索及多步推理能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmau-examples" title="展开或收起 MMAU 样例">[样例]</button></td>
         <td>音频片段：10K<br>任务类型：27<br>平均时长：10.14 秒</td>
         <td>Micro-averaged Accuracy</td>
@@ -214,15 +214,15 @@ _styles: |
   <table aria-label="通用全模态理解与推理基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 51%">
+      <col style="width: 7%">
+      <col style="width: 54%">
       <col style="width: 15%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -231,7 +231,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="omnibench-citation" title="展开或收起引用">OmniBench</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>面向图像、音频和文本三模态联合理解与推理的基准，强调视觉与听觉信息的互补性，涵盖时空实体理解、因果推理和抽象概念理解。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="omnibench-examples" title="展开或收起 OmniBench 样例">[样例]</button></td>
         <td>问答对：1,142<br>平均音频：9.22 秒<br>最长：30 秒</td>
         <td>Accuracy</td>
@@ -256,7 +256,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="av-odyssey-citation" title="展开或收起引用与详细信息">AV-Odyssey Bench</button></td>
-        <td>2024  </td>
+        <td>2024</td>
         <td>相比 OmniBench，扩展了音频属性、应用领域和任务类型，支持文本、图像、视频与音频交错输入。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="av-odyssey-examples" title="展开或收起 AV-Odyssey Bench 样例">[样例]</button></td>
         <td>问题：4,555<br>平均时长：16 秒</td>
         <td>Accuracy</td>
@@ -304,15 +304,15 @@ _styles: |
   <table aria-label="全模态情感理解基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 51%">
+      <col style="width: 7%">
+      <col style="width: 54%">
       <col style="width: 15%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -321,7 +321,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="dfew-citation" title="展开或收起引用">DFEW</button></td>
-        <td>2020 年</td>
+        <td>2020</td>
         <td>面向真实场景的<b>面部表情识别</b>基准，涵盖复杂光照、面部遮挡和姿态变化等干扰；原始视频音轨可用于扩展音视频情绪识别。</td>
         <td>视频片段：16,372 <br>平均时长：3.42 秒</td>
         <td>UAR / WAR</td>
@@ -337,7 +337,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mer2023-citation" title="展开或收起引用">MER 2023</button></td>
-        <td>2023 年</td>
+        <td>2023</td>
         <td>包含三个评测赛道：MER-MULTI 联合预测离散情绪类别与连续情绪效价；MER-NOISE 评估噪声干扰下的模态鲁棒性；MER-SEMI 利用未标注视频进行半监督情绪识别。</td>
         <td>视频片段：78.2K<br>平均时长：3.3 秒</td>
         <td>Weighted F1 / Combined Score</td>
@@ -358,7 +358,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mer2024-citation" title="展开或收起引用">MER 2024</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>包含三个评测赛道：MER-SEMI 利用大规模未标注视频进行半监督情绪识别；MER-NOISE 评估音频噪声和图像模糊干扰下的情绪识别鲁棒性；MER-OV 引入开放词汇情绪识别，允许模型自由生成情绪标签。</td>
         <td>视频片段：120.6K<br>MER-OV：332<br>时长：2–16 秒</td>
         <td>WAF / Set-level Accuracy </td>
@@ -379,7 +379,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="emer-citation" title="展开或收起引用">EMER</button></td>
-        <td>2023 年</td>
+        <td>2023</td>
         <td>基于 MER 2023 的中文影视片段构建可解释多模态情绪识别任务，要求模型结合视觉、音频和文本线索生成情绪解释，并识别开放词汇情绪标签。</td>
         <td>视频片段：332<br>平均时长：3.78 秒</td>
         <td>Accuracy / Recall / Avg</td>
@@ -395,7 +395,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ov-merd-citation" title="展开或收起引用">OV-MERD</button></td>
-        <td>2025 年</td>
+        <td>2025</td>
         <td>开放词汇多模态情绪识别数据集，与 EMER 和 MER 2024 的 MER-OV 使用相同的 332 个视频样本。以集合级 F1 作为主要指标，并提供基于 Emotion Wheel 的语义归并方法，降低对 GPT API 的依赖。</td>
         <td>视频片段：332<br>情绪类别：236<br>时长主要为 1–4 秒</td>
         <td>Set-level Precision / Recall / F1</td>

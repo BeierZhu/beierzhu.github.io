@@ -67,15 +67,15 @@ _styles: |
   <table aria-label="综合视觉理解基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 54%">
+      <col style="width: 7%">
+      <col style="width: 57%">
       <col style="width: 12%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -84,7 +84,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mme-citation" title="展开或收起引用">MME</button></td>
-        <td>2023 年</td>
+        <td>2023</td>
         <td>包含<b>感知和认知</b>两大维度、共 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mme-subtasks" title="展开或收起14项子任务">14 项子任务</button>。所有题目均采用 <b>Yes/No 二分类</b>形式，每张图像对应一正一负两道问题，最终以汇总分数 <b>Score</b> 衡量模型表现。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mme-examples" title="展开或收起MME文字样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：1.2K<br>问题：2.4K</td>
         <td class="benchmark-metric-cell">Score</td>
@@ -154,7 +154,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmbench-citation" title="展开或收起引用">MMBench</button></td>
-        <td>2023 年</td>
+        <td>2023</td>
         <td>包含<b>感知和推理</b>两大维度，<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmbench-dimensions" title="展开或收起20个评测维度">20 个评测维度</button>，涵盖图像场景理解、物体定位、属性识别、空间关系与逻辑推理。采用人工构建的多项选择题，提供中英文两个版本。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmbench-examples" title="展开或收起MMBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：3.2K<br>问题：3.2K</td>
         <td class="benchmark-metric-cell">CircularEval Accuracy</td>
@@ -213,7 +213,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmt-bench-citation" title="展开或收起引用与详细信息">MMT-Bench</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>面向多任务视觉理解的综合评测基准，覆盖视觉识别、目标定位、OCR、计数、视觉推理、时序理解、3D 感知、GUI 导航及具身智能等 14 类能力。</td>
         <td class="benchmark-count-cell">问题：31.3K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -228,7 +228,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="realworldqa-citation" title="展开或收起引用">RealWorldQA</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>评估对真实物理环境的<b>空间理解能力</b>，涵盖物体相对位置、距离判断、方向识别、物体大小比较及道路场景理解等。数据包含<b>车辆拍摄</b>的匿名化图像及其他真实场景图像。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="realworldqa-examples" title="展开或收起RealWorldQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：0.8K<br>问题：0.8K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -247,7 +247,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="seed-bench-citation" title="展开或收起引用">SEED-Bench</button></td>
-        <td>2023 年</td>
+        <td>2023</td>
         <td> 包含<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="seed-bench-dimensions" title="展开或收起12个评测维度">12 个评测维度</button>。采用人工验证的<b>四选一选择题</b>，评估模型的视觉感知、空间推理与时序理解能力。相比MME，SEED-Bench 样本数量更多，覆盖范围更广。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="seed-bench-examples" title="展开或收起SEED-Bench样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：19K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -297,7 +297,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="scienceqa-citation" title="展开或收起引用">ScienceQA</button></td>
-        <td>2022 年</td>
+        <td>2022</td>
         <td>面向小学至高中科学教育的多模态问答基准，采用多项选择题，覆盖自然科学、社会科学和语言科学，还提供背景知识和答案解释。</td>
         <td class="benchmark-count-cell">图像：7.8K<br>问题：21.2K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -312,7 +312,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmstar-citation" title="展开或收起引用">MMStar</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>从现有多模态基准收集候选样本，减少无需图像即可作答的问题及训练数据泄漏。包含<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmstar-dimensions" title="展开或收起6大核心能力与18个细分维度">6 大核心能力与 18 个细分维度</button>。</td>
         <td class="benchmark-count-cell">样本：1.5K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -345,7 +345,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="muirbench-citation" title="展开或收起引用">MuirBench</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td><b>多图像</b>理解基准，涵盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="muirbench-tasks" title="展开或收起12类任务">12 类任务</button>和 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="muirbench-relations" title="展开或收起10种图像关系">10 种图像关系</button>，评估模型对多张图像的联合感知、比较与推理能力。通过可回答与不可回答问题配对，检验推理鲁棒性与拒答能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="muirbench-examples" title="展开或收起MuirBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：11.3K<br>问题：2.6K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -395,7 +395,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="blink-citation" title="展开或收起引用">BLINK</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>基础视觉感知评测基准，聚焦无需人类专业知识、仅需“瞟一眼”（blink）便能完成的任务。涵盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="blink-tasks" title="展开或收起14项视觉感知任务">14 项视觉感知任务</button>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="blink-examples" title="展开或收起BLINK样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：7.4K<br>问题：3.8K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -442,7 +442,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="simplevqa-citation" title="展开或收起引用">SimpleVQA</button></td>
-        <td>2025 年</td>
+        <td>2025</td>
         <td>视觉事实性评测基准，涵盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="simplevqa-tasks" title="展开或收起9类任务">9 类任务</button>和 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="simplevqa-domains" title="展开或收起9个知识领域">9 个知识领域</button>。采用开放式<b>简短问答</b>，要求模型结合视觉识别与内化知识回答客观事实问题。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="simplevqa-examples" title="展开或收起SimpleVQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">问答：2,025<br>中文：1,012<br>英文：1,013</td>
         <td class="benchmark-metric-cell">Correct / F-score</td>
@@ -503,15 +503,15 @@ _styles: |
   <table aria-label="视觉幻觉与可靠性基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 54%">
+      <col style="width: 7%">
+      <col style="width: 57%">
       <col style="width: 12%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -520,7 +520,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hallusionbench-citation" title="展开或收起引用与详细信息">Hallusion<wbr>Bench</button></td>
-        <td>2023 年</td>
+        <td>2023</td>
         <td>视觉幻觉诊断基准，包含 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务及9个子类别">2 类任务、9 个子类别</button>。通过对比原始图像、人工修改图像及无图像输入，分析模型是否依赖语言先验、忽略视觉证据。问题为 Yes/No 二分类。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：346<br>问题：1,129<br>对照组：455</td>
         <td class="benchmark-metric-cell">aAcc / fAcc / qAcc</td>
@@ -574,15 +574,15 @@ _styles: |
   <table aria-label="多学科知识基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 54%">
+      <col style="width: 7%">
+      <col style="width: 57%">
       <col style="width: 12%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -591,7 +591,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmmu-citation" title="展开或收起引用">MMMU</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>面向<b>专家级多模态理解与推理</b>的综合基准，收集大学考试、测验和教材中的多模态问题，覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmmu-disciplines" title="展开或收起6大学科及30个专业">6 大学科</button>、30 个专业和 183 个子领域。包含图表、示意图、地图、化学结构、乐谱、医学影像等 <b>30 种异构图像类型</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmmu-examples" title="展开或收起MMMU样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：11.5K</td>
         <td class="benchmark-metric-cell">Micro-averaged Accuracy</td>
@@ -633,7 +633,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmmu-pro-citation" title="展开或收起引用">MMMU-Pro</button></td>
-        <td>2025 年</td>
+        <td>2025</td>
         <td>在 MMMU 基础上<b>过滤可仅凭文本解答的问题</b>，将<b>选项从 4 个扩充至 10 个</b>，并引入 <b>Vision-only</b> 输入：把问题和选项嵌入截图或照片，要求模型依据视觉内容与专业知识推理。</td>
         <td class="benchmark-count-cell">图像：1.73K<br>问题：1.73K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -658,15 +658,15 @@ _styles: |
   <table aria-label="数据能力基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 54%">
+      <col style="width: 7%">
+      <col style="width: 57%">
       <col style="width: 12%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -675,7 +675,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mathvista-citation" title="展开或收起引用">MathVista</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>强调<b>视觉上下文的多样性</b>，涵盖几何图形、函数图像、统计图表、自然图像和抽象场景等。包含<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mathvista-tasks" title="展开或收起五类主要任务">五类主要任务</button>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mathvista-examples" title="展开或收起MathVista样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：5.5K<br>问题：6.1K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -715,7 +715,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="math-vision-citation" title="展开或收起引用">MATH-Vision</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>基于<b>真实数学竞赛题</b>的视觉数学推理基准，覆盖<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="math-vision-subjects" title="展开或收起16个数学领域">16 个数学领域</button>和 5 个难度等级。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="math-vision-examples" title="展开或收起MATH-Vision样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：3.0K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -766,7 +766,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mathverse-citation" title="展开或收起引用">MathVerse</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>与 MATH-Vision 的竞赛题不同，MathVerse 聚焦高中数学的<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mathverse-subjects" title="展开或收起三大数学领域及12个子领域">三大领域</button>，排除微积分、图论等大学知识。其特点是为每道题构建<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mathverse-versions" title="展开或收起六种不同的配置">六种问题</button>，通过逐步减少文本冗余、增加图像信息，考察模型是否真正理解数学图形，而非依赖文本完成推理。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mathverse-examples" title="展开或收起MathVerse样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：2.4K<br>问题：15.7K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -815,7 +815,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="we-math-citation" title="展开或收起引用与评测说明">We-Math</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>面向视觉数学推理的<b>知识驱动</b>评测基准。将多步数学题拆解为单步子题。联合评估原题与子题的正确性，将表现划分为<b>知识不足、泛化不足、完全掌握和机械记忆</b>，区分基础知识缺失、知识组合困难及复杂题答对但子题答错等现象，而非仅关注最终答案正确率。</td>
         <td class="benchmark-count-cell">图像：6.3K<br>问题：6.5K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -842,15 +842,15 @@ _styles: |
   <table aria-label="文本、图表与示意图理解基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 54%">
+      <col style="width: 7%">
+      <col style="width: 57%">
       <col style="width: 12%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -859,7 +859,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ai2d-citation" title="展开或收起引用">AI2D</button></td>
-        <td>2016 年</td>
+        <td>2016</td>
         <td>小学科学示意图的视觉问答基准，<b>采用四选一选择题</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="ai2d-examples" title="展开或收起AI2D样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：5.0K<br>问题：15K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -881,7 +881,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="textvqa-citation" title="展开或收起引用">TextVQA</button></td>
-        <td>2019 年</td>
+        <td>2019</td>
         <td>自然场景中包含文字的图像问答基准，<b>回答开放式问题</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="textvqa-examples" title="展开或收起TextVQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：3.3K<br>问题：5.7K</td>
         <td class="benchmark-metric-cell">VQA Accuracy</td>
@@ -903,7 +903,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mtvqa-citation" title="展开或收起引用">MTVQA</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td><b>多语言</b>视觉问答基准，涵盖文档和自然场景中的<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mtvqa-image-types" title="展开或收起文本密集型图像类型">文本密集型图像</button>，覆盖<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mtvqa-languages" title="展开或收起9种语言">9 种语言</button>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mtvqa-examples" title="展开或收起MTVQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：2.1K<br>问题：6.8K</td>
         <td class="benchmark-metric-cell">Accuracy / ANLS</td>
@@ -950,7 +950,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ocr-vqa-citation" title="展开或收起引用">OCR-VQA</button></td>
-        <td>2019 年</td>
+        <td>2019</td>
         <td>书籍封面的<b>文字驱动视觉问答</b>基准，<b>回答开放式问题</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="ocr-vqa-examples" title="展开或收起OCR-VQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：21K<br>问题：100K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -974,7 +974,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ocrbench-citation" title="展开或收起引用">OCRBench</button></td>
-        <td>2023 年</td>
+        <td>2023</td>
         <td>综合 OCR 评测基准，涵盖 5 大任务：文字识别、场景文字问答、文档问答、关键信息抽取和手写数学公式识别。</td>
         <td class="benchmark-count-cell">样本：1.0K</td>
         <td class="benchmark-metric-cell">Score（满分 1,000）</td>
@@ -991,7 +991,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="docvqa-citation" title="展开或收起引用">DocVQA</button></td>
-        <td>2021 年</td>
+        <td>2021</td>
         <td>真实文档图像的<b>文档视觉问答</b>基准，图像来自<b>工业文献档案库</b>，覆盖<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="docvqa-industries" title="展开或收起5个行业">5 个行业</button>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="docvqa-examples" title="展开或收起DocVQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：1.3K<br>问题：5.2K</td>
         <td class="benchmark-metric-cell">ANLS / Accuracy</td>
@@ -1026,7 +1026,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="chartqa-citation" title="展开或收起引用">ChartQA</button></td>
-        <td>2022 年</td>
+        <td>2022</td>
         <td>真实世界图表的视觉问答基准，<b>回答开放式问题</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="chartqa-examples" title="展开或收起ChartQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：1.6K<br>问题：2.5K</td>
         <td class="benchmark-metric-cell">Relaxed Accuracy</td>
@@ -1050,7 +1050,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="charxiv-citation" title="展开或收起引用">CharXiv</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>针对 ChartQA 等现有图表基准图表来源有限、视觉多样性不足的问题，从 arXiv 科研论文中收集真实复杂图表，构建 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="charxiv-tasks" title="展开或收起两类任务">描述和推理</button>两类任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="charxiv-examples" title="展开或收起CharXiv样例">[样例]</button></td>
         <td class="benchmark-count-cell">图表：2.3K<br>问题：11.6K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -1094,7 +1094,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="infographic-vqa-citation" title="展开或收起引用">InfoVQA</button></td>
-        <td>2022 年</td>
+        <td>2022</td>
         <td>面向<b>信息图（Infographics）</b>的视觉问答基准，输入包含文本、图表、表格、地图等视觉元素的信息图像。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="infographic-vqa-examples" title="展开或收起InfoVQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：0.6K<br>问题：3.3K</td>
         <td class="benchmark-metric-cell">ANLS / Accuracy</td>
@@ -1123,15 +1123,15 @@ _styles: |
   <table aria-label="高分辨率视觉理解基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 54%">
+      <col style="width: 7%">
+      <col style="width: 57%">
       <col style="width: 12%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -1140,7 +1140,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mme-realworld-citation" title="展开或收起引用">MME-RealWorld</button></td>
-        <td>2025 年</td>
+        <td>2025</td>
         <td>面向真实世界复杂场景的<b>高分辨率多模态理解</b>基准，重点考察细粒度视觉感知与复杂场景推理，覆盖<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mme-realworld-domains" title="展开或收起5大领域与评测任务">5 大领域与 43 个子任务</button>。图像平均分辨率约为 <b>2000×1500（接近 2K）</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mme-realworld-examples" title="展开或收起MME-RealWorld样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：13.4K<br>问题：29.4K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -1178,7 +1178,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="vstar-bench-citation" title="展开或收起引用">V* Bench</button></td>
-        <td>2024 年</td>
+        <td>2024</td>
         <td>面向约 2K 高分辨率图像的<b>细粒度视觉搜索与定位</b>基准，包含属性识别和空间关系推理两类任务，要求定位目标并识别其属性或与其他物体的相对位置。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="vstar-bench-examples" title="展开或收起 V* Bench 样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：0.2K<br>问题：0.2K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -1199,7 +1199,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hr-bench-citation" title="展开或收起引用">HR-Bench</button></td>
-        <td>2025 年</td>
+        <td>2025</td>
         <td>评估多模态大模型在<b>超高分辨率图像</b>中的细粒度感知能力，提供 4K 和 8K 设置，包含单实例细粒度感知（FSP）与跨实例细粒度感知（FCP）。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hr-bench-examples" title="展开或收起 HR-Bench 样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：0.2K<br>问题：0.2K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -1229,15 +1229,15 @@ _styles: |
   <table aria-label="传统视觉问答与图像描述生成基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 54%">
+      <col style="width: 7%">
+      <col style="width: 57%">
       <col style="width: 12%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -1246,7 +1246,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="vqav2-citation" title="展开或收起引用">VQAv2</button></td>
-        <td>2017 年</td>
+        <td>2017</td>
         <td>通用开放式视觉问答基准，给定图像和自然语言问题，要求模型结合视觉信息、语言理解与常识知识生成答案。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="vqav2-examples" title="展开或收起VQAv2样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：81K<br>问题：448K</td>
         <td class="benchmark-metric-cell">VQA Accuracy</td>
@@ -1268,7 +1268,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="vizwiz-citation" title="展开或收起引用">VizWiz</button></td>
-        <td>2018 年</td>
+        <td>2018</td>
         <td>面向视障人士的真实场景视觉问答基准，由视障用户使用手机拍摄图片并口述问题。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="vizwiz-examples" title="展开或收起VizWiz样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：31K</td>
         <td class="benchmark-metric-cell">VQA Accuracy 等 </td>
@@ -1288,7 +1288,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gqa-citation" title="展开或收起引用">GQA</button></td>
-        <td>2019 年</td>
+        <td>2019</td>
         <td>基于 Visual Genome 场景图自动生成的<b>组合式视觉问答</b>数据集，通过遍历物体、属性及关系构造多样化问题。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="gqa-examples" title="展开或收起GQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：113K<br>问题：23M</td>
         <td class="benchmark-metric-cell">Accuracy </td>
@@ -1308,7 +1308,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="okvqa-citation" title="展开或收起引用">OK-VQA</button></td>
-        <td>2019 年</td>
+        <td>2019</td>
         <td>面向<b>外部知识(Outside Knowledge VQA)</b>的视觉问答基准，要求模型结合图像内容与外部世界知识回答问题。涵盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="okvqa-categories" title="展开或收起10类知识领域">10 类知识领域</button>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="okvqa-examples" title="展开或收起OK-VQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：14K<br>问题：14K</td>
         <td class="benchmark-metric-cell">VQA Accuracy</td>
@@ -1354,7 +1354,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="flickr30k-citation" title="展开或收起引用">Flickr30K</button></td>
-        <td>2014 年</td>
+        <td>2014</td>
         <td>经典<b>图像描述生成（Image Captioning）</b>基准，包含日常生活、人物活动和自然场景等图像。每张图像由 5 名不同标注者独立撰写英文描述。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="flickr30k-examples" title="展开或收起Flickr30K样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：32K<br>描述：159K</td>
         <td class="benchmark-metric-cell"> CIDEr等</td>
@@ -1383,15 +1383,15 @@ _styles: |
   <table aria-label="视觉定位与计数基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 54%">
+      <col style="width: 7%">
+      <col style="width: 57%">
       <col style="width: 12%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -1400,7 +1400,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="countbench-citation" title="展开或收起引用">CountBench</button></td>
-        <td>2023 年</td>
+        <td>2023</td>
         <td>面向真实场景图像的<b>物体计数</b>基准，评估模型根据文本描述判断图像中指定类别的物体数量，数量范围为 2–10。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="countbench-examples" title="展开或收起 CountBench 样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：0.5K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
@@ -1421,7 +1421,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="tallyqa-citation" title="展开或收起引用">TallyQA</button></td>
-        <td>2018 年</td>
+        <td>2018</td>
         <td>面向真实场景图像的<b>视觉计数问答</b>基准，区分简单计数和复杂计数：简单计数考察物体检测与数量统计；复杂计数还需结合物体属性、动作或空间关系筛选目标，例如统计正在吃东西的狗或坐着的长颈鹿。答案数量范围为 0–15。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="tallyqa-examples" title="展开或收起 TallyQA 样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：287.9K</td>
         <td class="benchmark-metric-cell">Accuracy / RMSE</td>
@@ -1444,7 +1444,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="refcoco-citation" title="展开或收起引用">RefCOCO</button></td>
-        <td>2016 年</td>
+        <td>2016</td>
         <td>基于 MS COCO 的<b>视觉指代表达理解</b>基准，给定图像和自然语言描述，要求定位对应的目标物体；允许使用空间位置描述。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="refcoco-examples" title="展开或收起RefCOCO样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：20K<br>描述：142K</td>
         <td class="benchmark-metric-cell">Acc@0.5</td>
@@ -1467,7 +1467,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="refcocoplus-citation" title="展开或收起引用">RefCOCO+</button></td>
-        <td>2016 年</td>
+        <td>2016</td>
         <td>在 RefCOCO 基础上禁止使用 left、right 等<b>绝对位置词</b>，要求模型更多依赖物体外观属性进行目标定位。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="refcocoplus-examples" title="展开或收起RefCOCO+样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：20K<br>描述：142K</td>
         <td class="benchmark-metric-cell">Acc@0.5</td>
@@ -1488,7 +1488,7 @@ _styles: |
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="refcocog-citation" title="展开或收起引用">RefCOCOg</button></td>
-        <td>2016 年</td>
+        <td>2016</td>
         <td>基于 MS COCO 的视觉指代表达理解基准，采用非交互式众包标注，表达通常更长、更复杂，强调<b>细粒度语义理解</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="refcocog-examples" title="展开或收起RefCOCOg样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：26K<br>描述：95K</td>
         <td class="benchmark-metric-cell">Acc@0.5</td>
@@ -1518,15 +1518,15 @@ _styles: |
   <table aria-label="多模态指令遵循基准">
     <colgroup>
       <col style="width: 12%">
-      <col style="width: 10%">
-      <col style="width: 54%">
+      <col style="width: 7%">
+      <col style="width: 57%">
       <col style="width: 12%">
       <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布时间</th>
+        <th scope="col">发布年</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -1535,7 +1535,7 @@ _styles: |
     <tbody>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mia-bench-citation" title="展开或收起引用与详细信息">MIA-Bench</button></td>
-        <td>2025 年</td>
+        <td>2025</td>
         <td>MIA（<b>Multimodal Instruction Adherence</b>，多模态指令遵循）基准，重点考察模型理解图像时精确执行多层次组合指令的能力，涵盖描述内容、文本长度、提及要求、文体、语法、数学、视角和 OCR 等 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mia-bench-categories" title="展开或收起8类子指令">8 类子指令</button>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mia-bench-examples" title="展开或收起MIA-Bench样例指令">[样例]</button></td>
         <td class="benchmark-count-cell">图像-Prompt 对：400</td>
         <td class="benchmark-metric-cell">Meta-Avg（0–100）</td>
