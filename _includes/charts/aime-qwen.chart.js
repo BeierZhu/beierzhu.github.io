@@ -1,19 +1,19 @@
 function buildOption(data) {
   function formatScore(value) {
-    var score = Number(value);
-    return (Number.isInteger(score) ? score.toFixed(1) : String(score)) + "%";
+    return Number(value).toFixed(2) + "%";
   }
 
   return {
     title: [
-      { text: "AIME · Qwen3-8B", subtext: "得分（%）↑" },
-      { text: "", show: false }
+      { text: "AIME · Qwen 系列 7B–9B", subtext: "AVG@64（%）↑" },
+      { text: "AIME 2024 与 AIME 2025 分别展示，不合并平均；单位：%" }
     ],
+    legend: { data: ["AIME 2024", "AIME 2025"] },
     xAxis: {
       type: "category",
-      data: data.map(function (row) { return row.model; }),
+      data: data.filter(function (row) { return row.year === 2024; }).map(function (row) { return row.model.split(" · ")[0]; }),
       axisLabel: {
-        formatter: function (name) { return name.replace(" · ", "\n"); }
+        formatter: function (name) { return name.replace(/^Qwen-?/, "Qwen\n"); }
       }
     },
     yAxis: {
@@ -26,19 +26,20 @@ function buildOption(data) {
       trigger: "axis",
       formatter: function (params) {
         if (!params) return "";
-        var item = Array.isArray(params) ? params[0] : params;
-        if (!item || item.value == null) return "";
-        return item.name + "<br>得分: " + formatScore(item.value);
+        var items = Array.isArray(params) ? params : [params];
+        return items.filter(function (item) { return item && item.value != null; }).map(function (item) {
+          return item.name + " · " + item.seriesName + "<br>AVG@64: " + formatScore(item.value);
+        }).join("<br>");
       }
     },
-    series: [
-      {
-        name: "得分",
+    series: [2024, 2025].map(function (year, index) {
+      return {
+        name: "AIME " + year,
         type: "bar",
-        data: data.map(function (row) { return row.score; }),
-        itemStyle: { color: "#61A9BD" },
+        data: data.filter(function (row) { return row.year === year; }).map(function (row) { return row.score; }),
+        itemStyle: { color: ["#61A9BD", "#CED14E"][index] },
         label: { show: true, position: "top", formatter: function (params) { return formatScore(params.value); } }
-      }
-    ]
+      };
+    })
   };
 }

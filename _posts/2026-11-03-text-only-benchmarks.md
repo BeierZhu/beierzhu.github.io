@@ -266,7 +266,7 @@ _styles: |
         <td>2025 年</td>
         <td>以逻辑网格谜题（Zebra Puzzles）为核心，将人物、属性及其关系建模为约束满足问题（CSP），要求根据自然语言线索推导唯一的属性分配结果。<b>题目复杂度可控、答案唯一且可程序化验证</b>，重点考察多步逻辑演绎与回溯能力，以及模型规模和推理时计算量的影响。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="zebralogic-examples" title="展开或收起 ZebraLogic 样例">[样例]</button></td>
         <td>1,000</td>
-        <td>Puzzle-level Accuracy / Cell-level Accuracy / Pass@K</td>
+        <td>Accuracy </td>
       </tr>
       <tr id="zebralogic-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -599,7 +599,7 @@ _styles: |
         <td>2024 年<br>2025 年</td>
         <td>AIME（American Invitational Mathematics Examination，美国数学邀请赛）是<b>高中竞赛数学评测</b>，题目涉及代数、几何、数论与组合等领域，答案为 <b>0–999 的整数</b>，主要评估模型的<b>高难度数学推理能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="aime-examples" title="展开或收起 AIME 真题样例">[样例]</button></td>
         <td>30 / 年</td>
-        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aime-performance" title="展开或收起 Qwen3-8B 在 AIME 2024 与 AIME 2025 的得分柱状图">Accuracy</button></td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aime-performance" title="展开或收起六个 Qwen 模型在 AIME 2024 与 AIME 2025 的 AVG@64 柱状图">AVG@64</button></td>
       </tr>
       <tr id="aime-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
@@ -612,7 +612,7 @@ _styles: |
         </td>
       </tr>
       <tr id="aime-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5"><em>American Invitational Mathematics Examination (AIME).</em> <a href="https://maa.org/student-programs/amc/american-invitational-mathematics-examination-aime/">MAA 官方介绍</a> · <a href="https://huggingface.co/datasets/HuggingFaceH4/aime_2024">AIME 2024 公开题集</a> · <a href="https://huggingface.co/datasets/math-ai/aime25">AIME 2025 公开题集</a>。年份指本条采用的试题版本，而非赛事创办时间；每年合并 AIME I 与 AIME II 各 15 道题，共 30 道题。准确率按最终整数答案评估；图表分别保留两届成绩，不合并平均，也不额外指定采样次数或推理设置。</td>
+        <td colspan="5"><em>American Invitational Mathematics Examination (AIME).</em> <a href="https://maa.org/student-programs/amc/american-invitational-mathematics-examination-aime/">MAA 官方介绍</a> · <a href="https://huggingface.co/datasets/HuggingFaceH4/aime_2024">AIME 2024 公开题集</a> · <a href="https://huggingface.co/datasets/math-ai/aime25">AIME 2025 公开题集</a>。年份指本条采用的试题版本，而非赛事创办时间；每年合并 AIME I 与 AIME II 各 15 道题，共 30 道题。准确率按最终整数答案评估；图表采用 AVG@64，分别展示两届成绩，不合并平均。</td>
       </tr>
     </tbody>
   </table>
