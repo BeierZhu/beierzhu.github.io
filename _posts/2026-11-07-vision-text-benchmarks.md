@@ -1580,7 +1580,7 @@ _styles: |
 </div>
 
 <br>
-## 10. 长视频理解（Long Video Understanding）
+## 10. 视频理解
 
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="长视频理解基准">
