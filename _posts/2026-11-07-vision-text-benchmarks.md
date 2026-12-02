@@ -1631,6 +1631,18 @@ _styles: |
           {% include benchmarks/lvbench-details.liquid %}
         </td>
       </tr>
+      <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mlvu-citation" title="展开或收起引用与详细信息">MLVU</button></td>
+        <td>2025</td>
+        <td>多任务长视频理解基准，覆盖全局视频理解、局部线索定位及多片段动作排序与计数，系统评估 MLLM 在不同视频类型和时长下的理解能力。</td>
+        <td class="benchmark-count-cell">视频：1.7K<br>问题：3.1K<br>平均时长：930 秒</td>
+        <td class="benchmark-metric-cell">M-Avg / G-Avg</td>
+      </tr>
+      <tr id="mlvu-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/mlvu-details.liquid %}
+        </td>
+      </tr>
     </tbody>
   </table>
 </div>

@@ -1,0 +1,49 @@
+Zhou et al. <em>MLVU: Benchmarking Multi-task Long Video Understanding.</em> CVPR, 2025.
+<a href="https://openaccess.thecvf.com/content/CVPR2025/html/Zhou_MLVU_Benchmarking_Multi-task_Long_Video_Understanding_CVPR_2025_paper.html">论文链接</a> ·
+<a href="https://github.com/JUNJIE99/MLVU">官方仓库</a>。
+
+<p><b>任务体系：</b>共包含 9 类任务，分为三个层次：</p>
+<div class="table-responsive">
+  <table class="benchmark-subtask-table" aria-label="MLVU 的九类任务">
+    <thead>
+      <tr><th scope="col">能力层次</th><th scope="col">任务</th><th scope="col">评测内容</th></tr>
+    </thead>
+    <tbody>
+      <tr><td rowspan="3">Holistic LVU（全局理解）</td><td>Topic Reasoning (TR)</td><td>视频主题、类型及关键事件理解</td></tr>
+      <tr><td>Anomaly Recognition (AR)</td><td>监控视频异常行为识别</td></tr>
+      <tr><td>Video Summarization (VS)</td><td>长视频关键事件总结</td></tr>
+      <tr><td rowspan="4">Single-Detail LVU（单片段理解）</td><td>Needle QA (NQA)</td><td>长视频中的指定片段检索与问答</td></tr>
+      <tr><td>Ego Reasoning (ER)</td><td>第一视角行为及因果推理</td></tr>
+      <tr><td>Plot QA (PQA)</td><td>电影、电视剧等视频情节问答</td></tr>
+      <tr><td>Sub-Scene Captioning (SSC)</td><td>指定子场景定位与描述生成</td></tr>
+      <tr><td rowspan="2">Multi-Detail LVU（多片段操作）</td><td>Action Order (AO)</td><td>多个动作片段的顺序判断</td></tr>
+      <tr><td>Action Count (AC)</td><td>指定动作在长视频中的次数统计</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<p><b>数据构建：</b>基于 Universal Long Video Collection（ULVC），涵盖电影、纪录片、电视剧、生活记录、体育、教程、监控、第一视角、游戏及动画等视频类型。最终基准包含 1,730 个视频和 3,102 个问题，视频时长覆盖 3 分钟至 2 小时以上，平均约 15.5 分钟。此外，通过 MLVU Time-Ladder 构造 3、6、10 分钟不同长度的评测数据，用于分析视频长度对模型性能的影响。</p>
+
+<p><b>任务构造：</b>NQA 将短视频片段（Needle）随机插入长背景视频，要求模型根据问题线索定位目标片段；AO 和 AC 则将多个短动作片段（Probes）插入长背景视频，分别测试动作排序与计数能力。这几项属于人工构造的受控测试，并不等同于自然连贯视频中的跨事件理解。</p>
+
+<p><b>评测指标：</b>7 类选择题任务采用 Accuracy，2 类开放式生成任务（VS、SSC）使用 GPT-4 对生成结果进行评价。M-Avg 为选择题任务平均准确率，G-Avg 为生成任务平均得分（0–10）。</p>
+
+<p><b>与 LVBench 的区别：</b>MLVU 与 LVBench 均面向长视频理解，但侧重点不同。MLVU 更强调多任务覆盖和不同信息粒度的能力诊断，通过全局理解、局部片段检索及人工构造的动作排序与计数任务评估模型；LVBench（ICCV 2025）则进一步强调极长、连贯视频中的长程时序理解，围绕 Temporal Grounding、Entity Recognition、Event Understanding、Reasoning、Key Information Retrieval 和 Summarization 六项核心能力构建评测，并人工标注回答问题所需的关键时间区间（Clue Duration）。</p>
+<div class="table-responsive">
+  <table class="benchmark-subtask-table" aria-label="MLVU 与 LVBench 对比">
+    <thead>
+      <tr><th scope="col">对比维度</th><th scope="col">MLVU</th><th scope="col">LVBench</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>视频数量</td><td>1,730</td><td>103</td></tr>
+      <tr><td>QA 数量</td><td>3,102</td><td>1,549</td></tr>
+      <tr><td>平均视频时长</td><td>930 秒（15.5 分钟）</td><td>4,101 秒（68.4 分钟）</td></tr>
+      <tr><td>任务设计</td><td>9 类具体任务，3 个层次</td><td>6 项核心理解能力</td></tr>
+      <tr><td>核心侧重</td><td>多任务、多粒度能力诊断</td><td>极长连贯视频的长程理解</td></tr>
+      <tr><td>特色设计</td><td>MLVU Time-Ladder、Needle/Probe 插入测试</td><td>全视频人工分析、Clue Duration 标注</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Wang et al. <em>LVBench: An Extreme Long Video Understanding Benchmark.</em> ICCV, 2025.
+<a href="https://openaccess.thecvf.com/content/ICCV2025/html/Wang_LVBench_An_Extreme_Long_Video_Understanding_Benchmark_ICCV_2025_paper.html">论文链接</a> ·
+<a href="https://lvbench.github.io/">项目主页</a>。</p>
