@@ -204,13 +204,18 @@ _styles: |
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmsu-citation" title="展开或收起引用与详细信息">MMSU</button></td>
         <td>2025</td>
-        <td>面向语音大模型（SpeechLLMs）的综合语音理解与推理基准，系统覆盖<b>语义、音系和副语言现象</b>，评估模型对语音内容、声学线索及说话人表达意图的细粒度感知与推理能力。</td>
+        <td>面向语音大模型（SpeechLLMs）的综合语音理解与推理基准，系统覆盖<b>语义、音系和副语言现象</b>，评估模型对语音内容、声学线索及说话人表达意图的细粒度感知与推理能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmsu-examples" title="展开或收起 MMSU 样例">[样例]</button></td>
         <td>问答对：5,000<br>任务：47 类<br>平均音频：7.01 秒</td>
         <td>Accuracy</td>
       </tr>
       <tr id="mmsu-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
           {% include benchmarks/mmsu-details.liquid %}
+        </td>
+      </tr>
+      <tr id="mmsu-examples" class="benchmark-examples-row" hidden>
+        <td colspan="5">
+          <img class="benchmark-example-image" src="{{ '/assets/img/benchmarks/mmsu-example.png' | relative_url }}" alt="MMSU 样例，展示语义、音系和副语言三个领域的感知与推理问题及答案" loading="lazy">
         </td>
       </tr>
     </tbody>
