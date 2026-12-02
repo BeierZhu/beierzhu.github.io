@@ -201,6 +201,18 @@ _styles: |
           <img class="benchmark-example-image" src="{{ '/assets/img/benchmarks/mmau-example.png' | relative_url }}" alt="MMAU 样例，展示环境声音、语音和音乐三个领域的信息提取与推理问题及答案" loading="lazy">
         </td>
       </tr>
+      <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmsu-citation" title="展开或收起引用与详细信息">MMSU</button></td>
+        <td>2025</td>
+        <td>面向语音大模型（SpeechLLMs）的综合语音理解与推理基准，系统覆盖<b>语义、音系和副语言现象</b>，评估模型对语音内容、声学线索及说话人表达意图的细粒度感知与推理能力。</td>
+        <td>问答对：5,000<br>任务：47 类<br>平均音频：7.01 秒</td>
+        <td>Accuracy</td>
+      </tr>
+      <tr id="mmsu-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/mmsu-details.liquid %}
+        </td>
+      </tr>
     </tbody>
   </table>
 </div>
