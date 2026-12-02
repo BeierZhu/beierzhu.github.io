@@ -53,8 +53,8 @@ _styles: |
     <colgroup>
       <col style="width: 12%">
       <col style="width: 7%">
-      <col style="width: 57%">
-      <col style="width: 12%">
+      <col style="width: 60%">
+      <col style="width: 9%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -313,8 +313,8 @@ _styles: |
     <colgroup>
       <col style="width: 12%">
       <col style="width: 7%">
-      <col style="width: 57%">
-      <col style="width: 12%">
+      <col style="width: 60%">
+      <col style="width: 9%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -491,8 +491,8 @@ _styles: |
     <colgroup>
       <col style="width: 12%">
       <col style="width: 7%">
-      <col style="width: 57%">
-      <col style="width: 12%">
+      <col style="width: 60%">
+      <col style="width: 9%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -540,8 +540,8 @@ _styles: |
     <colgroup>
       <col style="width: 12%">
       <col style="width: 7%">
-      <col style="width: 57%">
-      <col style="width: 12%">
+      <col style="width: 60%">
+      <col style="width: 9%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -627,8 +627,8 @@ _styles: |
     <colgroup>
       <col style="width: 12%">
       <col style="width: 7%">
-      <col style="width: 57%">
-      <col style="width: 12%">
+      <col style="width: 60%">
+      <col style="width: 9%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -729,8 +729,8 @@ _styles: |
     <colgroup>
       <col style="width: 12%">
       <col style="width: 7%">
-      <col style="width: 57%">
-      <col style="width: 12%">
+      <col style="width: 60%">
+      <col style="width: 9%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -816,8 +816,8 @@ _styles: |
     <colgroup>
       <col style="width: 12%">
       <col style="width: 7%">
-      <col style="width: 57%">
-      <col style="width: 12%">
+      <col style="width: 60%">
+      <col style="width: 9%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -900,7 +900,6 @@ _styles: |
         <td colspan="5">
           Wu et al. <em>WritingBench: A Comprehensive Benchmark for Generative Writing.</em> NeurIPS Datasets and Benchmarks Track, 2025。
           <a href="https://github.com/X-PLUG/WritingBench">官方仓库</a> · <a href="https://huggingface.co/spaces/WritingBench/WritingBench">排行榜</a>。
-          <p><b>评测方式：</b>针对每条写作指令动态生成 5 项评价标准，由专门训练的 Critic Model 按 1–10 分进行评分。</p>
         </td>
       </tr>
       <tr id="writingbench-examples" class="benchmark-examples-row" hidden>
@@ -920,8 +919,8 @@ _styles: |
     <colgroup>
       <col style="width: 12%">
       <col style="width: 7%">
-      <col style="width: 57%">
-      <col style="width: 12%">
+      <col style="width: 60%">
+      <col style="width: 9%">
       <col style="width: 12%">
     </colgroup>
     <thead>
