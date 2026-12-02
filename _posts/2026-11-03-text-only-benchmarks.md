@@ -885,11 +885,16 @@ _styles: |
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="writingbench-citation" title="展开或收起引用">WritingBench</button></td>
         <td>2025</td>
         <td>开放式<b>写作能力</b>评测基准，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="writingbench-domains" title="展开或收起6大领域">6 大领域</button></b>。构建包含风格、格式、长度等多重约束及参考材料的真实写作任务，并为每条指令动态生成 5 项评价标准，由专门训练的 Critic Model 评分。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="writingbench-examples" title="展开或收起写作样例">[样例]</button></td>
-        <td><b>1,000</b><br>中文：445<br>英文：555</td>
-        <td><b>Judge Score</b></td>
+        <td>1,000</td>
+        <td><b><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="writingbench-performance" title="展开或收起 Qwen 系列模型的 Judge Score 柱状图">Judge Score</button></b></td>
       </tr>
       <tr id="writingbench-domains" class="benchmark-datasets-row" hidden>
         <td colspan="5"><b>6 大领域：</b>学术工程、金融商业、政治法律、文学艺术、教育及广告营销。</td>
+      </tr>
+      <tr id="writingbench-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/writingbench-qwen.liquid %}
+        </td>
       </tr>
       <tr id="writingbench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -1023,6 +1028,9 @@ _styles: |
   );
   window.buildMTBenchQwenOption = (
     {% include charts/mt-bench-qwen.chart.js %}
+  );
+  window.buildWritingBenchQwenOption = (
+    {% include charts/writingbench-qwen.chart.js %}
   );
   window.buildIFEvalQwenOption = (
     {% include charts/ifeval-qwen.chart.js %}
