@@ -311,6 +311,18 @@ _styles: |
           <img class="benchmark-example-image" src="{{ '/assets/img/benchmarks/av-odyssey-example.png' | relative_url }}" alt="AV-Odyssey Bench 样例，展示动物识别、危险场景识别、梗图理解、音乐情感分析、舞蹈音乐匹配、音频距离估计、时间定位、幻觉评估和动作预测等任务" loading="lazy">
         </td>
       </tr>
+      <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="video-mme-citation" title="展开或收起引用与详细信息">Video-MME</button></td>
+        <td>2025</td>
+        <td>面向多模态大模型的视频理解综合评测基准，覆盖多领域、不同时间尺度的视频，结合视频帧、字幕和音频，评估模型的视觉感知、时序推理及长视频信息整合能力。</td>
+        <td>视频：900 个（总计 254 小时）<br>问答：2,700 对<br>类别：6 大领域、30 个子类别</td>
+        <td>Accuracy</td>
+      </tr>
+      <tr id="video-mme-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/video-mme-details.liquid %}
+        </td>
+      </tr>
     </tbody>
   </table>
 </div>
