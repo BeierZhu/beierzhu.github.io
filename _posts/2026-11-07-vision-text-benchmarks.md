@@ -1579,5 +1579,61 @@ _styles: |
   </table>
 </div>
 
+<br>
+## 10. 长视频理解（Long Video Understanding）
+
+<div class="table-responsive benchmark-preview-table" markdown="0">
+  <table aria-label="长视频理解基准">
+    <colgroup>
+      <col style="width: 12%">
+      <col style="width: 7%">
+      <col style="width: 57%">
+      <col style="width: 12%">
+      <col style="width: 12%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th scope="col">名称</th>
+        <th scope="col">发布年</th>
+        <th scope="col">简介</th>
+        <th scope="col">规模</th>
+        <th scope="col">评测指标</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="lvbench-citation" title="展开或收起引用与详细信息">LVBench</button></td>
+        <td>2025</td>
+        <td>面向极长视频理解的综合评测基准，要求模型理解数十分钟至数小时的视频内容，涵盖<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="lvbench-capabilities" title="展开或收起六大核心能力">六大核心能力</button>。通过长时间跨度的视频和人工标注的问答对，评估模型的长期记忆、跨事件关联与时序推理能力。</td>
+        <td class="benchmark-count-cell">视频：0.1K（117 小时）<br>问题：1.5K</td>
+        <td class="benchmark-metric-cell">Accuracy</td>
+      </tr>
+      <tr id="lvbench-capabilities" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <table class="benchmark-subtask-table" aria-label="LVBench 的六大核心能力">
+            <thead>
+              <tr><th scope="col">核心能力</th><th scope="col">英文名称</th><th scope="col">评测内容</th><th scope="col">占比</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>时间定位</td><td>Temporal Grounding (TG)</td><td>定位视频中的特定事件，识别事件发生时间、持续时长及先后顺序</td><td>14.2%</td></tr>
+              <tr><td>视频总结</td><td>Summarization (Sum)</td><td>综合整个视频的信息，概括主要事件、关键发展及核心主题</td><td>3.7%</td></tr>
+              <tr><td>复杂推理</td><td>Reasoning (Rea)</td><td>理解事件之间的因果关系，分析人物情绪、行为意图并预测后续发展</td><td>12.9%</td></tr>
+              <tr><td>实体识别</td><td>Entity Recognition (ER)</td><td>识别并追踪视频中的人物、物体和地点，理解实体之间的关系及行为</td><td>43.6%</td></tr>
+              <tr><td>事件理解</td><td>Event Understanding (EU)</td><td>理解视频类型、识别重要事件及场景转换，把握长视频的整体结构</td><td>41.9%</td></tr>
+              <tr><td>关键信息检索</td><td>Key Information Retrieval (KIR)</td><td>提取和理解视频中的文字、数字及其他精确信息</td><td>18.7%</td></tr>
+            </tbody>
+          </table>
+          <p>一个问题可以组合考察多项能力，因此各项占比并非互斥分布。</p>
+        </td>
+      </tr>
+      <tr id="lvbench-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/lvbench-details.liquid %}
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
 <script src="{{ '/assets/js/benchmark-citations.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/benchmark-performance.js' | relative_url }}" defer></script>
