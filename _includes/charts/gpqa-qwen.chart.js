@@ -6,7 +6,7 @@ function buildOption(data) {
 
   return {
     title: [
-      { text: "GPQA · Qwen 系列 7B–8B", subtext: "Accuracy (%) ↑" },
+      { text: "GPQA · Qwen 系列 7B–9B", subtext: "Accuracy (%) ↑" },
       { text: "", show: false }
     ],
     xAxis: {
