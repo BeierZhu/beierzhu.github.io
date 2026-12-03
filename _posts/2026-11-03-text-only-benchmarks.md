@@ -51,10 +51,10 @@ _styles: |
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table>
     <colgroup>
-      <col style="width: 12%">
+      <col style="width: 14%">
       <col style="width: 7%">
       <col style="width: 60%">
-      <col style="width: 9%">
+      <col style="width: 7%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -311,10 +311,10 @@ _styles: |
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="多学科知识基准">
     <colgroup>
-      <col style="width: 12%">
+      <col style="width: 14%">
       <col style="width: 7%">
       <col style="width: 60%">
-      <col style="width: 9%">
+      <col style="width: 7%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -489,10 +489,10 @@ _styles: |
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="事实真实性与可靠性评测基准">
     <colgroup>
-      <col style="width: 12%">
+      <col style="width: 14%">
       <col style="width: 7%">
       <col style="width: 60%">
-      <col style="width: 9%">
+      <col style="width: 7%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -538,10 +538,10 @@ _styles: |
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="数学推理基准">
     <colgroup>
-      <col style="width: 12%">
+      <col style="width: 14%">
       <col style="width: 7%">
       <col style="width: 60%">
-      <col style="width: 9%">
+      <col style="width: 7%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -625,10 +625,10 @@ _styles: |
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="代码生成基准">
     <colgroup>
-      <col style="width: 12%">
+      <col style="width: 14%">
       <col style="width: 7%">
       <col style="width: 60%">
-      <col style="width: 9%">
+      <col style="width: 7%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -727,10 +727,10 @@ _styles: |
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="专家级科学推理基准">
     <colgroup>
-      <col style="width: 12%">
+      <col style="width: 14%">
       <col style="width: 7%">
       <col style="width: 60%">
-      <col style="width: 9%">
+      <col style="width: 7%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -746,7 +746,7 @@ _styles: |
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-citation" title="展开或收起引用">GPQA</button></td>
         <td>2023</td>
-        <td>GPQA（Graduate-Level Google-Proof Q&amp;A Benchmark）是由<b>领域专家</b>编写的<b>研究生级科学问答四选一基准</b>，涵盖生物、物理和化学，重点评估<b>专业科学知识与推理能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="gpqa-examples" title="展开或收起文字样例">[样例]</button></td>
+        <td><b>领域专家</b>编写的<b>研究生级科学问答(生物、物理和化学)四选一基准</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="gpqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>448</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="gpqa-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -761,12 +761,12 @@ _styles: |
         </td>
       </tr>
       <tr id="gpqa-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Rein et al. <em>GPQA: A Graduate-Level Google-Proof Q&amp;A Benchmark.</em> COLM, 2024（预印本于 2023 年发布）。<a href="https://arxiv.org/abs/2311.12022">论文链接</a> · <a href="https://github.com/idavidrein/gpqa">官方仓库</a> · <a href="https://huggingface.co/datasets/idavidrein/gpqa">数据集</a>。规模采用 GPQA Main 的 448 道题，不与 198 道题的 Diamond 子集混用；图中成绩保留给定模型名称与分数，不据此推断具体子集或提示设置。</td>
+        <td colspan="5">Rein et al. <em>GPQA: A Graduate-Level Google-Proof Q&amp;A Benchmark.</em> COLM, 2024（预印本于 2023 年发布）。<a href="https://arxiv.org/abs/2311.12022">论文链接</a> · <a href="https://github.com/idavidrein/gpqa">官方仓库</a> · <a href="https://huggingface.co/datasets/idavidrein/gpqa">数据集</a>。</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-diamond-citation" title="展开或收起引用">GPQA Diamond</button></td>
         <td>2023</td>
-        <td>GPQA 的<b>高质量困难子集</b>，要求领域专家认可答案且多数非专家无法正确作答。</td>
+        <td>GPQA 的<b>困难子集</b>，要求领域专家认可答案且多数非专家无法正确作答。</td>
         <td>198</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="gpqa-diamond-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -814,10 +814,10 @@ _styles: |
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="对话与人类偏好评测基准">
     <colgroup>
-      <col style="width: 12%">
+      <col style="width: 14%">
       <col style="width: 7%">
       <col style="width: 60%">
-      <col style="width: 9%">
+      <col style="width: 7%">
       <col style="width: 12%">
     </colgroup>
     <thead>
@@ -921,10 +921,10 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="安全性评测基准">
     <colgroup>
-      <col style="width: 12%">
+      <col style="width: 14%">
       <col style="width: 7%">
       <col style="width: 60%">
-      <col style="width: 9%">
+      <col style="width: 7%">
       <col style="width: 12%">
     </colgroup>
     <thead>
