@@ -764,7 +764,7 @@ _styles: |
         <td colspan="5">Rein et al. <em>GPQA: A Graduate-Level Google-Proof Q&amp;A Benchmark.</em> COLM, 2024（预印本于 2023 年发布）。<a href="https://arxiv.org/abs/2311.12022">论文链接</a> · <a href="https://github.com/idavidrein/gpqa">官方仓库</a> · <a href="https://huggingface.co/datasets/idavidrein/gpqa">数据集</a>。</td>
       </tr>
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-diamond-citation" title="展开或收起引用">GPQA Diamond</button></td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-diamond-citation" title="展开或收起引用">GPQADiamond</button></td>
         <td>2023</td>
         <td>GPQA 的<b>困难子集</b>，要求领域专家认可答案且多数非专家无法正确作答。</td>
         <td>198</td>
@@ -835,7 +835,7 @@ _styles: |
         <td>2023</td>
         <td>面向<b>开放式对话的两轮问题</b>评测基准，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mt-bench-tasks" title="展开或收起8类任务">8 类任务</button></b>，评估模型的<b>多轮对话与指令遵循能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mt-bench-examples" title="展开或收起两轮对话样例">[样例]</button></td>
         <td>80</td>
-        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mt-bench-performance" title="展开或收起 Qwen 系列模型的 Judge Score 柱状图">Judge Score</button></td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mt-bench-performance" title="展开或收起 Qwen 系列模型的 Score 柱状图">Score</button></td>
       </tr>
       <tr id="mt-bench-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
@@ -890,7 +890,7 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
         <td>2025</td>
         <td>开放式<b>写作能力</b>评测基准，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="writingbench-domains" title="展开或收起6大领域">6 大领域</button></b>。构建包含风格、格式、长度等多重约束及参考材料的真实写作任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="writingbench-examples" title="展开或收起写作样例">[样例]</button></td>
         <td>1,000</td>
-        <td><b><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="writingbench-performance" title="展开或收起 Qwen 系列模型的 Judge Score 柱状图">Judge Score</button></b></td>
+        <td><b><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="writingbench-performance" title="展开或收起 Qwen 系列模型的 Score 柱状图">Score</button></b></td>
       </tr>
       <tr id="writingbench-domains" class="benchmark-datasets-row" hidden>
         <td colspan="5"><b>6 大领域：</b>学术工程、金融商业、政治法律、文学艺术、教育及广告营销。</td>
