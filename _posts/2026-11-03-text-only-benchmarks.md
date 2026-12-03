@@ -781,7 +781,7 @@ _styles: |
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="supergpqa-citation" title="展开或收起引用">SuperGPQA</button></td>
         <td>2025</td>
-        <td>SuperGPQA 是覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="supergpqa-disciplines" title="展开或收起13个学科门类">13 个大学科门类</button>、<b>285 个研究生级细分学科</b>的大规模多学科问答基准，包含约 <b>2.65 万道选择题</b>，平均每题 <b>9.67 个选项</b>。数据经<b>人类专家与大模型协同筛选</b>，重点评估模型在长尾专业领域的<b>知识理解与复杂推理能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="supergpqa-examples" title="展开或收起研究生级问答样例">[样例]</button></td>
+        <td>覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="supergpqa-disciplines" title="展开或收起13个学科门类">13 个大学科门类</button>、<b>285 个研究生级细分学科</b>的大规模多学科问答基准，包含约 <b>2.65 万道选择题</b>，平均每题 <b>9.67 个选项</b>。数据经<b>人类专家与大模型协同筛选</b>，重点评估模型在长尾专业领域的<b>知识理解与复杂推理能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="supergpqa-examples" title="展开或收起研究生级问答样例">[样例]</button></td>
         <td>26,529</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="supergpqa-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
