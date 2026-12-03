@@ -833,7 +833,7 @@ _styles: |
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mt-bench-citation" title="展开或收起引用">MT-Bench</button></td>
         <td>2023</td>
-        <td>面向<b>开放式对话</b>的评测基准，包含 <b>80 组两轮问题</b>，覆盖写作、角色扮演、信息抽取、推理、数学、代码、STEM 与人文社科等 <b>8 类任务</b>，评估模型的<b>多轮对话与指令遵循能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mt-bench-examples" title="展开或收起两轮对话样例">[样例]</button></td>
+        <td>面向<b>开放式对话的两轮问题</b>评测基准，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mt-bench-tasks" title="展开或收起8类任务">8 类任务</button></b>，评估模型的<b>多轮对话与指令遵循能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mt-bench-examples" title="展开或收起两轮对话样例">[样例]</button></td>
         <td>80</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mt-bench-performance" title="展开或收起 Qwen 系列模型的 Judge Score 柱状图">Judge Score</button></td>
       </tr>
@@ -847,23 +847,26 @@ _styles: |
           {% include charts/mt-bench-qwen.liquid %}
         </td>
       </tr>
+      <tr id="mt-bench-tasks" class="benchmark-datasets-row" hidden>
+        <td colspan="5"><b>8 类任务：</b>写作、角色扮演、信息抽取、推理、数学、代码、STEM 与人文社科。</td>
+      </tr>
       <tr id="mt-bench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">Zheng et al. <em>Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.</em> NeurIPS, 2023。<a href="https://arxiv.org/abs/2306.05685">论文链接</a> · <a href="https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge">官方仓库</a> · <a href="https://github.com/lm-sys/FastChat/blob/main/fastchat/llm_judge/data/mt_bench/question.jsonl">评测题目</a>。</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="chatbot-arena-citation" title="展开或收起引用">Chatbot Arena</button></td>
         <td>2023</td>
-        <td>Chatbot Arena 是基于<b>匿名模型两两对战</b>的众包人类偏好评测平台，用户同时与两个匿名模型交互并选择更优回答，用于评估模型在<b>真实开放式对话场景中的人类偏好</b>。</td>
+        <td> 基于<b>匿名模型两两对战</b>的众包人类偏好评测平台，用户同时与两个匿名模型交互并选择更优回答，评估模型在<b>真实开放式对话场景中的人类偏好</b>。</td>
         <td>30K</td>
         <td>Win Rate<br>Elo</td>
       </tr>
       <tr id="chatbot-arena-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Zheng et al. <em>Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.</em> NeurIPS, 2023。<a href="https://arxiv.org/abs/2306.05685">论文链接</a> · <a href="https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge">官方仓库</a> · <a href="https://huggingface.co/datasets/lmsys/chatbot_arena_conversations">早期公开对话数据</a>。30K 指该论文公开的约 3 万条带有人类偏好标注的对话，并非固定测试题数或当前平台累计规模。Win Rate 表示两两对战胜率；Elo 是基于对战结果估计的相对评分，不是百分比。</td>
+        <td colspan="5">Zheng et al. <em>Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.</em> NeurIPS, 2023。<a href="https://arxiv.org/abs/2306.05685">论文链接</a> · <a href="https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge">官方仓库</a> · <a href="https://huggingface.co/datasets/lmsys/chatbot_arena_conversations">早期公开对话数据</a>。</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ifeval-citation" title="展开或收起引用">IFEval</button></td>
         <td>2023</td>
-        <td>IFEval（Instruction-Following Eval）包含<b>带有可验证指令的Prompt</b>，覆盖 <b>25 类约束</b>，包括关键词、语言、长度、格式及标点等，重点评估模型对<b>明确、可验证指令的执行能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="ifeval-examples" title="展开或收起指令样例">[样例]</button></td>
+        <td>包含<b>带有可验证指令的Prompt</b>，覆盖 <b>25 类约束</b>，包括关键词、语言、长度、格式及标点等，评估模型对<b>明确、可验证指令的执行能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="ifeval-examples" title="展开或收起指令样例">[样例]</button></td>
         <td>541</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="ifeval-performance" title="展开或收起 Qwen 系列模型的 Prompt-level Strict Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -878,7 +881,8 @@ _styles: |
         </td>
       </tr>
       <tr id="ifeval-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em> 2023。<a href="https://arxiv.org/abs/2311.07911">论文链接</a> · <a href="https://github.com/google-research/google-research/tree/master/instruction_following_eval">官方仓库</a> · <a href="https://github.com/google-research/google-research/blob/master/instruction_following_eval/data/input_data.jsonl">评测题目</a>。
+        <td colspan="5">        <b>IFEval:</b> Instruction-Following Eval <br>
+Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em> 2023。<a href="https://arxiv.org/abs/2311.07911">论文链接</a> · <a href="https://github.com/google-research/google-research/tree/master/instruction_following_eval">官方仓库</a> · <a href="https://github.com/google-research/google-research/blob/master/instruction_following_eval/data/input_data.jsonl">评测题目</a>。
 </td>
       </tr>
       <tr class="benchmark-data-row">
