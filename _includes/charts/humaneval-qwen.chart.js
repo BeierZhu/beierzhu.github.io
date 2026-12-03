@@ -1,19 +1,19 @@
 function buildOption(data) {
   function formatScore(value) {
     var score = Number(value);
-    return (Number.isInteger(score) ? score.toFixed(1) : String(score)) + "%";
+    return String(score) + "%";
   }
 
   return {
     title: [
-      { text: "HumanEval · Qwen 系列 7B", subtext: "Pass@1 (%) ↑" },
-      { text: "", show: false }
+      { text: "HumanEval · Qwen 系列 7B–9B", subtext: "Pass@1 (%) ↑" },
+      { text: "Qwen3-8B 与 Qwen3.5-9B 使用 thinking 模式" }
     ],
     xAxis: {
       type: "category",
       data: data.map(function (row) { return row.model; }),
       axisLabel: {
-        formatter: function (name) { return name.replace(/^Qwen-?/, "Qwen\n"); }
+        formatter: function (name) { return name.replace(/^Qwen-?/, "Qwen\n").replace("(thinking)", "\n(thinking)"); }
       }
     },
     yAxis: {

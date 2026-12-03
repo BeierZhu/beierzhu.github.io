@@ -659,7 +659,7 @@ _styles: |
         </td>
       </tr>
       <tr id="humaneval-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Chen et al. <em>Evaluating Large Language Models Trained on Code.</em> 2021。<a href="https://arxiv.org/abs/2107.03374">论文链接</a> · <a href="https://github.com/openai/human-eval">官方仓库</a> · <a href="https://github.com/openai/human-eval/blob/master/data/HumanEval.jsonl.gz">评测题目</a>。Pass@1 表示单次生成的代码通过该题全部单元测试的比例；样例为 HumanEval/121，包含题目说明与参考实现。</td>
+        <td colspan="5">Chen et al. <em>Evaluating Large Language Models Trained on Code.</em> 2021。<a href="https://arxiv.org/abs/2107.03374">论文链接</a> · <a href="https://github.com/openai/human-eval">官方仓库</a> · <a href="https://github.com/openai/human-eval/blob/master/data/HumanEval.jsonl.gz">评测题目</a>。</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mbpp-citation" title="展开或收起引用">MBPP</button></td>
@@ -852,7 +852,7 @@ _styles: |
       </tr>
       <tr id="mt-bench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
-          <p>MT-Bench: Multi-Turn Benchmark</p>
+          <b>MT-Bench:</b> Multi-Turn Benchmark<br>
           Zheng et al. <em>Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.</em> NeurIPS, 2023。<a href="https://arxiv.org/abs/2306.05685">论文链接</a> · <a href="https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge">官方仓库</a> · <a href="https://github.com/lm-sys/FastChat/blob/main/fastchat/llm_judge/data/mt_bench/question.jsonl">评测题目</a>。
         </td>
       </tr>
