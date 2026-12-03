@@ -766,7 +766,7 @@ _styles: |
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-diamond-citation" title="展开或收起引用">GPQA Diamond</button></td>
         <td>2023</td>
-        <td>GPQA 的<b>高质量困难子集</b>，要求领域专家认可答案且多数非专家无法正确作答，重点评估<b>高难度科学推理能力</b>。</td>
+        <td>GPQA 的<b>高质量困难子集</b>，要求领域专家认可答案且多数非专家无法正确作答。</td>
         <td>198</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="gpqa-diamond-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -776,13 +776,13 @@ _styles: |
         </td>
       </tr>
       <tr id="gpqa-diamond-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Rein et al. <em>GPQA: A Graduate-Level Google-Proof Q&amp;A Benchmark.</em> COLM, 2024（预印本于 2023 年发布）。<a href="https://arxiv.org/abs/2311.12022">论文链接</a> · <a href="https://github.com/idavidrein/gpqa">官方仓库</a> · <a href="https://huggingface.co/datasets/idavidrein/gpqa/viewer/gpqa_diamond">Diamond 数据集</a>。规模采用 GPQA Diamond 的 198 道题，与 GPQA Main 的 448 道题分别列示。</td>
+        <td colspan="5">Rein et al. <em>GPQA: A Graduate-Level Google-Proof Q&amp;A Benchmark.</em> COLM, 2024（预印本于 2023 年发布）。<a href="https://arxiv.org/abs/2311.12022">论文链接</a> · <a href="https://github.com/idavidrein/gpqa">官方仓库</a> · <a href="https://huggingface.co/datasets/idavidrein/gpqa/viewer/gpqa_diamond">Diamond 数据集</a>。</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="supergpqa-citation" title="展开或收起引用">SuperGPQA</button></td>
         <td>2025</td>
-        <td>覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="supergpqa-disciplines" title="展开或收起13个学科门类">13 个大学科门类</button>、<b>285 个研究生级细分学科</b>的大规模多学科问答基准，包含约 <b>2.65 万道选择题</b>，平均每题 <b>9.67 个选项</b>。数据经<b>人类专家与大模型协同筛选</b>，重点评估模型在长尾专业领域的<b>知识理解与复杂推理能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="supergpqa-examples" title="展开或收起研究生级问答样例">[样例]</button></td>
-        <td>26,529</td>
+        <td>覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="supergpqa-disciplines" title="展开或收起13个学科门类">13 个大学科门类</button>、<b>285 个研究生级细分学科</b>，平均每题 <b>10 个选项</b>。 评估模型在长尾专业领域的<b>知识理解与复杂推理能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="supergpqa-examples" title="展开或收起研究生级问答样例">[样例]</button></td>
+        <td>27K</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="supergpqa-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="supergpqa-disciplines" class="benchmark-datasets-row" hidden>
