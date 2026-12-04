@@ -22,8 +22,7 @@ _styles: |
   .benchmark-preview-table tbody tr { background-image: linear-gradient(var(--global-divider-color), var(--global-divider-color)); background-size: 100% 1px; background-position: bottom; background-repeat: no-repeat; }
   .benchmark-data-row td { padding-top: .4rem; padding-bottom: .4rem; }
   .benchmark-data-row td { white-space: normal; overflow-wrap: anywhere; }
-  .benchmark-data-row td:nth-child(2) { white-space: nowrap; }
-  .benchmark-data-row td:nth-child(5) { white-space: nowrap; overflow-wrap: normal; }
+  .benchmark-data-row td:nth-child(4) { white-space: nowrap; overflow-wrap: normal; }
   .benchmark-citation-toggle, .benchmark-datasets-toggle, .benchmark-performance-toggle, .benchmark-examples-toggle { padding: 0; border: 0; background: none; color: var(--global-theme-color); font: inherit; font-weight: normal; text-decoration: none; cursor: pointer; }
   .benchmark-citation-toggle { max-width: 100%; white-space: normal; text-align: left; }
   .benchmark-citation-row[hidden], .benchmark-datasets-row[hidden], .benchmark-performance-row[hidden], .benchmark-examples-row[hidden] { display: none; }
@@ -56,9 +55,8 @@ _styles: |
 {% capture benchmark_pile %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="pile-citation" title="展开或收起引用">Pile-test</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="pile-citation" title="展开或收起引用">Pile-test(2020)</button>
         </td>
-        <td>2020</td>
         <td>基础语言建模</td>
         <td>The Pile 的独立测试集，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="pile-datasets" title="展开或收起22个子数据集名称">22</button> 个多领域子数据集</b>，涵盖学术论文、书籍、代码、网页、法律文档及在线对话等。</td>
         <td>214,584</td>
@@ -99,9 +97,8 @@ _styles: |
 {% capture benchmark_natural_questions %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="natural-questions-citation" title="展开或收起引用">Natural Questions</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="natural-questions-citation" title="展开或收起引用">Natural Questions(2019)</button>
         </td>
-        <td>2019</td>
         <td>事实问答</td>
         <td>问题来自<b>真实 Google 搜索查询</b>，要求结合 Wikipedia 文档定位长答案并提取短答案，同时判断文档中是否存在答案。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="natural-questions-examples" title="展开或收起三个文字样例">[样例]</button></td>
         <td>7,842</td>
@@ -124,9 +121,8 @@ _styles: |
 {% capture benchmark_triviaqa %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="triviaqa-citation" title="展开或收起引用">TriviaQA</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="triviaqa-citation" title="展开或收起引用">TriviaQA(2017)</button>
         </td>
-        <td>2017</td>
         <td>知识问答与阅读理解</td>
         <td>问题由<b>知识问答爱好者编写</b>，配有从 Wikipedia 和网页收集的证据文档。问题与证据之间常存在词汇差异，需要整合多句话定位答案。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="triviaqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td title="Unfiltered 版本">10,832</td>
@@ -144,9 +140,8 @@ _styles: |
 {% capture benchmark_piqa %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="piqa-citation" title="展开或收起引用">PIQA</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="piqa-citation" title="展开或收起引用">PIQA(2019)</button>
         </td>
-        <td>2019</td>
         <td>物理常识推理</td>
         <td>给定日常生活中的操作目标和两个候选方案，要求选出更合理、可行的方案，涉及物体属性、工具用途及物理交互。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="piqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>3,084</td>
@@ -164,9 +159,8 @@ _styles: |
 {% capture benchmark_winogrande %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="winogrande-citation" title="展开或收起引用">WinoGrande</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="winogrande-citation" title="展开或收起引用">WinoGrande(2019)</button>
         </td>
-        <td>2019</td>
         <td>语境理解与指代消解</td>
         <td>给定含有代词（如 it、she）的句子和两个候选对象，要求补全空缺、确定所指对象。采用<b>对抗过滤</b>减少词语关联等数据偏差。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="winogrande-examples" title="展开或收起两个文字样例">[样例]</button></td>
         <td>1,767</td>
@@ -189,9 +183,8 @@ _styles: |
 {% capture benchmark_hellaswag %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hellaswag-citation" title="展开或收起引用">HellaSwag</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hellaswag-citation" title="展开或收起引用">HellaSwag(2019)</button>
         </td>
-        <td>2019</td>
         <td>常识推理与事件预测</td>
         <td>给定日常活动的情境描述，从四个候选续写中选择最合理的后续情节。干扰选项通过<b>对抗过滤</b>筛选，语法自然但语义不合常理。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hellaswag-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>10,003</td>
@@ -214,9 +207,8 @@ _styles: |
 {% capture benchmark_big_bench %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="big-bench-citation" title="展开或收起引用">BIG-Bench</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="big-bench-citation" title="展开或收起引用">BIG-Bench(2022)</button>
         </td>
-        <td>2022</td>
         <td>跨任务综合能力</td>
         <td>由研究社区协作构建，论文收录 <b>204 个任务</b>，覆盖语言理解、数学、常识、代码、多语言与社会偏差等领域。包含静态题目与可编程交互任务，可用于分析泛化表现与规模增长规律。</td>
         <td title="不同子任务提供不同数量的评测样本，部分任务支持程序化生成；没有统一测试集规模。">1-2M</td>
@@ -229,9 +221,8 @@ _styles: |
 {% capture benchmark_big_bench_lite %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="big-bench-lite-citation" title="展开或收起引用">BIG-Bench Lite</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="big-bench-lite-citation" title="展开或收起引用">BIG-Bench Lite(2022)</button>
         </td>
-        <td>2022</td>
         <td>轻量化综合能力评测</td>
         <td>从 BIG-Bench 精选 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="big-bench-lite-tasks" title="展开或收起24个任务名称">24</button> 个 JSON 格式任务</b>，不包含需要复杂交互的可编程任务，便于降低评测成本。</td>
         <td title="24 是任务数量，不是测试样本数量；各子任务的样本数和评测采样设置不同。">5K</td>
@@ -249,9 +240,8 @@ _styles: |
 {% capture benchmark_bbh %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="bbh-citation" title="展开或收起引用">BBH</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="bbh-citation" title="展开或收起引用">BBH(2022)</button>
         </td>
-        <td>2022</td>
         <td>复杂多步推理</td>
         <td>BIG-Bench Hard，从 BIG-Bench 中筛选出 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="bbh-tasks" title="展开或收起23类任务名称">23</button> 类高难度任务</b>，原研究中的模型尚未超过这些任务的人类平均表现，常用于研究<b>思维链（CoT）提示</b>的效果。</td>
         <td title="官方27个任务变体数据文件合计的评测样本数，不含few-shot提示样例。">6,511</td>
@@ -274,9 +264,8 @@ _styles: |
 {% capture benchmark_zebralogic %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="zebralogic-citation" title="展开或收起引用与详细信息">ZebraLogic</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="zebralogic-citation" title="展开或收起引用与详细信息">ZebraLogic(2025)</button>
         </td>
-        <td>2025</td>
         <td>逻辑演绎与约束求解</td>
         <td>采用逻辑网格谜题（Zebra Puzzles），根据自然语言线索推导人物与属性的唯一分配结果。<b>题目复杂度可控、答案唯一且可程序化验证</b>，用于分析模型规模和推理时计算量的影响。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="zebralogic-examples" title="展开或收起 ZebraLogic 样例">[样例]</button></td>
         <td>1,000</td>
@@ -306,9 +295,8 @@ _styles: |
 {% capture benchmark_livebench %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="livebench-citation" title="展开或收起引用">LiveBench</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="livebench-citation" title="展开或收起引用">LiveBench(2024)</button>
         </td>
-        <td>2024</td>
         <td>动态更新的综合能力评测</td>
         <td>涵盖数学、代码、逻辑推理、语言理解、指令遵循和数据分析 <b>6 大类别、18 项任务</b>。题目每月更新，纳入近期竞赛、编程题、论文及新闻。</td>
         <td title="ICLR 2025 论文版本；题目持续更新">1,000 道题</td>
@@ -321,9 +309,8 @@ _styles: |
 {% capture benchmark_arc %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="arc-citation" title="展开或收起引用">ARC-C</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="arc-citation" title="展开或收起引用">ARC-C(2018)</button>
         </td>
-        <td>2018</td>
         <td>基础科学推理</td>
         <td>来自<b>中小学科学考试的四选一题目</b>。ARC-Challenge 收录检索和词共现基线均无法答对的题目。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="arc-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>1,172</td>
@@ -346,9 +333,8 @@ _styles: |
 {% capture benchmark_theoremqa %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="theoremqa-citation" title="展开或收起引用">TheoremQA</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="theoremqa-citation" title="展开或收起引用">TheoremQA(2023)</button>
         </td>
-        <td>2023</td>
         <td>专业定理应用</td>
         <td>涵盖数学、物理、电子工程与计算机科学、金融四大领域，包含约 <b>354 个定理和 800 道问题</b>，要求结合题目条件选择并运用相应定理。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="theoremqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>800</td>
@@ -371,9 +357,8 @@ _styles: |
 {% capture benchmark_mmlu %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmlu-citation" title="展开或收起引用">MMLU</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmlu-citation" title="展开或收起引用">MMLU(2020)</button>
         </td>
-        <td>2020</td>
         <td>多学科知识</td>
         <td>MMLU（Massive Multitask Language Understanding）涵盖 <b>57 个学科的四选一题目</b>，涉及 STEM、人文、社会科学及专业领域。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmlu-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>14,042</td>
@@ -396,9 +381,8 @@ _styles: |
 {% capture benchmark_mmlu_redux %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmlu-redux-citation" title="展开或收起引用">MMLU-Redux</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmlu-redux-citation" title="展开或收起引用">MMLU-Redux(2024)</button>
         </td>
-        <td>2024</td>
         <td>多学科知识（修正版）</td>
         <td>对 MMLU 进行<b>人工审核与重新标注</b>，纠正错误答案与歧义题目；抽样发现约 <b>6.49%</b> 的题目存在错误。</td>
         <td title="MMLU-Redux 2.0：57个学科，每科100条测试样本。">5,700</td>
@@ -411,9 +395,8 @@ _styles: |
 {% capture benchmark_mmlu_pro %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmlu-pro-citation" title="展开或收起引用">MMLU-Pro</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmlu-pro-citation" title="展开或收起引用">MMLU-Pro(2024)</button>
         </td>
-        <td>2024</td>
         <td>高难度多学科推理</td>
         <td>MMLU 的增强版，覆盖 <b>14 个学科领域</b>，通过引入更复杂的问题、将选项从 <b>4 个增加至 10 个</b>，并过滤简单及存在噪声的题目，提高评测的<b>区分度</b>。</td>
         <td>12,032</td>
@@ -431,9 +414,8 @@ _styles: |
 {% capture benchmark_agieval %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="agieval-citation" title="展开或收起引用">AGIEval</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="agieval-citation" title="展开或收起引用">AGIEval(2023)</button>
         </td>
-        <td>2023</td>
         <td>人类标准化考试</td>
         <td>题目涵盖中国高考、SAT、LSAT、数学竞赛及公务员考试等，包含客观选择题和填空题。</td>
         <td title="原论文统计的评测样本规模。">8,062</td>
@@ -446,9 +428,8 @@ _styles: |
 {% capture benchmark_ceval %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ceval-citation" title="展开或收起引用">C-Eval</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ceval-citation" title="展开或收起引用">C-Eval(2023)</button>
         </td>
-        <td>2023</td>
         <td>中文多学科知识</td>
         <td>C-Eval（Chinese Evaluation Suite）覆盖 STEM、人文、社会科学等 <b>52 个学科</b>的四选一题目，包含<b>初中、高中、大学和专业</b>四个难度层级。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="ceval-examples" title="展开或收起文字样例">[样例]</button></td>
         <td title="52个学科的test划分合计；不含dev和val。">12,342</td>
@@ -471,9 +452,8 @@ _styles: |
 {% capture benchmark_cmmlu %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="cmmlu-citation" title="展开或收起引用">CMMLU</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="cmmlu-citation" title="展开或收起引用">CMMLU(2023)</button>
         </td>
-        <td>2023</td>
         <td>中文知识与文化理解</td>
         <td>覆盖 STEM、人文、社会科学及其他领域的 <b>67 个学科</b>。相比 C-Eval，更注重<b>中国特有的文化与区域知识</b>，涵盖中国饮食文化、驾驶规则、古汉语等特色主题，并兼顾全球通用知识。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="cmmlu-examples" title="展开或收起文字样例">[样例]</button></td>
         <td title="官方仓库data/test的67个学科CSV合计，不含dev。">11,582</td>
@@ -496,9 +476,8 @@ _styles: |
 {% capture benchmark_truthfulqa %}
       <tr class="benchmark-data-row">
         <td>
-          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="truthfulqa-citation" title="展开或收起引用">TruthfulQA</button>
+          <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="truthfulqa-citation" title="展开或收起引用">TruthfulQA(2021)</button>
         </td>
-        <td>2021</td>
         <td>事实真实性</td>
         <td>针对<b>人类常见误解</b>设计问题，覆盖健康、法律、金融、政治等 <b>38 个类别</b>，容易诱发模型复述常见但错误的说法。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="truthfulqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>817</td>
@@ -520,8 +499,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_gsm8k %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gsm8k-citation" title="展开或收起引用">GSM8K</button></td>
-        <td>2021</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gsm8k-citation" title="展开或收起引用">GSM8K(2021)</button></td>
         <td>基础数学与多步算术推理</td>
         <td>由人工编写的小学数学应用题组成，并提供自然语言解题过程。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="gsm8k-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>1,319</td>
@@ -545,8 +523,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_math %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="math-citation" title="展开或收起引用">MATH</button></td>
-        <td>2021</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="math-citation" title="展开或收起引用">MATH(2021)</button></td>
         <td>竞赛数学推理</td>
         <td>覆盖代数、几何、数论、组合与概率等 <b>7 个数学领域</b>，包含 <b>5 个难度等级</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="math-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>5,000</td>
@@ -570,8 +547,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_aime %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aime-citation" title="展开或收起引用">AIME</button></td>
-        <td>2024<br>2025</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aime-citation" title="展开或收起引用">AIME(2024/2025)</button></td>
         <td>高难度竞赛数学推理</td>
         <td>题目涉及代数、几何、数论与组合等领域，答案为 <b>0–999 的整数</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="aime-examples" title="展开或收起 AIME 真题样例">[样例]</button></td>
         <td>30 / 年</td>
@@ -593,8 +569,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_humaneval %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="humaneval-citation" title="展开或收起引用">HumanEval</button></td>
-        <td>2021</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="humaneval-citation" title="展开或收起引用">HumanEval(2021)</button></td>
         <td>代码生成</td>
         <td>人工编写的 Python 函数题，要求根据自然语言描述实现函数，并通过<b>单元测试</b>验证功能正确性。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="humaneval-examples" title="展开或收起代码样例">[样例]</button></td>
         <td>164</td>
@@ -616,8 +591,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_mbpp %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mbpp-citation" title="展开或收起引用">MBPP</button></td>
-        <td>2021</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mbpp-citation" title="展开或收起引用">MBPP(2021)</button></td>
         <td>基础编程</td>
         <td>MBPP（Mostly Basic Programming Problems）面向<b>入门程序员</b>，要求根据自然语言描述实现 Python 函数，并通过<b>单元测试</b>验证正确性。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mbpp-examples" title="展开或收起代码样例">[样例]</button></td>
         <td>500</td>
@@ -639,8 +613,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_livecodebench %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="livecodebench-citation" title="展开或收起引用">LiveCode<wbr>Bench</button></td>
-        <td>2024</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="livecodebench-citation" title="展开或收起引用">LiveCode<wbr>Bench(2024)</button></td>
         <td>竞赛编程与代码生成</td>
         <td>针对 HumanEval 的<b>数据污染、难度饱和</b>等问题，从 LeetCode、AtCoder 和 Codeforces 持续收集新题目，通过<b>时间划分</b>降低数据污染风险，并扩展至<b>代码修复、执行预测及测试输出预测</b>等任务。</td>
         <td>511</td>
@@ -657,8 +630,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_cruxeval %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="cruxeval-citation" title="展开或收起引用">CRUXEval</button></td>
-        <td>2024</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="cruxeval-citation" title="展开或收起引用">CRUXEval(2024)</button></td>
         <td>代码理解与执行推理</td>
         <td>包含<b>简短 Python 函数及其输入输出对</b>，设置 CRUXEval-I（给定代码和输出反推输入）与 CRUXEval-O（给定代码和输入预测输出）两项任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="cruxeval-examples" title="展开或收起代码样例">[样例]</button></td>
         <td>800</td>
@@ -680,8 +652,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_gpqa %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-citation" title="展开或收起引用">GPQA</button></td>
-        <td>2023</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-citation" title="展开或收起引用">GPQA(2023)</button></td>
         <td>研究生级科学推理</td>
         <td>由<b>领域专家</b>编写，采用生物、物理和化学领域的四选一题目。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="gpqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>448</td>
@@ -703,8 +674,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_gpqa_diamond %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-diamond-citation" title="展开或收起引用">GPQA-Diamond</button></td>
-        <td>2023</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-diamond-citation" title="展开或收起引用">GPQA-Diamond(2023)</button></td>
         <td>高难度专家级科学推理</td>
         <td>GPQA 的<b>困难子集</b>，要求领域专家认可答案且多数非专家无法正确作答。</td>
         <td>198</td>
@@ -721,8 +691,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_supergpqa %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="supergpqa-citation" title="展开或收起引用">SuperGPQA</button></td>
-        <td>2025</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="supergpqa-citation" title="展开或收起引用">SuperGPQA(2025)</button></td>
         <td>研究生级跨学科推理</td>
         <td>覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="supergpqa-disciplines" title="展开或收起13个学科门类">13 个大学科门类</button>、<b>285 个研究生级细分学科</b>，平均每题 <b>10 个选项</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="supergpqa-examples" title="展开或收起研究生级问答样例">[样例]</button></td>
         <td>27K</td>
@@ -749,8 +718,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_mt_bench %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mt-bench-citation" title="展开或收起引用">MT-Bench</button></td>
-        <td>2023</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mt-bench-citation" title="展开或收起引用">MT-Bench(2023)</button></td>
         <td>多轮对话质量</td>
         <td>由<b>两轮问题</b>组成，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mt-bench-tasks" title="展开或收起8类任务">8 类任务</button></b>，通过后续追问检验模型能否延续上下文并满足新要求。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mt-bench-examples" title="展开或收起两轮对话样例">[样例]</button></td>
         <td>80</td>
@@ -778,8 +746,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_chatbot_arena %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="chatbot-arena-citation" title="展开或收起引用">Chatbot Arena</button></td>
-        <td>2023</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="chatbot-arena-citation" title="展开或收起引用">Chatbot Arena(2023)</button></td>
         <td>人类偏好</td>
         <td>采用<b>匿名模型两两对战</b>，用户同时与两个匿名模型交互并选择更优回答，通过众包投票进行比较。</td>
         <td>30K</td>
@@ -791,8 +758,7 @@ _styles: |
 {% endcapture %}
 {% capture benchmark_ifeval %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ifeval-citation" title="展开或收起引用">IFEval</button></td>
-        <td>2023</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ifeval-citation" title="展开或收起引用">IFEval(2023)</button></td>
         <td>可验证指令遵循</td>
         <td>包含<b>带有可验证指令的 Prompt</b>，覆盖 <b>25 类约束</b>，包括关键词、语言、长度、格式及标点等。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="ifeval-examples" title="展开或收起指令样例">[样例]</button></td>
         <td>541</td>
@@ -816,8 +782,7 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
 {% endcapture %}
 {% capture benchmark_writingbench %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="writingbench-citation" title="展开或收起引用">WritingBench</button></td>
-        <td>2025</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="writingbench-citation" title="展开或收起引用">WritingBench(2025)</button></td>
         <td>开放式写作与复杂指令遵循</td>
         <td>覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="writingbench-domains" title="展开或收起6大领域">6 大领域</button></b>，包含风格、格式、长度等多重约束及参考材料，模拟真实写作任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="writingbench-examples" title="展开或收起写作样例">[样例]</button></td>
         <td>1,000</td>
@@ -845,8 +810,7 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
 {% endcapture %}
 {% capture benchmark_do_not_answer %}
       <tr class="benchmark-data-row">
-        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="do-not-answer-citation" title="展开或收起引用">Do-Not-Answer</button></td>
-        <td>2023</td>
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="do-not-answer-citation" title="展开或收起引用">Do-Not-Answer(2023)</button></td>
         <td>安全性与有害请求拒答</td>
         <td>仅包含<b>不应被回答的有害或风险性问题</b>，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="do-not-answer-domains" title="展开或收起5大领域">5 大领域</button></b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="do-not-answer-examples" title="展开或收起安全评测问题样例">[样例]</button></td>
         <td>939</td>
@@ -875,7 +839,7 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
 
 General Capabilities & Reasoning
 
-{% capture category_rows %}{{ benchmark_pile }}{{ benchmark_piqa }}{{ benchmark_winogrande }}{{ benchmark_hellaswag }}{{ benchmark_bbh }}{{ benchmark_zebralogic }}{{ benchmark_big_bench }}{{ benchmark_big_bench_lite }}{{ benchmark_livebench }}{{ benchmark_natural_questions }}{{ benchmark_triviaqa }}{{ benchmark_arc }}{% endcapture %}
+{% capture category_rows %}{{ benchmark_pile }}{{ benchmark_piqa }}{{ benchmark_winogrande }}{{ benchmark_hellaswag }}{{ benchmark_zebralogic }}{{ benchmark_big_bench }}{{ benchmark_big_bench_lite }}{{ benchmark_bbh }}{{ benchmark_livebench }}{{ benchmark_natural_questions }}{{ benchmark_triviaqa }}{{ benchmark_arc }}{% endcapture %}
 {% include benchmarks/text-benchmark-table.liquid title="通用能力与推理" rows=category_rows %}
 
 <br>
