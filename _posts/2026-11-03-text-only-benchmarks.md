@@ -420,7 +420,12 @@ _styles: |
         <td>人类标准化考试</td>
         <td>题目涵盖中国高考、SAT、LSAT、数学竞赛及公务员考试等，包含客观选择题和填空题。</td>
         <td title="原论文统计的评测样本规模。">8,062</td>
-        <td title="按原论文：选择题使用Accuracy，填空题使用EM和F1。">Accuracy<br>EM / F1</td>
+        <td title="按原论文：选择题使用Accuracy，填空题使用EM和F1。"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="agieval-performance" title="展开或收起 Qwen 系列模型的 AGIEval v1.1 Accuracy 柱状图">Accuracy</button><br>EM / F1</td>
+      </tr>
+      <tr id="agieval-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/agieval-qwen.liquid %}
+        </td>
       </tr>
       <tr id="agieval-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">Zhong et al. <em>AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models.</em> arXiv:2304.06364, 2023. <a href="https://arxiv.org/abs/2304.06364">论文链接</a> · <a href="https://github.com/ruixiangcui/AGIEval">官方仓库</a> · <a href="https://github.com/ruixiangcui/AGIEval/tree/main/data/v1">原版数据</a>。规模按原论文 §3.3.1 的 8,062 道评测题统计；仓库后续版本及输入变体的文件条数可能不同。指标按原论文区分：选择题使用 Accuracy，填空题使用 EM / F1。</td>
@@ -432,8 +437,8 @@ _styles: |
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ceval-citation" title="展开或收起引用">C-Eval (2023)</button>
         </td>
         <td>中文多学科知识</td>
-        <td>C-Eval（Chinese Evaluation Suite）覆盖 STEM、人文、社会科学等 <b>52 个学科</b>的四选一题目，包含<b>初中、高中、大学和专业</b>四个难度层级。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="ceval-examples" title="展开或收起文字样例">[样例]</button></td>
-        <td title="52个学科的test划分合计；不含dev和val。">12,342</td>
+        <td>覆盖 STEM、人文、社会科学等 <b>52 个学科</b>的四选一题目，包含<b>初中、高中、大学和专业</b>四个难度层级。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="ceval-examples" title="展开或收起文字样例">[样例]</button></td>
+        <td title="52个学科的test划分合计；不含dev和val。">12K</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="ceval-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="ceval-examples" class="benchmark-examples-row" hidden>
@@ -447,7 +452,7 @@ _styles: |
         </td>
       </tr>
       <tr id="ceval-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Huang et al. <em>C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.</em> NeurIPS, 2023. <a href="https://arxiv.org/abs/2305.08322">论文链接</a> · <a href="https://cevalbenchmark.com/">官方网站</a> · <a href="https://huggingface.co/datasets/ceval/ceval-exam">数据集</a>。规模为 52 个学科的 test 划分合计 12,342 题，不含 dev 和 val；13,948 为所有划分的总题数。</td>
+        <td colspan="5"><b>C-Eval:</b>Chinese Evaluation Suite <br> Huang et al. <em>C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.</em> NeurIPS, 2023. <a href="https://arxiv.org/abs/2305.08322">论文链接</a> · <a href="https://cevalbenchmark.com/">官方网站</a> · <a href="https://huggingface.co/datasets/ceval/ceval-exam">数据集</a>。规模为 52 个学科的 test 划分合计 12,342 题，不含 dev 和 val；13,948 为所有划分的总题数。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_cmmlu %}
@@ -471,7 +476,7 @@ _styles: |
         </td>
       </tr>
       <tr id="cmmlu-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Li et al. <em>CMMLU: Measuring Massive Multitask Language Understanding in Chinese.</em> arXiv:2306.09212, 2023. <a href="https://arxiv.org/abs/2306.09212">论文链接</a> · <a href="https://github.com/haonan-li/CMMLU">官方仓库</a> · <a href="https://github.com/haonan-li/CMMLU/tree/master/data/test">测试集</a>。规模按官方仓库 data/test 中 67 个学科的 CSV 样本统计，合计 11,582 题，不含用于少样本提示的 dev 划分。</td>
+        <td colspan="5">Li et al. <em>CMMLU: Measuring Massive Multitask Language Understanding in Chinese.</em> arXiv:2306.09212, 2023. <a href="https://arxiv.org/abs/2306.09212">论文链接</a> · <a href="https://github.com/haonan-li/CMMLU">官方仓库</a> · <a href="https://github.com/haonan-li/CMMLU/tree/master/data/test">测试集</a>。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_truthfulqa %}
@@ -896,6 +901,9 @@ Instruction Following & Human Alignment
   );
   window.buildTheoremQAQwenOption = (
     {% include charts/theoremqa-qwen.chart.js %}
+  );
+  window.buildAGIEvalQwenOption = (
+    {% include charts/agieval-qwen.chart.js %}
   );
   window.buildMMLUQwenOption = (
     {% include charts/mmlu-qwen.chart.js %}
