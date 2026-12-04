@@ -6,14 +6,14 @@ function buildOption(data) {
 
   return {
     title: [
-      { text: "MATH · Qwen 系列 7B–8B", subtext: "Accuracy (%) ↑" },
-      { text: "", show: false }
+      { text: "MATH · Qwen 系列 7B–9B", subtext: "Accuracy (%) ↑" },
+      { text: "Qwen3-8B 与 Qwen3.5-9B 使用 thinking 模式" }
     ],
     xAxis: {
       type: "category",
       data: data.map(function (row) { return row.model; }),
       axisLabel: {
-        formatter: function (name) { return name.replace(/^Qwen-?/, "Qwen\n"); }
+        formatter: function (name) { return name.replace(/^Qwen-?/, "Qwen\n").replace("(thinking)", "\n(thinking)"); }
       }
     },
     yAxis: {
