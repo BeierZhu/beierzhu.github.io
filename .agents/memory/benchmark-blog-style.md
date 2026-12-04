@@ -33,7 +33,7 @@ description: User-approved editorial presentation for the Chinese text-only benc
 
 **How to apply:** 新增或修改该博客的主表格时，沿用 Table 1 的列宽比例，避免各节列位置错开。
 
-测评 II、III 的主表采用紧凑的年份展示：表头为“年份”，年份只保留数字；缩窄年份列，将省出的空间留给简介。测评 I 不设年份列，年份用英文半角括号 `()` 显示在 benchmark 名称下方第二行。
+测评 II、III 的主表采用紧凑的年份展示：表头为“年份”，年份只保留数字；缩窄年份列，将省出的空间留给简介。测评 I 不设年份列，年份用英文半角括号 `()` 显示在 benchmark 名称下方第二行，不加粗。
 
 **Why:** 用户认可测评 I 的调整后，要求测评 II 和 III 也按相同方式修改。
 
