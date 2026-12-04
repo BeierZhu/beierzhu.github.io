@@ -125,17 +125,22 @@ _styles: |
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="triviaqa-citation" title="展开或收起引用">TriviaQA (2017)</button>
         </td>
         <td>知识问答与阅读理解</td>
-        <td>问题由<b>知识问答爱好者编写</b>，配有从 Wikipedia 和网页收集的证据文档。问题与证据之间常存在词汇差异，需要整合多句话定位答案。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="triviaqa-examples" title="展开或收起文字样例">[样例]</button></td>
-        <td title="Unfiltered 版本">10,832</td>
-        <td>EM / F1</td>
+        <td>问题由<b>知识问答爱好者编写</b>，配有从 Wikipedia 和网页收集的证据文档。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="triviaqa-examples" title="展开或收起文字样例">[样例]</button></td>
+        <td title="Unfiltered 版本">11K</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="triviaqa-performance" title="展开或收起 Qwen 系列模型的 EM 柱状图">EM</button> </td>
       </tr>
       <tr id="triviaqa-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
           {% include benchmarks/triviaqa-examples.liquid %}
         </td>
       </tr>
+      <tr id="triviaqa-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/triviaqa-qwen.liquid %}
+        </td>
+      </tr>
       <tr id="triviaqa-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Joshi et al. <em>TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension.</em> ACL, 2017. <a href="https://aclanthology.org/P17-1147/">论文链接</a> · <a href="https://nlp.cs.washington.edu/triviaqa/">数据集主页</a>。规模采用 <a href="https://huggingface.co/datasets/mandarjoshi/trivia_qa/viewer/unfiltered/test">Unfiltered 版本</a>。</td>
+        <td colspan="5">Joshi et al. <em>TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension.</em> ACL, 2017. <a href="https://aclanthology.org/P17-1147/">论文链接</a> · <a href="https://nlp.cs.washington.edu/triviaqa/">数据集主页</a>。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_piqa %}
@@ -797,7 +802,7 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ifbench-citation" title="展开或收起详细信息与样例">IFBench (2025)</button></td>
         <td>未见约束泛化</td>
-        <td>针对模型容易过拟合固定指令约束的问题，设计 <b>58 种全新的可验证分布外（OOD）约束</b>，覆盖计数、比例、词汇、句子、格式、自定义及内容复制 <b>7 类能力</b>，并与留出的 WildChat 指令组合。</td>
+        <td>针对模型容易过拟合 IFEval 的问题，设计 <b>58 种全新的可验证分布外（OOD）约束</b>，覆盖计数、比例、词汇、句子、格式、自定义及内容复制 <b>7 类能力</b>，并与留出的 WildChat 指令组合。</td>
         <td>300</td>
         <td>Strict / Loose Accuracy</td>
       </tr>
@@ -905,6 +910,9 @@ Instruction Following & Human Alignment
 <script>
   window.buildNaturalQuestionsQwenOption = (
     {% include charts/natural-questions-qwen.chart.js %}
+  );
+  window.buildTriviaQAQwenOption = (
+    {% include charts/triviaqa-qwen.chart.js %}
   );
   window.buildWinoGrandeQwenOption = (
     {% include charts/winogrande-qwen.chart.js %}
