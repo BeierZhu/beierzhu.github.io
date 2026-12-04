@@ -456,8 +456,8 @@ _styles: |
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="cmmlu-citation" title="展开或收起引用">CMMLU (2023)</button>
         </td>
         <td>中文知识与文化理解</td>
-        <td>覆盖 STEM、人文、社会科学及其他领域的 <b>67 个学科</b>。相比 C-Eval，更注重<b>中国特有的文化与区域知识</b>，涵盖中国饮食文化、驾驶规则、古汉语等特色主题，并兼顾全球通用知识。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="cmmlu-examples" title="展开或收起文字样例">[样例]</button></td>
-        <td title="官方仓库data/test的67个学科CSV合计，不含dev。">11,582</td>
+        <td>相比 C-Eval，更注重<b>中国特有的文化与区域知识</b>，比如中国饮食文化、驾驶规则、古汉语等特色主题。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="cmmlu-examples" title="展开或收起文字样例">[样例]</button></td>
+        <td title="官方仓库data/test的67个学科CSV合计，不含dev。">12K</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="cmmlu-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="cmmlu-examples" class="benchmark-examples-row" hidden>

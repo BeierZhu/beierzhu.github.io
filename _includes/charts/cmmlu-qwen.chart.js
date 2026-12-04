@@ -6,7 +6,7 @@ function buildOption(data) {
 
   return {
     title: [
-      { text: "CMMLU · Qwen 系列 7B", subtext: "Accuracy (%) ↑" },
+      { text: "CMMLU · Qwen 系列 7B–9B", subtext: "Accuracy (%) ↑" },
       { text: "", show: false }
     ],
     xAxis: {
