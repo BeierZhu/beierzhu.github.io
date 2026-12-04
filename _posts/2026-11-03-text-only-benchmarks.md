@@ -875,7 +875,7 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
 
 General Capabilities & Reasoning
 
-{% capture category_rows %}{{ benchmark_pile }}{{ benchmark_piqa }}{{ benchmark_winogrande }}{{ benchmark_hellaswag }}{{ benchmark_bbh }}{{ benchmark_zebralogic }}{{ benchmark_big_bench }}{{ benchmark_big_bench_lite }}{{ benchmark_livebench }}{% endcapture %}
+{% capture category_rows %}{{ benchmark_pile }}{{ benchmark_piqa }}{{ benchmark_winogrande }}{{ benchmark_hellaswag }}{{ benchmark_bbh }}{{ benchmark_zebralogic }}{{ benchmark_big_bench }}{{ benchmark_big_bench_lite }}{{ benchmark_livebench }}{{ benchmark_natural_questions }}{{ benchmark_triviaqa }}{{ benchmark_arc }}{% endcapture %}
 {% include benchmarks/text-benchmark-table.liquid title="通用能力与推理" rows=category_rows %}
 
 <br>
@@ -883,7 +883,7 @@ General Capabilities & Reasoning
 
 Knowledge QA & Expert Reasoning
 
-{% capture category_rows %}{{ benchmark_natural_questions }}{{ benchmark_triviaqa }}{{ benchmark_arc }}{{ benchmark_mmlu }}{{ benchmark_mmlu_redux }}{{ benchmark_mmlu_pro }}{{ benchmark_agieval }}{{ benchmark_ceval }}{{ benchmark_cmmlu }}{{ benchmark_theoremqa }}{{ benchmark_gpqa }}{{ benchmark_gpqa_diamond }}{{ benchmark_supergpqa }}{% endcapture %}
+{% capture category_rows %}{{ benchmark_mmlu }}{{ benchmark_mmlu_redux }}{{ benchmark_mmlu_pro }}{{ benchmark_agieval }}{{ benchmark_ceval }}{{ benchmark_cmmlu }}{{ benchmark_theoremqa }}{{ benchmark_gpqa }}{{ benchmark_gpqa_diamond }}{{ benchmark_supergpqa }}{% endcapture %}
 {% include benchmarks/text-benchmark-table.liquid title="知识问答与专业推理" rows=category_rows %}
 
 <br>
