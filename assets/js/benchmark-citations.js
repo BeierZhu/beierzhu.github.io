@@ -1,4 +1,29 @@
-document.querySelectorAll(".benchmark-citation-toggle, .benchmark-datasets-toggle, .benchmark-performance-toggle, .benchmark-examples-toggle").forEach((button) => {
+// Keep existing sample content with its benchmark's details, after the reference
+// and explanatory text, rather than exposing a second disclosure control.
+document.querySelectorAll(".benchmark-examples-toggle").forEach((button) => {
+  const benchmarkRow = button.closest("tr");
+  const nameButton = benchmarkRow?.querySelector(".benchmark-citation-toggle");
+  const citationRow = nameButton && document.getElementById(nameButton.getAttribute("aria-controls"));
+  const exampleRow = document.getElementById(button.getAttribute("aria-controls"));
+  const detailCell = citationRow?.querySelector("td");
+  const exampleCell = exampleRow?.querySelector("td");
+  if (!detailCell || !exampleCell) return;
+
+  const examples = document.createElement("section");
+  examples.className = "benchmark-inline-examples";
+  examples.setAttribute("aria-label", nameButton.textContent.trim() + " 样例");
+  const heading = document.createElement("p");
+  const label = document.createElement("b");
+  label.textContent = "样例";
+  heading.append(label);
+  examples.append(heading, ...exampleCell.childNodes);
+  detailCell.append(examples);
+  exampleRow.remove();
+  button.remove();
+  nameButton.title = "展开或收起详细信息与样例";
+});
+
+document.querySelectorAll(".benchmark-citation-toggle, .benchmark-datasets-toggle, .benchmark-performance-toggle").forEach((button) => {
   const detailRow = document.getElementById(button.getAttribute("aria-controls"));
   if (!detailRow) return;
 
