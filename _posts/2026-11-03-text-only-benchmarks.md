@@ -361,8 +361,8 @@ _styles: |
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmlu-citation" title="展开或收起引用">MMLU (2020)</button>
         </td>
         <td>多学科知识</td>
-        <td>MMLU（Massive Multitask Language Understanding）涵盖 <b>57 个学科的四选一题目</b>，涉及 STEM、人文、社会科学及专业领域。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmlu-examples" title="展开或收起文字样例">[样例]</button></td>
-        <td>14,042</td>
+        <td>涵盖 <b>57 个学科的四选一题目</b>，涉及 STEM、人文、社会科学及专业领域。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmlu-examples" title="展开或收起文字样例">[样例]</button></td>
+        <td>14K</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmlu-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="mmlu-examples" class="benchmark-examples-row" hidden>
@@ -376,7 +376,7 @@ _styles: |
         </td>
       </tr>
       <tr id="mmlu-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Hendrycks et al. <em>Measuring Massive Multitask Language Understanding.</em> ICLR, 2021（预印本于 2020 年发布）。<a href="https://arxiv.org/abs/2009.03300">论文链接</a> · <a href="https://github.com/hendrycks/test">官方仓库</a> · <a href="https://huggingface.co/datasets/cais/mmlu/viewer/all/test">测试集</a>。</td>
+        <td colspan="5"><b>MMLU:</b> Massive Multitask Language Understanding <br>Hendrycks et al. <em>Measuring Massive Multitask Language Understanding.</em> ICLR, 2021（预印本于 2020 年发布）。<a href="https://arxiv.org/abs/2009.03300">论文链接</a> · <a href="https://github.com/hendrycks/test">官方仓库</a> · <a href="https://huggingface.co/datasets/cais/mmlu/viewer/all/test">测试集</a>。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_mmlu_redux %}
@@ -384,7 +384,7 @@ _styles: |
         <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmlu-redux-citation" title="展开或收起引用">MMLU-Redux (2024)</button>
         </td>
-        <td>多学科知识（修正版）</td>
+        <td>多学科知识</td>
         <td>对 MMLU 进行<b>人工审核与重新标注</b>，纠正错误答案与歧义题目；抽样发现约 <b>6.49%</b> 的题目存在错误。</td>
         <td title="MMLU-Redux 2.0：57个学科，每科100条测试样本。">5,700</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmlu-redux-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
@@ -395,7 +395,7 @@ _styles: |
         </td>
       </tr>
       <tr id="mmlu-redux-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Gema et al. <em>Are We Done with MMLU?</em> NAACL-HLT, 2025（预印本于 2024 年发布）。<a href="https://arxiv.org/abs/2406.04127">论文链接</a> · <a href="https://github.com/aryopg/mmlu-redux">官方仓库</a> · <a href="https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0">数据集</a>。规模按 MMLU-Redux 2.0 统计，包含 57 个学科、每科 100 条测试样本；6.49% 是对原 MMLU 题目错误比例的估计。</td>
+        <td colspan="5">Gema et al. <em>Are We Done with MMLU?</em> NAACL-HLT, 2025（预印本于 2024 年发布）。<a href="https://arxiv.org/abs/2406.04127">论文链接</a> · <a href="https://github.com/aryopg/mmlu-redux">官方仓库</a> · <a href="https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0">数据集</a>。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_mmlu_pro %}
@@ -404,8 +404,8 @@ _styles: |
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmlu-pro-citation" title="展开或收起引用">MMLU-Pro (2024)</button>
         </td>
         <td>高难度多学科推理</td>
-        <td>MMLU 的增强版，覆盖 <b>14 个学科领域</b>，通过引入更复杂的问题、将选项从 <b>4 个增加至 10 个</b>，并过滤简单及存在噪声的题目，提高评测的<b>区分度</b>。</td>
-        <td>12,032</td>
+        <td>MMLU 的增强版，覆盖 <b>14 个学科领域</b>，引入更复杂的问题、将选项从 <b>4 个增加至 10 个</b>，并过滤简单及错误题目。</td>
+        <td>12K </td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmlu-pro-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="mmlu-pro-performance" class="benchmark-performance-row" hidden>
