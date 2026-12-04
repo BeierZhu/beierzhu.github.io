@@ -27,7 +27,7 @@ description: User-approved editorial presentation for the Chinese text-only benc
 
 **How to apply:** 新增或修改该博客的主表格时，沿用 Table 1 的列宽比例，避免各节列位置错开。
 
-测评 I、II、III 的主表采用紧凑的年份展示：表头为“发布年”，年份只保留数字；缩窄年份列，将省出的空间留给简介。
+测评 I、II、III 的主表采用紧凑的年份展示：表头为“年份”，年份只保留数字；缩窄年份列，将省出的空间留给简介。
 
 **Why:** 用户认可测评 I 的调整后，要求测评 II 和 III 也按相同方式修改。
 

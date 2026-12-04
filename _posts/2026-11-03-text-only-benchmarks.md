@@ -60,7 +60,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -320,7 +320,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -498,7 +498,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -547,7 +547,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -557,7 +557,7 @@ _styles: |
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gsm8k-citation" title="展开或收起引用">GSM8K</button></td>
         <td>2021</td>
-        <td>GSM8K（Grade School Math 8K）是<b>小学数学应用题基准</b>，主要评估模型的<b>多步算术推理能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="gsm8k-examples" title="展开或收起文字样例">[样例]</button></td>
+        <td><b>小学数学应用题基准</b>，评估模型的<b>多步算术推理能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="gsm8k-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>1,319</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="gsm8k-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -572,12 +572,14 @@ _styles: |
         </td>
       </tr>
       <tr id="gsm8k-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Cobbe et al. <em>Training Verifiers to Solve Math Word Problems.</em> 2021。<a href="https://arxiv.org/abs/2110.14168">论文链接</a> · <a href="https://github.com/openai/grade-school-math">官方仓库</a> · <a href="https://github.com/openai/grade-school-math/blob/master/grade_school_math/data/test.jsonl">评测题目</a>。</td>
+        <td colspan="5">
+          <b>GSM8K</b>: Grade School Math 8K <br>
+          Cobbe et al. <em>Training Verifiers to Solve Math Word Problems.</em> 2021。<a href="https://arxiv.org/abs/2110.14168">论文链接</a> · <a href="https://github.com/openai/grade-school-math">官方仓库</a> · <a href="https://github.com/openai/grade-school-math/blob/master/grade_school_math/data/test.jsonl">评测题目</a>。</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="math-citation" title="展开或收起引用">MATH</button></td>
         <td>2021</td>
-        <td>MATH（Mathematics Aptitude Test of Heuristics）是<b>高中竞赛数学评测基准</b>，覆盖代数、几何、数论、组合与概率等 <b>7 个数学领域</b>，包含 <b>5 个难度等级</b>，主要评估模型的<b>复杂数学推理能力</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="math-examples" title="展开或收起文字样例">[样例]</button></td>
+        <td><b>高中竞赛数学评测基准</b>，覆盖代数、几何、数论、组合与概率等 <b>7 个数学领域</b>，包含 <b>5 个难度等级</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="math-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>5,000</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="math-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -592,12 +594,14 @@ _styles: |
         </td>
       </tr>
       <tr id="math-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Hendrycks et al. <em>Measuring Mathematical Problem Solving With the MATH Dataset.</em> NeurIPS, 2021。<a href="https://arxiv.org/abs/2103.03874">论文链接</a> · <a href="https://github.com/hendrycks/math">官方仓库</a> · <a href="https://huggingface.co/datasets/qwedsacf/competition_math">数据集</a>。规模采用原始 MATH 的 5,000 道测试题，不含 7,500 道训练题；准确率按最终答案评估。</td>
+        <td colspan="5">
+          <b>MATH:</b> Mathematics Aptitude Test of Heuristics <br>
+          Hendrycks et al. <em>Measuring Mathematical Problem Solving With the MATH Dataset.</em> NeurIPS, 2021。<a href="https://arxiv.org/abs/2103.03874">论文链接</a> · <a href="https://github.com/hendrycks/math">官方仓库</a> · <a href="https://huggingface.co/datasets/qwedsacf/competition_math">数据集</a>。</td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aime-citation" title="展开或收起引用">AIME</button></td>
         <td>2024<br>2025</td>
-        <td>AIME（American Invitational Mathematics Examination）是<b>高中竞赛数学评测</b>，题目涉及代数、几何、数论与组合等领域，答案为 <b>0–999 的整数</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="aime-examples" title="展开或收起 AIME 真题样例">[样例]</button></td>
+        <td><b>高中竞赛数学评测</b>，题目涉及代数、几何、数论与组合等领域，答案为 <b>0–999 的整数</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="aime-examples" title="展开或收起 AIME 真题样例">[样例]</button></td>
         <td>30 / 年</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aime-performance" title="展开或收起六个 Qwen 模型在 AIME 2024 与 AIME 2025 的 AVG@64 柱状图">AVG@64</button></td>
       </tr>
@@ -634,7 +638,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -736,7 +740,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -823,7 +827,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -933,7 +937,7 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>

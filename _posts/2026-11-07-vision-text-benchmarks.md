@@ -75,7 +75,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -511,7 +511,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -582,7 +582,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -666,7 +666,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -850,7 +850,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -1131,7 +1131,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -1237,7 +1237,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -1391,7 +1391,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -1526,7 +1526,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
@@ -1594,7 +1594,7 @@ _styles: |
     <thead>
       <tr>
         <th scope="col">名称</th>
-        <th scope="col">发布年</th>
+        <th scope="col">年份</th>
         <th scope="col">简介</th>
         <th scope="col">规模</th>
         <th scope="col">评测指标</th>
