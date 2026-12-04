@@ -793,6 +793,20 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
 </td>
       </tr>
 {% endcapture %}
+{% capture benchmark_ifbench %}
+      <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ifbench-citation" title="展开或收起详细信息与样例">IFBench (2025)</button></td>
+        <td>未见约束泛化</td>
+        <td>针对模型容易过拟合固定指令约束的问题，设计 <b>58 种全新的可验证分布外（OOD）约束</b>，覆盖计数、比例、词汇、句子、格式、自定义及内容复制 <b>7 类能力</b>，并与留出的 WildChat 指令组合。</td>
+        <td>300</td>
+        <td>Strict / Loose Accuracy</td>
+      </tr>
+      <tr id="ifbench-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/ifbench-details.liquid %}
+        </td>
+      </tr>
+{% endcapture %}
 {% capture benchmark_writingbench %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="writingbench-citation" title="展开或收起引用">WritingBench (2025)</button></td>
@@ -884,7 +898,7 @@ Code Understanding & Generation
 
 Instruction Following & Human Alignment
 
-{% capture category_rows %}{{ benchmark_ifeval }}{{ benchmark_writingbench }}{{ benchmark_mt_bench }}{{ benchmark_chatbot_arena }}{{ benchmark_truthfulqa }}{{ benchmark_do_not_answer }}{% endcapture %}
+{% capture category_rows %}{{ benchmark_ifeval }}{{ benchmark_ifbench }}{{ benchmark_writingbench }}{{ benchmark_mt_bench }}{{ benchmark_chatbot_arena }}{{ benchmark_truthfulqa }}{{ benchmark_do_not_answer }}{% endcapture %}
 {% include benchmarks/text-benchmark-table.liquid title="指令遵循与人类对齐" rows=category_rows %}
 
 <script src="{{ '/assets/js/benchmark-citations.js' | relative_url }}" defer></script>

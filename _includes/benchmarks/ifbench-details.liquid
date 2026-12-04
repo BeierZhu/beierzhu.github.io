@@ -1,0 +1,34 @@
+<p>Pyatkin et al. <em>Generalizing Verifiable Instruction Following.</em> NeurIPS 2025, Datasets and Benchmarks Track。<a href="https://arxiv.org/abs/2507.02833">论文链接</a> · <a href="https://github.com/allenai/IFBench">官方代码与数据集</a>。</p>
+
+<p><b>数据构成：</b>将 58 种全新的可验证分布外（OOD）约束与留出的 WildChat 指令组合，构建 300 条评测样本。约束覆盖计数、比例、词汇、句子、格式、自定义及内容复制 7 类。</p>
+
+<p><b>评测方式：</b></p>
+<ul>
+  <li><b>Strict Accuracy：</b>严格检查原始输出是否满足约束。</li>
+  <li><b>Loose Accuracy：</b>对输出进行一定清理（如移除首尾行及部分格式修饰）后，再检查约束是否满足。</li>
+  <li>支持 Single-turn 和 Multi-turn 两种评测设置。</li>
+</ul>
+
+<p><b>与 IFEval 的区别：</b>IFBench 不是简单增加指令约束数量，而是考察模型是否真正学会精确指令遵循（Precise Instruction Following），而非记住 IFEval 中的固定约束模板。</p>
+<div class="table-responsive">
+  <table aria-label="IFEval 与 IFBench 对比">
+    <thead>
+      <tr><th scope="col">对比</th><th scope="col">IFEval</th><th scope="col">IFBench</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">核心目标</th><td>精确指令遵循</td><td>指令遵循泛化</td></tr>
+      <tr><th scope="row">约束类型</th><td>25 种已知模板</td><td>58 种全新 OOD 模板</td></tr>
+      <tr><th scope="row">主要考察</th><td>能否遵循指定约束</td><td>能否泛化到未见约束</td></tr>
+      <tr><th scope="row">数据规模</th><td>541</td><td>300</td></tr>
+      <tr><th scope="row">评测</th><td>Strict / Loose</td><td>Strict / Loose</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<section class="benchmark-inline-examples" aria-label="IFBench 样例">
+  <div class="benchmark-inline-examples-heading"><b>样例</b></div>
+  <div class="benchmark-inline-examples-content">
+    <div lang="en">Maintain a 2:1 ratio of declarative to interrogative sentences.</div>
+    <div>要求生成内容中陈述句与疑问句的数量保持 2:1。</div>
+  </div>
+</section>
