@@ -1,0 +1,25 @@
+<div class="table-responsive benchmark-preview-table" markdown="0">
+  <table aria-label="{{ include.title }}基准">
+    <colgroup>
+      <col style="width: 14%">
+      <col style="width: 6%">
+      <col style="width: 15%">
+      <col style="width: 46%">
+      <col style="width: 7%">
+      <col style="width: 12%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th scope="col">名称</th>
+        <th scope="col">年份</th>
+        <th scope="col">核心能力</th>
+        <th scope="col">简介</th>
+        <th scope="col">规模</th>
+        <th scope="col">评测指标</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{ include.rows | replace: 'colspan="5"', 'colspan="6"' }}
+    </tbody>
+  </table>
+</div>
