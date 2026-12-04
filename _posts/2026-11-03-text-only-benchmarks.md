@@ -616,7 +616,7 @@ _styles: |
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="livecodebench-citation" title="展开或收起引用">LiveCode<wbr>Bench (2024)</button></td>
         <td>竞赛编程与代码生成</td>
-        <td>针对 HumanEval 的<b>数据污染、难度饱和</b>问题，从 LeetCode等网站持续收集新题目，通过<b>时间划分</b>降低数据污染风险，并扩展至<b>代码修复、执行预测及测试输出预测</b>任务。</td>
+        <td>针对<b>数据污染、难度饱和</b>问题，从 LeetCode等网站持续收集新题，并扩展至<b>代码修复、执行预测及测试输出预测</b>任务。</td>
         <td>511</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="livecodebench-performance" title="展开或收起 Qwen 系列模型的 Pass@1 柱状图">Pass@1</button></td>
       </tr>
@@ -632,8 +632,8 @@ _styles: |
 {% capture benchmark_cruxeval %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="cruxeval-citation" title="展开或收起引用">CRUXEval (2024)</button></td>
-        <td>代码理解与执行推理</td>
-        <td>包含<b>简短 Python 函数及其输入输出对</b>，设置 CRUXEval-I（给定代码和输出反推输入）与 CRUXEval-O（给定代码和输入预测输出）两项任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="cruxeval-examples" title="展开或收起代码样例">[样例]</button></td>
+        <td>Python 代码理解与执行推理</td>
+        <td>给定简短函数，设置 CRUXEval-I（通过输出反推输入）与 CRUXEval-O（通过输入预测输出）两项任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="cruxeval-examples" title="展开或收起代码样例">[样例]</button></td>
         <td>800</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="cruxeval-performance" title="展开或收起 Qwen 系列模型的 CRUXEval-O Accuracy 柱状图">CRUXEval-O</button></td>
       </tr>
@@ -648,7 +648,9 @@ _styles: |
         </td>
       </tr>
       <tr id="cruxeval-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Gu et al. <em>CRUXEval: A Benchmark for Code Reasoning, Understanding and Execution.</em> ICML, 2024。<a href="https://proceedings.mlr.press/v235/gu24c.html">论文链接</a> · <a href="https://crux-eval.github.io/">项目主页</a> · <a href="https://github.com/facebookresearch/cruxeval">官方仓库</a>。CRUXEval 全称为 Code Reasoning, Understanding, and eXecution Evaluation，包含 CRUXEval-I（Input Prediction）和 CRUXEval-O（Output Prediction）两项任务；样例展示同一 Python 函数的输出预测与输入反推。</td>
+        <td colspan="5">
+          <b>CRUXEval:</b> Code Reasoning, Understanding, and eXecution Evaluation
+          <br>Gu et al. <em>CRUXEval: A Benchmark for Code Reasoning, Understanding and Execution.</em> ICML, 2024。<a href="https://proceedings.mlr.press/v235/gu24c.html">论文链接</a> · <a href="https://crux-eval.github.io/">项目主页</a> · <a href="https://github.com/facebookresearch/cruxeval">官方仓库</a>。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_gpqa %}
