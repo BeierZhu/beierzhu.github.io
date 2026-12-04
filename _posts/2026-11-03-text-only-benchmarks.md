@@ -609,14 +609,14 @@ _styles: |
         </td>
       </tr>
       <tr id="mbpp-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5"><b>MBPP:</b> Mostly Basic Programming Problems <br> Austin et al. <em>Program Synthesis with Large Language Models.</em> 2021。<a href="https://arxiv.org/abs/2108.07732">论文链接</a> · <a href="https://github.com/google-research/google-research/tree/master/mbpp">官方仓库</a> · <a href="https://github.com/google-research/google-research/blob/master/mbpp/mbpp.jsonl">评测题目</a>。规模采用原始 MBPP 的 500 道测试题（task_id 11–510），不混入训练、验证及提示示例，也不采用 sanitized 子集规模；样例对应 task_id 56，示例实现按截图展示。</td>
+        <td colspan="5"><b>MBPP:</b> Mostly Basic Programming Problems <br> Austin et al. <em>Program Synthesis with Large Language Models.</em> 2021。<a href="https://arxiv.org/abs/2108.07732">论文链接</a> · <a href="https://github.com/google-research/google-research/tree/master/mbpp">官方仓库</a> · <a href="https://github.com/google-research/google-research/blob/master/mbpp/mbpp.jsonl">评测题目</a></td>
       </tr>
 {% endcapture %}
 {% capture benchmark_livecodebench %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="livecodebench-citation" title="展开或收起引用">LiveCode<wbr>Bench (2024)</button></td>
         <td>竞赛编程与代码生成</td>
-        <td>针对 HumanEval 的<b>数据污染、难度饱和</b>等问题，从 LeetCode、AtCoder 和 Codeforces 持续收集新题目，通过<b>时间划分</b>降低数据污染风险，并扩展至<b>代码修复、执行预测及测试输出预测</b>等任务。</td>
+        <td>针对 HumanEval 的<b>数据污染、难度饱和</b>问题，从 LeetCode等网站持续收集新题目，通过<b>时间划分</b>降低数据污染风险，并扩展至<b>代码修复、执行预测及测试输出预测</b>任务。</td>
         <td>511</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="livecodebench-performance" title="展开或收起 Qwen 系列模型的 Pass@1 柱状图">Pass@1</button></td>
       </tr>
@@ -626,7 +626,7 @@ _styles: |
         </td>
       </tr>
       <tr id="livecodebench-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Jain et al. <em>LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.</em> 2024。<a href="https://arxiv.org/abs/2403.07974">论文链接</a> · <a href="https://livecodebench.github.io/">项目主页</a> · <a href="https://github.com/LiveCodeBench/LiveCodeBench#dataset-versions">官方仓库与版本说明</a>。规模采用代码生成任务的 release_v2：511 道题，题目发布时间覆盖 2023 年 5 月至 2024 年 5 月；该基准持续更新，其他版本规模不同。此处规模说明不代表图中模型成绩采用同一版本或时间窗口。</td>
+        <td colspan="5">Jain et al. <em>LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code.</em> 2024。<a href="https://arxiv.org/abs/2403.07974">论文链接</a> · <a href="https://livecodebench.github.io/">项目主页</a> · <a href="https://github.com/LiveCodeBench/LiveCodeBench#dataset-versions">官方仓库与版本说明</a></td>
       </tr>
 {% endcapture %}
 {% capture benchmark_cruxeval %}
@@ -648,7 +648,7 @@ _styles: |
         </td>
       </tr>
       <tr id="cruxeval-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">CRUXEval（Code Reasoning, Understanding, and eXecution Evaluation），2024 年发表。包含 CRUXEval-I（Input Prediction）和 CRUXEval-O（Output Prediction）两项任务；样例展示同一 Python 函数的输出预测与输入反推。</td>
+        <td colspan="5">Gu et al. <em>CRUXEval: A Benchmark for Code Reasoning, Understanding and Execution.</em> ICML, 2024。<a href="https://proceedings.mlr.press/v235/gu24c.html">论文链接</a> · <a href="https://crux-eval.github.io/">项目主页</a> · <a href="https://github.com/facebookresearch/cruxeval">官方仓库</a>。CRUXEval 全称为 Code Reasoning, Understanding, and eXecution Evaluation，包含 CRUXEval-I（Input Prediction）和 CRUXEval-O（Output Prediction）两项任务；样例展示同一 Python 函数的输出预测与输入反推。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_gpqa %}
