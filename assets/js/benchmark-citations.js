@@ -12,11 +12,15 @@ document.querySelectorAll(".benchmark-examples-toggle").forEach((button) => {
   const examples = document.createElement("section");
   examples.className = "benchmark-inline-examples";
   examples.setAttribute("aria-label", nameButton.textContent.trim() + " 样例");
-  const heading = document.createElement("p");
+  const heading = document.createElement("div");
+  heading.className = "benchmark-inline-examples-heading";
   const label = document.createElement("b");
   label.textContent = "样例";
   heading.append(label);
-  examples.append(heading, ...exampleCell.childNodes);
+  const content = document.createElement("div");
+  content.className = "benchmark-inline-examples-content";
+  content.append(...exampleCell.childNodes);
+  examples.append(heading, content);
   detailCell.append(examples);
   exampleRow.remove();
   button.remove();

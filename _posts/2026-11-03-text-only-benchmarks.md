@@ -10,6 +10,11 @@ related_posts: false
 toc:
   beginning: true
 _styles: |
+  .benchmark-inline-examples { margin-top: .75rem; padding: .65rem .75rem; border: 1px solid var(--global-divider-color); border-radius: 4px; font-size: inherit; line-height: inherit; }
+  .benchmark-inline-examples-heading { margin: 0; padding: 0; }
+  .benchmark-inline-examples .benchmark-examples-panel { font-size: inherit; line-height: inherit; }
+  .benchmark-inline-examples-content > :first-child, .benchmark-inline-examples-content .benchmark-example:first-child > :first-child { margin-top: 0; padding-top: 0; }
+  .benchmark-inline-examples-content > :last-child { margin-bottom: 0; }
   .benchmark-preview-table table { width: 100%; min-width: 800px; table-layout: fixed; margin-bottom: 0; }
   .benchmark-preview-table thead { background-image: linear-gradient(var(--global-divider-color), var(--global-divider-color)), linear-gradient(var(--global-divider-color), var(--global-divider-color)); background-size: 100% 1px; background-position: top, bottom; background-repeat: no-repeat; }
   .benchmark-preview-table th { white-space: nowrap; text-align: left; vertical-align: middle; padding: .5rem 0; border: 0; }
