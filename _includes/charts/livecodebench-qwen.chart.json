@@ -1,6 +1,8 @@
 [
-  { "model": "Qwen1.5-7B", "pass_at_1": 6.0 },
-  { "model": "Qwen2-7B", "pass_at_1": 26.6 },
-  { "model": "Qwen2.5-7B", "pass_at_1": 28.7 },
-  { "model": "Qwen3-8B", "pass_at_1": 57.5 }
+  { "model": "Qwen1-7B", "pass_at_1": 5.87 },
+  { "model": "Qwen1.5-7B", "pass_at_1": 9.98 },
+  { "model": "Qwen2-7B", "pass_at_1": 25.83 },
+  { "model": "Qwen2.5-7B", "pass_at_1": 37.77 },
+  { "model": "Qwen3-8B(thinking)", "pass_at_1": 88 },
+  { "model": "Qwen3.5-9B(thinking)", "pass_at_1": 91.39 }
 ]

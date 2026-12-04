@@ -593,8 +593,8 @@ _styles: |
 {% capture benchmark_mbpp %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mbpp-citation" title="展开或收起引用">MBPP (2021)</button></td>
-        <td>基础编程</td>
-        <td>面向<b>入门程序员</b>，要求根据自然语言描述实现 Python 函数，并通过<b>单元测试</b>验证正确性。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mbpp-examples" title="展开或收起代码样例">[样例]</button></td>
+        <td>Python 基础编程</td>
+        <td>面向<b>入门程序员</b>，要求根据自然语言描述实现函数，并通过<b>单元测试</b>验证正确性。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mbpp-examples" title="展开或收起代码样例">[样例]</button></td>
         <td>500</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mbpp-performance" title="展开或收起 Qwen 系列模型的 Pass@1 柱状图">Pass@1</button></td>
       </tr>
