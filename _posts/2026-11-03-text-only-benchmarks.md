@@ -635,7 +635,7 @@ _styles: |
         <td>Python 代码理解与执行推理</td>
         <td>给定简短函数，设置 CRUXEval-I（通过输出反推输入）与 CRUXEval-O（通过输入预测输出）两项任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="cruxeval-examples" title="展开或收起代码样例">[样例]</button></td>
         <td>800</td>
-        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="cruxeval-performance" title="展开或收起 Qwen 系列模型的 CRUXEval-O Accuracy 柱状图">CRUXEval-O</button></td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="cruxeval-performance" title="展开或收起 Qwen 系列模型的 CRUXEval-O Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="cruxeval-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
