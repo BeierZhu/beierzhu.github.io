@@ -6,14 +6,14 @@ function buildOption(data) {
 
   return {
     title: [
-      { text: "MBPP · Qwen 系列 7B–8B", subtext: "Pass@1 (%) ↑" },
-      { text: "", show: false }
+      { text: "MBPP (base) · Qwen 系列 7B–9B", subtext: "Pass@1 (%) ↑" },
+      { text: "Qwen3-8B 与 Qwen3.5-9B 使用 thinking 模式" }
     ],
     xAxis: {
       type: "category",
       data: data.map(function (row) { return row.model; }),
       axisLabel: {
-        formatter: function (name) { return name.replace(/^Qwen-?/, "Qwen\n"); }
+        formatter: function (name) { return name.replace(/^Qwen-?/, "Qwen\n").replace("(thinking)", "\n(thinking)"); }
       }
     },
     yAxis: {

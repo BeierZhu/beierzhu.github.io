@@ -571,8 +571,8 @@ _styles: |
 {% capture benchmark_humaneval %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="humaneval-citation" title="展开或收起引用">HumanEval (2021)</button></td>
-        <td>代码生成</td>
-        <td>人工编写的 Python 函数题，要求根据自然语言描述实现函数，并通过<b>单元测试</b>验证功能正确性。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="humaneval-examples" title="展开或收起代码样例">[样例]</button></td>
+        <td>Python 代码生成</td>
+        <td>人工编写的函数题，要求根据自然语言描述实现函数，并通过<b>单元测试</b>验证功能正确性。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="humaneval-examples" title="展开或收起代码样例">[样例]</button></td>
         <td>164</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="humaneval-performance" title="展开或收起 Qwen 系列模型的 Pass@1 柱状图">Pass@1</button></td>
       </tr>
@@ -594,7 +594,7 @@ _styles: |
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mbpp-citation" title="展开或收起引用">MBPP (2021)</button></td>
         <td>基础编程</td>
-        <td>MBPP（Mostly Basic Programming Problems）面向<b>入门程序员</b>，要求根据自然语言描述实现 Python 函数，并通过<b>单元测试</b>验证正确性。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mbpp-examples" title="展开或收起代码样例">[样例]</button></td>
+        <td>面向<b>入门程序员</b>，要求根据自然语言描述实现 Python 函数，并通过<b>单元测试</b>验证正确性。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mbpp-examples" title="展开或收起代码样例">[样例]</button></td>
         <td>500</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mbpp-performance" title="展开或收起 Qwen 系列模型的 Pass@1 柱状图">Pass@1</button></td>
       </tr>
@@ -609,7 +609,7 @@ _styles: |
         </td>
       </tr>
       <tr id="mbpp-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Austin et al. <em>Program Synthesis with Large Language Models.</em> 2021。<a href="https://arxiv.org/abs/2108.07732">论文链接</a> · <a href="https://github.com/google-research/google-research/tree/master/mbpp">官方仓库</a> · <a href="https://github.com/google-research/google-research/blob/master/mbpp/mbpp.jsonl">评测题目</a>。规模采用原始 MBPP 的 500 道测试题（task_id 11–510），不混入训练、验证及提示示例，也不采用 sanitized 子集规模；样例对应 task_id 56，示例实现按截图展示。</td>
+        <td colspan="5"><b>MBPP:</b> Mostly Basic Programming Problems <br> Austin et al. <em>Program Synthesis with Large Language Models.</em> 2021。<a href="https://arxiv.org/abs/2108.07732">论文链接</a> · <a href="https://github.com/google-research/google-research/tree/master/mbpp">官方仓库</a> · <a href="https://github.com/google-research/google-research/blob/master/mbpp/mbpp.jsonl">评测题目</a>。规模采用原始 MBPP 的 500 道测试题（task_id 11–510），不混入训练、验证及提示示例，也不采用 sanitized 子集规模；样例对应 task_id 56，示例实现按截图展示。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_livecodebench %}
