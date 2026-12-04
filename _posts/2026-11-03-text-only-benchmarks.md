@@ -871,12 +871,12 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
 {% endcapture %}
 
 <br>
-## 1. 语言基础能力与通用推理
+## 1. 通用能力与推理
 
-Fundamental Language Capabilities & General Reasoning
+General Capabilities & Reasoning
 
-{% capture category_rows %}{{ benchmark_pile }}{{ benchmark_piqa }}{{ benchmark_winogrande }}{{ benchmark_hellaswag }}{{ benchmark_bbh }}{{ benchmark_zebralogic }}{% endcapture %}
-{% include benchmarks/text-benchmark-table.liquid title="语言基础能力与通用推理" rows=category_rows %}
+{% capture category_rows %}{{ benchmark_pile }}{{ benchmark_piqa }}{{ benchmark_winogrande }}{{ benchmark_hellaswag }}{{ benchmark_bbh }}{{ benchmark_zebralogic }}{{ benchmark_big_bench }}{{ benchmark_big_bench_lite }}{{ benchmark_livebench }}{% endcapture %}
+{% include benchmarks/text-benchmark-table.liquid title="通用能力与推理" rows=category_rows %}
 
 <br>
 ## 2. 知识问答与专业推理
@@ -903,15 +903,7 @@ Code Understanding & Generation
 {% include benchmarks/text-benchmark-table.liquid title="代码理解与生成" rows=category_rows %}
 
 <br>
-## 5. 综合能力评测
-
-Comprehensive Evaluation
-
-{% capture category_rows %}{{ benchmark_big_bench }}{{ benchmark_big_bench_lite }}{{ benchmark_livebench }}{% endcapture %}
-{% include benchmarks/text-benchmark-table.liquid title="综合能力评测" rows=category_rows %}
-
-<br>
-## 6. 指令遵循与人类对齐
+## 5. 指令遵循与人类对齐
 
 Instruction Following & Human Alignment
 
