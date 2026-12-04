@@ -1,3 +1,17 @@
+// Display a trailing publication year below the benchmark name.
+document.querySelectorAll(".benchmark-citation-toggle").forEach((button) => {
+  const text = button.lastChild;
+  if (!text || text.nodeType !== Node.TEXT_NODE) return;
+  const match = text.textContent.match(/ (\(\d{4}(?:\/\d{4})?\))$/);
+  if (!match) return;
+
+  const year = document.createElement("span");
+  year.className = "benchmark-publication-year";
+  year.textContent = match[1];
+  text.textContent = text.textContent.slice(0, -match[0].length) + " ";
+  button.append(year);
+});
+
 // Keep existing sample content with its benchmark's details, after the reference
 // and explanatory text, rather than exposing a second disclosure control.
 document.querySelectorAll(".benchmark-examples-toggle").forEach((button) => {
