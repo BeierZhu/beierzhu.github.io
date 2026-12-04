@@ -1,0 +1,19 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="mmlu-redux-qwen-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="MMLU-Redux Accuracy：Qwen1-7B 55.06%，Qwen1.5-7B 60.28%，Qwen2-7B 70.22%，Qwen2.5-7B 73.1%，Qwen3-8B 74.82%，Qwen3.5-9B 81.22%。"
+    data-benchmark-chart
+    data-chart-builder="buildMMLUReduxQwenOption"
+    data-chart-data="mmlu-redux-qwen-data"
+    data-chart-value-key="accuracy"
+    data-chart-metric="Accuracy"
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="mmlu-redux-qwen-data">
+    {% include charts/mmlu-redux-qwen.chart.json %}
+  </script>
+</div>

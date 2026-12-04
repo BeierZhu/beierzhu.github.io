@@ -387,7 +387,12 @@ _styles: |
         <td>多学科知识（修正版）</td>
         <td>对 MMLU 进行<b>人工审核与重新标注</b>，纠正错误答案与歧义题目；抽样发现约 <b>6.49%</b> 的题目存在错误。</td>
         <td title="MMLU-Redux 2.0：57个学科，每科100条测试样本。">5,700</td>
-        <td>Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmlu-redux-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="mmlu-redux-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/mmlu-redux-qwen.liquid %}
+        </td>
       </tr>
       <tr id="mmlu-redux-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">Gema et al. <em>Are We Done with MMLU?</em> NAACL-HLT, 2025（预印本于 2024 年发布）。<a href="https://arxiv.org/abs/2406.04127">论文链接</a> · <a href="https://github.com/aryopg/mmlu-redux">官方仓库</a> · <a href="https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0">数据集</a>。规模按 MMLU-Redux 2.0 统计，包含 57 个学科、每科 100 条测试样本；6.49% 是对原 MMLU 题目错误比例的估计。</td>
@@ -420,7 +425,7 @@ _styles: |
         <td>人类标准化考试</td>
         <td>题目涵盖中国高考、SAT、LSAT、数学竞赛及公务员考试等，包含客观选择题和填空题。</td>
         <td title="原论文统计的评测样本规模。">8,062</td>
-        <td title="按原论文：选择题使用Accuracy，填空题使用EM和F1。"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="agieval-performance" title="展开或收起 Qwen 系列模型的 AGIEval v1.1 Accuracy 柱状图">Accuracy</button><br>EM / F1</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="agieval-performance" title="展开或收起 Qwen 系列模型的 AGIEval v1.1 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="agieval-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
@@ -907,6 +912,9 @@ Instruction Following & Human Alignment
   );
   window.buildMMLUQwenOption = (
     {% include charts/mmlu-qwen.chart.js %}
+  );
+  window.buildMMLUReduxQwenOption = (
+    {% include charts/mmlu-redux-qwen.chart.js %}
   );
   window.buildMMLUProQwenOption = (
     {% include charts/mmlu-pro-qwen.chart.js %}
