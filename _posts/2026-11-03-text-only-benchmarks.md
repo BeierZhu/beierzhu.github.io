@@ -337,7 +337,7 @@ _styles: |
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="theoremqa-citation" title="展开或收起引用">TheoremQA (2023)</button>
         </td>
         <td>专业定理应用</td>
-        <td>涵盖数学、物理、电子工程与计算机科学、金融四大领域，包含约 <b>354 个定理和 800 道问题</b>，要求结合题目条件选择并运用相应定理。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="theoremqa-examples" title="展开或收起文字样例">[样例]</button></td>
+        <td>涵盖数学、物理、EECS、金融四大领域，包含约 <b>354 个定理</b>，要求结合题目条件选择并运用相应定理。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="theoremqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>800</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="theoremqa-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -501,7 +501,7 @@ _styles: |
 {% capture benchmark_gsm8k %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gsm8k-citation" title="展开或收起引用">GSM8K (2021)</button></td>
-        <td>基础数学与多步算术推理</td>
+        <td>基础数学</td>
         <td>由人工编写的小学数学应用题组成，并提供自然语言解题过程。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="gsm8k-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>1,319</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="gsm8k-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
@@ -525,7 +525,7 @@ _styles: |
 {% capture benchmark_math %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="math-citation" title="展开或收起引用">MATH (2021)</button></td>
-        <td>竞赛数学推理</td>
+        <td>竞赛数学</td>
         <td>覆盖代数、几何、数论、组合与概率等 <b>7 个数学领域</b>，包含 <b>5 个难度等级</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="math-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>5,000</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="math-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
@@ -549,7 +549,7 @@ _styles: |
 {% capture benchmark_aime %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aime-citation" title="展开或收起引用">AIME (2024/2025)</button></td>
-        <td>高难度竞赛数学推理</td>
+        <td>高难度竞赛数学</td>
         <td>题目涉及代数、几何、数论与组合等领域，答案为 <b>0–999 的整数</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="aime-examples" title="展开或收起 AIME 真题样例">[样例]</button></td>
         <td>30 / 年</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aime-performance" title="展开或收起六个 Qwen 模型在 AIME 2024 与 AIME 2025 的 AVG@64 柱状图">AVG@64</button></td>
