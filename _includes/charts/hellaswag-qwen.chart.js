@@ -5,7 +5,7 @@ function buildOption(data) {
 
   return {
     title: [
-      { text: "HellaSwag · Qwen 系列 7B–9B", subtext: "Acc_norm (%) ↑" },
+      { text: "HellaSwag · Qwen 系列 7B–9B", subtext: "Accuracy (%) ↑" },
       { text: "Qwen3-8B 与 Qwen3.5-9B 使用 Non-thinking 模式" }
     ],
     xAxis: {
@@ -29,7 +29,7 @@ function buildOption(data) {
         if (!params) return "";
         var item = Array.isArray(params) ? params[0] : params;
         if (!item || item.value == null) return "";
-        return item.name + "<br>Acc_norm: " + formatAccuracy(item.value);
+        return item.name + "<br>Accuracy: " + formatAccuracy(item.value);
       }
     },
     series: [

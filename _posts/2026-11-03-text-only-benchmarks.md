@@ -194,7 +194,7 @@ _styles: |
         <td>常识推理与事件预测</td>
         <td>给定日常活动的情境描述，从四个候选续写中选择最合理的后续情节。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hellaswag-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>10K</td>
-        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="hellaswag-performance" title="展开或收起 Qwen 系列模型的 Acc_norm 柱状图">Acc_norm</button></td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="hellaswag-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="hellaswag-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
