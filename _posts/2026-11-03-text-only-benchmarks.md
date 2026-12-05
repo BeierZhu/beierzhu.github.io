@@ -62,8 +62,8 @@ _styles: |
         <td>The Pile 的独立测试集，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="pile-datasets" title="展开或收起22个子数据集名称">22</button> 个多领域子数据集</b>，涵盖学术论文、书籍、代码、网页、法律文档及在线对话等。</td>
         <td>215K</td>
         <td>
-          <button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="pile-ppl-performance" title="展开或收起 Qwen 系列模型的 Word PPL 柱状图">Word PPL ↓</button><br>
-          <button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="pile-bpb-performance" title="展开或收起 Qwen 系列模型的 BPB 柱状图">BPB ↓</button>
+          <button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="pile-ppl-performance" title="展开或收起 Qwen 系列模型的 PPL 柱状图">PPL</button><br>
+          <button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="pile-bpb-performance" title="展开或收起 Qwen 系列模型的 BPB 柱状图">BPB</button>
         </td>
       </tr>
       <tr id="pile-datasets" class="benchmark-datasets-row" hidden>

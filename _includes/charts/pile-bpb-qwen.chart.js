@@ -5,7 +5,7 @@ function buildOption(data) {
 
   return {
     title: [
-      { text: "Pile-test · Qwen 系列 7B–9B", subtext: "BPB ↓" },
+      { text: "Pile-test · Qwen 系列 7B–9B", subtext: "BPB" },
       { text: "数值越低越好" }
     ],
     xAxis: {

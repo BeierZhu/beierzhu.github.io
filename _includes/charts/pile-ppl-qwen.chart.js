@@ -5,7 +5,7 @@ function buildOption(data) {
 
   return {
     title: [
-      { text: "Pile-test · Qwen 系列 7B–9B", subtext: "Word PPL ↓" },
+      { text: "Pile-test · Qwen 系列 7B–9B", subtext: "PPL" },
       { text: "数值越低越好" }
     ],
     xAxis: {
@@ -28,12 +28,12 @@ function buildOption(data) {
         if (!params) return "";
         var item = Array.isArray(params) ? params[0] : params;
         if (!item || item.value == null) return "";
-        return item.name + "<br>Word PPL: " + formatValue(item.value);
+        return item.name + "<br>PPL: " + formatValue(item.value);
       }
     },
     series: [
       {
-        name: "Word PPL",
+        name: "PPL",
         type: "bar",
         data: data.map(function (row) { return row.ppl; }),
         itemStyle: { color: "#61A9BD" },
