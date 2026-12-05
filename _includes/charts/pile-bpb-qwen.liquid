@@ -1,0 +1,21 @@
+<div class="benchmark-performance-panel">
+  <p><b>BPB：</b>\(\frac{N}{B}\frac{\mathcal{L}_{CE}}{\ln 2}\)</p>
+  <div
+    id="pile-bpb-qwen-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="Pile-test BPB：Qwen1-7B 0.68、Qwen1.5-7B 0.75、Qwen2-7B 0.64、Qwen2.5-7B 0.64、Qwen3-8B 0.7、Qwen3.5-9B 0.64；越低越好。"
+    data-benchmark-chart
+    data-chart-builder="buildPileBPBQwenOption"
+    data-chart-data="pile-qwen-data-bpb"
+    data-chart-value-key="bpb"
+    data-chart-metric="BPB"
+    data-chart-value-suffix=""
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="pile-qwen-data-bpb">
+    {% include charts/pile-qwen.chart.json %}
+  </script>
+</div>

@@ -60,8 +60,11 @@ _styles: |
         </td>
         <td>基础语言建模</td>
         <td>The Pile 的独立测试集，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="pile-datasets" title="展开或收起22个子数据集名称">22</button> 个多领域子数据集</b>，涵盖学术论文、书籍、代码、网页、法律文档及在线对话等。</td>
-        <td>214,584</td>
-        <td>PPL / BPB</td>
+        <td>215K</td>
+        <td>
+          <button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="pile-ppl-performance" title="展开或收起 Qwen 系列模型的 Word PPL 柱状图">Word PPL ↓</button><br>
+          <button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="pile-bpb-performance" title="展开或收起 Qwen 系列模型的 BPB 柱状图">BPB ↓</button>
+        </td>
       </tr>
       <tr id="pile-datasets" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -93,6 +96,16 @@ _styles: |
       </tr>
       <tr id="pile-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">Gao et al. <em>The Pile: An 800GB Dataset of Diverse Text for Language Modeling.</em> arXiv:2101.00027. <a href="https://arxiv.org/abs/2101.00027">论文链接</a> · <a href="https://huggingface.co/datasets/EleutherAI/pile_val_test/viewer/default/test">测试集</a>。</td>
+      </tr>
+      <tr id="pile-ppl-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/pile-ppl-qwen.liquid %}
+        </td>
+      </tr>
+      <tr id="pile-bpb-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/pile-bpb-qwen.liquid %}
+        </td>
       </tr>
 {% endcapture %}
 {% capture benchmark_natural_questions %}
@@ -822,7 +835,7 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
         <td>未见约束泛化</td>
         <td>针对模型容易过拟合 IFEval 的问题，设计 <b>58 种全新的可验证分布外（OOD）约束</b>，覆盖计数、比例、词汇、句子、格式、自定义及内容复制 <b>7 类能力</b>，并与留出的 WildChat 指令组合。</td>
         <td>300</td>
-        <td>Strict / Loose Accuracy</td>
+        <td>Strict Accuracy</td>
       </tr>
       <tr id="ifbench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -940,6 +953,12 @@ Instruction Following & Human Alignment
   );
   window.buildPIQAQwenOption = (
     {% include charts/piqa-qwen.chart.js %}
+  );
+  window.buildPilePPLQwenOption = (
+    {% include charts/pile-ppl-qwen.chart.js %}
+  );
+  window.buildPileBPBQwenOption = (
+    {% include charts/pile-bpb-qwen.chart.js %}
   );
   window.buildBBHQwenOption = (
     {% include charts/bbh-qwen.chart.js %}
