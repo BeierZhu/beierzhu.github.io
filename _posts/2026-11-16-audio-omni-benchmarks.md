@@ -340,6 +340,18 @@ _styles: |
           {% include benchmarks/video-mme-details.liquid %}
         </td>
       </tr>
+      <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="video-holmes-citation" title="展开或收起引用与详细信息">Video-Holmes</button></td>
+        <td>2025</td>
+        <td>面向复杂视频推理的基准，基于悬疑短片构建，强调模型<b>主动搜寻并关联分散在不同视频片段中的线索</b>，涵盖人物关系、意图动机、时序因果、剧情重建及深层主题理解等七类推理任务。</td>
+        <td>视频：270 部<br>问答对：1,837<br>时长：1–5 分钟</td>
+        <td>Accuracy</td>
+      </tr>
+      <tr id="video-holmes-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/video-holmes-details.liquid %}
+        </td>
+      </tr>
     </tbody>
   </table>
 </div>
