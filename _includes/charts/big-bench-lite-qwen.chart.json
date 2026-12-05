@@ -1,0 +1,8 @@
+[
+  { "model": "Qwen1-7B", "score": 17.55 },
+  { "model": "Qwen1.5-7B", "score": 20.96 },
+  { "model": "Qwen2-7B", "score": 32.14 },
+  { "model": "Qwen2.5-7B", "score": 33.1 },
+  { "model": "Qwen3-8B(Non-thinking)", "score": 36.33 },
+  { "model": "Qwen3.5-9B(Non-thinking)", "score": 31.77 }
+]

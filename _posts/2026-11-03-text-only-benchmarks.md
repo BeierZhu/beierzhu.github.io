@@ -216,12 +216,12 @@ _styles: |
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="big-bench-citation" title="展开或收起引用">BIG-Bench (2022)</button>
         </td>
         <td>跨任务综合能力</td>
-        <td>由研究社区协作构建，论文收录 <b>204 个任务</b>，覆盖语言理解、数学、常识、代码、多语言与社会偏差等领域。包含静态题目与可编程交互任务，可用于分析泛化表现与规模增长规律。</td>
+        <td>由研究社区协作构建，论文收录 <b>204 个任务</b>，覆盖语言理解、数学、常识、代码、多语言与社会偏差等领域。</td>
         <td title="不同子任务提供不同数量的评测样本，部分任务支持程序化生成；没有统一测试集规模。">1-2M</td>
         <td title="各任务使用首选指标（如 Accuracy、EM、BLEU、ROUGE），按该任务设定的低分和高分基准归一化，再跨任务取平均。">归一化均分</td>
       </tr>
       <tr id="big-bench-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">BIG-bench authors. <em>Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models.</em> TMLR, 2023（预印本于 2022 年发布）。<a href="https://arxiv.org/abs/2206.04615">论文链接</a> · <a href="https://github.com/google/BIG-bench">官方仓库</a>。规模按各子任务及评测采样设置确定；汇总时将各任务首选指标按其低分、高分基准归一化至 0–100 的参考区间后取平均，实际得分可以超出该区间。</td>
+        <td colspan="5">BIG-bench authors. <em>Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models.</em> TMLR, 2023（预印本于 2022 年发布）。<a href="https://arxiv.org/abs/2206.04615">论文链接</a> · <a href="https://github.com/google/BIG-bench">官方仓库</a>。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_big_bench_lite %}
@@ -232,15 +232,22 @@ _styles: |
         <td>轻量化综合能力评测</td>
         <td>从 BIG-Bench 精选 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="big-bench-lite-tasks" title="展开或收起24个任务名称">24</button> 个 JSON 格式任务</b>，不包含需要复杂交互的可编程任务，便于降低评测成本。</td>
         <td title="24 是任务数量，不是测试样本数量；各子任务的样本数和评测采样设置不同。">5K</td>
-        <td title="沿用各任务的首选指标，经任务内归一化后对24个任务取平均。">归一化均分</td>
+        <td title="沿用各任务的首选指标，经任务内归一化后对24个任务取平均。"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="big-bench-lite-performance" title="展开或收起 Qwen 系列模型的 Score 柱状图">Score</button></td>
       </tr>
       <tr id="big-bench-lite-tasks" class="benchmark-datasets-row" hidden>
         <td colspan="5">
           {% include benchmarks/big-bench-lite-tasks.liquid %}
         </td>
       </tr>
+      <tr id="big-bench-lite-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/big-bench-lite-qwen.liquid %}
+        </td>
+      </tr>
       <tr id="big-bench-lite-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">BIG-bench authors. <em>Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models.</em> TMLR, 2023（预印本于 2022 年发布），§2.2 / Table 1. <a href="https://arxiv.org/abs/2206.04615">论文链接</a> · <a href="https://github.com/google/BIG-bench#big-bench-lite-leaderboard">官方说明</a>。Lite 与完整 BIG-Bench 共用论文来源，任务数为 24；测试样本量仍需按具体任务和采样设置确定。</td>
+        <td colspan="5">
+          <b>BIG-bench:</b> Beyond the Imitation Game <br>
+          BIG-bench authors. <em>Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models.</em> TMLR, 2023（预印本于 2022 年发布），§2.2 / Table 1. <a href="https://arxiv.org/abs/2206.04615">论文链接</a> · <a href="https://github.com/google/BIG-bench#big-bench-lite-leaderboard">官方说明</a></td>
       </tr>
 {% endcapture %}
 {% capture benchmark_bbh %}
@@ -928,6 +935,9 @@ Instruction Following & Human Alignment
   );
   window.buildBBHQwenOption = (
     {% include charts/bbh-qwen.chart.js %}
+  );
+  window.buildBigBenchLiteQwenOption = (
+    {% include charts/big-bench-lite-qwen.chart.js %}
   );
   window.buildLiveBenchQwenOption = (
     {% include charts/livebench-qwen.chart.js %}
