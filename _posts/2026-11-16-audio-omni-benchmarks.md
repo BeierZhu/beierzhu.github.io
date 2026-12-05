@@ -317,6 +317,18 @@ _styles: |
         </td>
       </tr>
       <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="daily-omni-citation" title="展开或收起引用与详细信息">Daily-Omni</button></td>
+        <td>2025</td>
+        <td>面向真实日常场景的音视频时序对齐推理基准，采用 30/60 秒真实视频，重点评估<b>音频事件与视觉事件的时间同步</b>、事件顺序及跨模态因果推理、比较和上下文理解能力。通过显式音视频事件对齐标注与文本泄漏过滤，确保问题需要综合理解音视频信息。</td>
+        <td>视频：684 段<br>问答：1,197 道<br>时长：30/60 秒<br>任务：6 类</td>
+        <td>Accuracy</td>
+      </tr>
+      <tr id="daily-omni-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/daily-omni-details.liquid %}
+        </td>
+      </tr>
+      <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="video-mme-citation" title="展开或收起引用与详细信息">Video-MME</button></td>
         <td>2025</td>
         <td>面向多模态大模型的视频理解综合评测基准，覆盖多领域、不同时间尺度的视频，结合视频帧、字幕和音频，评估模型的视觉感知、时序推理及长视频信息整合能力。</td>

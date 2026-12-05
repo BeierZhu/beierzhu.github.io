@@ -1,0 +1,36 @@
+Zhou et al. <em>Daily-Omni: Towards Audio-Visual Reasoning with Temporal Alignment across Modalities.</em> arXiv:2505.17862, 2025（v2 更新于 2026）。
+<a href="https://arxiv.org/abs/2505.17862">论文链接</a>。
+
+<p><b>数据集构成：</b>Daily-Omni 从 AudioSet、Video-MME 和 FineVideo 等数据源收集 684 段真实日常场景视频，构建 1,197 道四选一问答题。视频时长分为 30 秒和 60 秒，其中 30 秒视频对应 647 道问题，60 秒视频对应 550 道问题。数据涵盖人物活动、环境声音、音乐及其他日常声学事件，强调视觉动态变化与非语音声音信息的共同理解。</p>
+
+<p><b>标注形式与时间对齐：</b>采用多模态大模型辅助的自动化标注流程，分别生成视频和音频的分段描述，再进行跨模态一致性修正。进一步通过完整音视频输入识别同时发生的视觉与音频事件，建立事件级时间对应关系。作者在随机抽取的 100 段视频上进行人工验证，音视频事件对齐正确率超过 90%。</p>
+
+<p><b>评测任务：</b>包含六类跨模态理解与推理任务：</p>
+<ul>
+  <li><b>AV Event Alignment（音视频事件对齐）：</b>判断哪些视觉事件与特定音频事件同时发生。</li>
+  <li><b>Event Sequence（事件时序理解）：</b>判断视频中视觉事件和音频事件的先后顺序。</li>
+  <li><b>Reasoning（因果推理）：</b>分析视频中某个视觉或音频事件发生的原因。</li>
+  <li><b>Inference（信息推断）：</b>根据已有音视频线索推测视频中未明确呈现的信息。</li>
+  <li><b>Comparative（跨事件比较）：</b>比较视频中不同事件的音频或视觉信息之间的相似性与差异。</li>
+  <li><b>Context Understanding（上下文理解）：</b>理解特定事件发生时的周围环境及上下文信息。</li>
+</ul>
+
+<p><b>质量控制：</b>使用 DeepSeek-R1 自动生成问题、选项和答案，并进一步优化问题表述与干扰选项。为避免模型仅凭文本信息猜测答案，作者使用 GPT-4o 和 DeepSeek-V3 在不提供音视频输入的纯文本条件下进行测试，剔除两个模型均能正确回答的问题，约 47% 的候选问题在此阶段被过滤。最终通过人工审核，确保每道题具有唯一正确答案，且确实需要音视频联合理解。</p>
+
+<p><b>评测设置与指标：</b>共评估 24 个基础模型，覆盖 37 种模型与模态组合，包括 Audio+Video、Audio-only、Video-only 和 Text-only。采用四选一问答形式，以 Accuracy 作为主要指标，随机猜测准确率为 25%。实验还通过模态消融分析不同模态的贡献，并设计 No Alignment、Naive Alignment 和 Smart Alignment 三种策略，研究显式时间对齐对音视频推理性能的影响。Qwen3-Omni-Thinking 达到 73.60% 的整体准确率，Gemini 2.5 Flash 达到 73.06%。作者构建的免训练模块化 Daily-Omni Agent 达到 61.82%，表明显式定位和对齐跨模态事件可以作为提升音视频推理能力的一种有效途径。</p>
+
+<p><b>与其他基准的区别：</b></p>
+<div class="table-responsive">
+  <table class="table table-sm" aria-label="Daily-Omni 与其他全模态基准对比">
+    <thead>
+      <tr><th scope="col">Benchmark</th><th scope="col">核心特色</th><th scope="col">主要考察能力</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>OmniBench</td><td>静态图像 + 音频，强调跨模态语义互补</td><td>音视觉语义理解与推理</td></tr>
+      <tr><td>AV-Odyssey</td><td>多图像、视频、多音频及交错输入，覆盖丰富音频属性</td><td>音频感知与复杂多模态理解</td></tr>
+      <tr><td>WorldSense</td><td>真实世界场景下的全模态问答</td><td>通用全模态理解</td></tr>
+      <tr><td>Daily-Omni</td><td>30/60 秒真实视频，显式构建音视频事件级时间对齐关系</td><td>跨模态时序对齐、事件关系与因果推理</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Daily-Omni 的重点是 <b>Temporal Alignment（时间对齐）</b>：不仅识别声音与画面，还需要判断声音对应哪个视觉事件、两个模态中的事件是否同时发生，以及事件之间的时间与因果关系。</p>
