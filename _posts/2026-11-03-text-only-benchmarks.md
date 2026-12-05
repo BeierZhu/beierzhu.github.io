@@ -151,7 +151,7 @@ _styles: |
         <td>物理常识推理</td>
         <td>给定日常生活中的操作目标和两个候选方案，要求选出更合理、可行的方案，涉及物体属性、工具用途及物理交互。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="piqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>3,084</td>
-        <td>Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="piqa-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="piqa-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
@@ -160,6 +160,11 @@ _styles: |
       </tr>
       <tr id="piqa-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">Bisk et al. <em>PIQA: Reasoning about Physical Commonsense in Natural Language.</em> AAAI, 2020（预印本于 2019 年发布）。<a href="https://arxiv.org/abs/1911.11641">论文链接</a> · <a href="https://yonatanbisk.com/piqa/">数据集主页</a>。</td>
+      </tr>
+      <tr id="piqa-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/piqa-qwen.liquid %}
+        </td>
       </tr>
 {% endcapture %}
 {% capture benchmark_winogrande %}
@@ -932,6 +937,9 @@ Instruction Following & Human Alignment
   );
   window.buildHellaSwagQwenOption = (
     {% include charts/hellaswag-qwen.chart.js %}
+  );
+  window.buildPIQAQwenOption = (
+    {% include charts/piqa-qwen.chart.js %}
   );
   window.buildBBHQwenOption = (
     {% include charts/bbh-qwen.chart.js %}
