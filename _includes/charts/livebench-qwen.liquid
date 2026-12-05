@@ -1,0 +1,20 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="livebench-qwen-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="LiveBench Overall Score：Qwen1-7B 14.92 分，Qwen1.5-7B 16.43 分，Qwen2-7B 26.4 分，Qwen2.5-7B 34.8 分，Qwen3-8B(Non-thinking) 50.53 分，Qwen3.5-9B(Non-thinking) 65.06 分。"
+    data-benchmark-chart
+    data-chart-builder="buildLiveBenchQwenOption"
+    data-chart-data="livebench-qwen-data"
+    data-chart-value-key="score"
+    data-chart-metric="Overall Score"
+    data-chart-value-suffix=" 分"
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="livebench-qwen-data">
+    {% include charts/livebench-qwen.chart.json %}
+  </script>
+</div>
