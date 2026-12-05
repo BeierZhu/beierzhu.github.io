@@ -249,7 +249,7 @@ _styles: |
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="bbh-citation" title="展开或收起引用">BBH (2022)</button>
         </td>
         <td>复杂多步推理</td>
-        <td>BIG-Bench Hard，从 BIG-Bench 中筛选出 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="bbh-tasks" title="展开或收起23类任务名称">23</button> 类高难度任务</b>，原研究中的模型尚未超过这些任务的人类平均表现，常用于研究<b>思维链（CoT）提示</b>的效果。</td>
+        <td>从 BIG-Bench 中筛选出 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="bbh-tasks" title="展开或收起23类任务名称">23</button> 类高难度任务</b>，原研究中的模型尚未超过这些任务的人类平均表现。</td>
         <td title="官方27个任务变体数据文件合计的评测样本数，不含few-shot提示样例。">6,511</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="bbh-performance" title="展开或收起 Qwen 系列模型的 EM 柱状图">EM</button></td>
       </tr>
@@ -264,7 +264,8 @@ _styles: |
         </td>
       </tr>
       <tr id="bbh-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Suzgun et al. <em>Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them.</em> arXiv:2210.09261, 2022. <a href="https://arxiv.org/abs/2210.09261">论文链接</a> · <a href="https://github.com/suzgunmirac/BIG-Bench-Hard">官方仓库</a>。23 类任务中，逻辑演绎和物体交换追踪各含 3、5、7 个对象的变体，共 27 个数据文件、6,511 条评测样本。指标按生成答案与标准答案的完全匹配（EM）计算正确率，再跨任务汇总。</td>
+        <td colspan="5">
+          <b>BBH:</b> BIG-Bench Hard<br>Suzgun et al. <em>Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them.</em> arXiv:2210.09261, 2022. <a href="https://arxiv.org/abs/2210.09261">论文链接</a> · <a href="https://github.com/suzgunmirac/BIG-Bench-Hard">官方仓库</a>。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_zebralogic %}
