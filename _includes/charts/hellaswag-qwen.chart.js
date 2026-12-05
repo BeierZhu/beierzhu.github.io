@@ -1,18 +1,20 @@
 function buildOption(data) {
   function formatAccuracy(value) {
-    return Number(value).toFixed(1) + "%";
+    return String(Number(value)) + "%";
   }
 
   return {
     title: [
-      { text: "HellaSwag · Qwen 系列 7B", subtext: "Accuracy (%) ↑" },
-      { text: "", show: false }
+      { text: "HellaSwag · Qwen 系列 7B–9B", subtext: "Acc_norm (%) ↑" },
+      { text: "Qwen3-8B 与 Qwen3.5-9B 使用 Non-thinking 模式" }
     ],
     xAxis: {
       type: "category",
       data: data.map(function (row) { return row.model; }),
       axisLabel: {
-        formatter: function (name) { return name.replace("-7B", "\n7B"); }
+        formatter: function (name) {
+          return name.replace(/^Qwen-?/, "Qwen\n").replace("(Non-thinking)", "\n(Non-thinking)");
+        }
       }
     },
     yAxis: {
@@ -27,7 +29,7 @@ function buildOption(data) {
         if (!params) return "";
         var item = Array.isArray(params) ? params[0] : params;
         if (!item || item.value == null) return "";
-        return item.name + "<br>Accuracy: " + formatAccuracy(item.value);
+        return item.name + "<br>Acc_norm: " + formatAccuracy(item.value);
       }
     },
     series: [

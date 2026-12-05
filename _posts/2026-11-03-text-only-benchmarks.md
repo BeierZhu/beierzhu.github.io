@@ -192,9 +192,9 @@ _styles: |
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hellaswag-citation" title="展开或收起引用">HellaSwag (2019)</button>
         </td>
         <td>常识推理与事件预测</td>
-        <td>给定日常活动的情境描述，从四个候选续写中选择最合理的后续情节。干扰选项通过<b>对抗过滤</b>筛选，语法自然但语义不合常理。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hellaswag-examples" title="展开或收起文字样例">[样例]</button></td>
-        <td>10,003</td>
-        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="hellaswag-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
+        <td>给定日常活动的情境描述，从四个候选续写中选择最合理的后续情节。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hellaswag-examples" title="展开或收起文字样例">[样例]</button></td>
+        <td>10K</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="hellaswag-performance" title="展开或收起 Qwen 系列模型的 Acc_norm 柱状图">Acc_norm</button></td>
       </tr>
       <tr id="hellaswag-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
@@ -218,7 +218,7 @@ _styles: |
         <td>跨任务综合能力</td>
         <td>由研究社区协作构建，论文收录 <b>204 个任务</b>，覆盖语言理解、数学、常识、代码、多语言与社会偏差等领域。</td>
         <td title="不同子任务提供不同数量的评测样本，部分任务支持程序化生成；没有统一测试集规模。">1-2M</td>
-        <td title="各任务使用首选指标（如 Accuracy、EM、BLEU、ROUGE），按该任务设定的低分和高分基准归一化，再跨任务取平均。">归一化均分</td>
+        <td title="各任务使用首选指标（如 Accuracy、EM、BLEU、ROUGE），按该任务设定的低分和高分基准归一化，再跨任务取平均。">Score</td>
       </tr>
       <tr id="big-bench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">BIG-bench authors. <em>Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models.</em> TMLR, 2023（预印本于 2022 年发布）。<a href="https://arxiv.org/abs/2206.04615">论文链接</a> · <a href="https://github.com/google/BIG-bench">官方仓库</a>。</td>
