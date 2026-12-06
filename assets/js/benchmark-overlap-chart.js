@@ -40,18 +40,8 @@
     function draw() {
       const source = builder(currentData);
       const option = runtime.optimizeAttaChart(source, currentTheme).option;
-      // Native ECharts does not implement Atta's automatic title/footer layout.
-      // The optimizer freezes its title array; replace it, never mutate entries.
-      option.title = [
-        { ...option.title[0], left: 12, top: 4 },
-        {
-          ...option.title[1],
-          left: 12,
-          top: Math.max(0, el.clientHeight - 28),
-          bottom: undefined,
-          textStyle: { ...option.title[1].textStyle, width: el.clientWidth - 32 },
-        },
-      ];
+      // Native ECharts does not implement Atta's automatic title layout.
+      option.title = [{ ...option.title[0], left: 12, top: 4 }];
       option.legend = { ...option.legend, left: 12, top: 58 };
       option.grid = { left: 44, right: 20, top: 104, bottom: 78 };
       option.yAxis.axisLabel = {

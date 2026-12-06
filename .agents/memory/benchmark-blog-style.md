@@ -71,6 +71,8 @@ description: User-approved editorial presentation for the Chinese text-only benc
 
 Thinking 与 Non-thinking 结果在同一模型位置用等宽重叠柱展示（均从 0 起算，不相加）：Non-thinking 深橙在前，Thinking 浅橙在后（用户已明确更正：深橙 = Non-thinking，浅橙 = Thinking），柱中心对齐 x 轴刻度；颜色参考 Artificial Analysis 的 Qwen 橙色。百分比单位只在图表标题保留，纵轴及数值标签不重复 `%`。
 
+图例使用简短模式名（`Non-thinking`、`Thinking`），不重复添加“原始结果”等解释；图表下方不保留灰色说明行。
+
 **Why:** 用户明确纠正过宽窄柱方案：两种柱要一样粗（窄柱宽度）、颜色按用户指定、且必须居中对齐刻度；并要求去掉重复的百分号。
 
 **How to apply:** 后续加入 Thinking 成绩时保留原始分数；前景柱的数值标在柱内部顶端（白字）。没有提供模式的历史模型不擅自标为 Non-thinking。

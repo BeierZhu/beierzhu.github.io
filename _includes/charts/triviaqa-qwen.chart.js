@@ -14,9 +14,9 @@ function buildOption(data) {
   return {
     title: [
       { text: "TriviaQA · Qwen 系列 7B–9B", subtext: "EM (%) ↑" },
-      { text: "Qwen3 / Qwen3.5：深橙为 Non-thinking，浅橙为 Thinking，两者均从 0 起算；其余模型沿用原始结果" }
+      { text: "" }
     ],
-    legend: { data: ["原始结果 / Non-thinking", "Thinking"] },
+    legend: { data: ["Non-thinking", "Thinking"] },
     xAxis: {
       type: "category",
       data: models,
@@ -49,7 +49,7 @@ function buildOption(data) {
     },
     series: [
       {
-        name: "原始结果 / Non-thinking",
+        name: "Non-thinking",
         type: "bar",
         barWidth: "28%",
         z: 3,
