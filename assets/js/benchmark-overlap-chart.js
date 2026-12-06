@@ -42,7 +42,9 @@
       const option = runtime.optimizeAttaChart(source, currentTheme).option;
       // Native ECharts does not implement Atta's automatic title layout.
       option.title = [{ ...option.title[0], left: 12, top: 4 }];
-      option.legend = { ...option.legend, left: 12, top: 58 };
+      option.legend = option.legend ?
+        { ...option.legend, left: 12, top: 58 } :
+        { show: false };
       option.grid = { left: 44, right: 20, top: 104, bottom: 78 };
       option.yAxis.axisLabel = {
         ...option.yAxis.axisLabel,
@@ -53,7 +55,7 @@
         verticalAlign: "middle",
         width: undefined,
       };
-      const paired = source.series[1].data;
+      const paired = source.series[1] ? source.series[1].data : [];
       option.series = option.series.map((series, index) => {
         const original = source.series[index];
         const label = { ...series.label, position: "top", formatter: original.label.formatter };
@@ -71,7 +73,7 @@
               : original.data,
           barWidth: original.barWidth,
           barMaxWidth: undefined,
-          barGap: source.series[1].barGap,
+          barGap: source.series[1] ? source.series[1].barGap : undefined,
           z: original.z,
           showBackground: false,
           itemStyle: original.itemStyle,

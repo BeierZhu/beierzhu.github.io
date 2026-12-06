@@ -1,19 +1,20 @@
 function buildOption(data) {
   function formatAccuracy(value) {
-    var score = Number(value);
-    return (Number.isInteger(score) ? score.toFixed(1) : String(score)) + "%";
+    return String(Number(value));
   }
 
   return {
     title: [
-      { text: "C-Eval · Qwen 系列 7B / 8B", subtext: "Accuracy (%) ↑" },
-      { text: "", show: false }
+      { text: "C-Eval · Qwen 系列 7B–9B", subtext: "Accuracy (%) ↑" },
+      { text: "" }
     ],
     xAxis: {
       type: "category",
       data: data.map(function (row) { return row.model; }),
       axisLabel: {
-        formatter: function (name) { return name.replace(/^Qwen-?/, "Qwen\n"); }
+        formatter: function (name) {
+          return name.replace(/^Qwen-?/, "Qwen\n");
+        }
       }
     },
     yAxis: {
@@ -35,8 +36,9 @@ function buildOption(data) {
       {
         name: "Accuracy",
         type: "bar",
+        barWidth: "28%",
         data: data.map(function (row) { return row.accuracy; }),
-        itemStyle: { color: "#61A9BD" },
+        itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return formatAccuracy(params.value); } }
       }
     ]
