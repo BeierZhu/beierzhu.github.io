@@ -3,17 +3,26 @@ function buildOption(data) {
     return String(Number(value)) + " 分";
   }
 
+  function modelName(row) {
+    return row.model.replace(/\((?:Non-thinking|Thinking)\)$/, "");
+  }
+
+  var models = data.filter(function (row) {
+    return row.model.indexOf("(Thinking)") === -1;
+  }).map(modelName);
+
   return {
     title: [
       { text: "LiveBench · Qwen 系列 7B–9B", subtext: "Overall Score（满分 100 分）↑" },
-      { text: "Qwen3-8B 与 Qwen3.5-9B 使用 Non-thinking 模式" }
+      { text: "" }
     ],
+    legend: { data: ["Non-thinking", "Thinking"] },
     xAxis: {
       type: "category",
-      data: data.map(function (row) { return row.model; }),
+      data: models,
       axisLabel: {
         formatter: function (name) {
-          return name.replace(/^Qwen-?/, "Qwen\n").replace("(Non-thinking)", "\n(Non-thinking)");
+          return name.replace(/^Qwen-?/, "Qwen\n");
         }
       }
     },
@@ -27,17 +36,38 @@ function buildOption(data) {
       trigger: "axis",
       formatter: function (params) {
         if (!params) return "";
-        var item = Array.isArray(params) ? params[0] : params;
-        if (!item || item.value == null) return "";
-        return item.name + "<br>Overall Score: " + formatScore(item.value);
+        var items = (Array.isArray(params) ? params : [params]).filter(function (item) {
+          return item && item.value != null && item.value !== "-";
+        });
+        if (!items.length) return "";
+        return items[0].name + "<br>" + items.map(function (item) {
+          var label = item.seriesName === "Thinking" ? "Thinking" :
+            (/^Qwen3(?:\.5)?-/.test(item.name) ? "Non-thinking" : "Score");
+          return label + ": " + formatScore(item.value);
+        }).join("<br>");
       }
     },
     series: [
       {
-        name: "Overall Score",
+        name: "Non-thinking",
         type: "bar",
-        data: data.map(function (row) { return row.score; }),
-        itemStyle: { color: "#61A9BD" },
+        barWidth: "28%",
+        z: 3,
+        data: data.filter(function (row) { return row.model.indexOf("(Thinking)") === -1; }).map(function (row) { return row.score; }),
+        itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
+        label: { show: true, position: "top", formatter: function (params) { return formatScore(params.value); } }
+      },
+      {
+        name: "Thinking",
+        type: "bar",
+        barWidth: "28%",
+        barGap: "-100%",
+        z: 2,
+        data: models.map(function (model) {
+          var row = data.find(function (item) { return modelName(item) === model && item.model.indexOf("(Thinking)") !== -1; });
+          return row ? row.score : null;
+        }),
+        itemStyle: { color: "#FFD2B4", borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return formatScore(params.value); } }
       }
     ]
