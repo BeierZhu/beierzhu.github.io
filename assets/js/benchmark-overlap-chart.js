@@ -76,7 +76,7 @@
                   paired[i] == null
                     ? value
                     : // The front bar's top sits inside the taller bar; label it inside.
-                      { value, label: { position: "insideTop", distance: 6, color: "#8A3A00" } }
+                      { value, label: { position: "insideTop", distance: 6, color: "#FFFFFF" } }
                 )
               : original.data,
           barWidth: original.barWidth,

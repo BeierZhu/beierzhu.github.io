@@ -69,8 +69,8 @@ description: User-approved editorial presentation for the Chinese text-only benc
 
 **How to apply:** 新增或修改该博客及其样例时，用 `<b>` 表示强调，不为它添加局部字重覆盖。
 
-Thinking 与 Non-thinking 结果在同一模型位置用等宽重叠柱展示（均从 0 起算，不相加）：Non-thinking 浅色在前，Thinking 深色在后，柱中心对齐 x 轴刻度；颜色参考 Artificial Analysis 的 Qwen 橙色。百分比单位只在图表标题保留，纵轴及数值标签不重复 `%`。
+Thinking 与 Non-thinking 结果在同一模型位置用等宽重叠柱展示（均从 0 起算，不相加）：Non-thinking 深橙在前，Thinking 浅橙在后（用户已明确更正：深橙 = Non-thinking，浅橙 = Thinking），柱中心对齐 x 轴刻度；颜色参考 Artificial Analysis 的 Qwen 橙色。百分比单位只在图表标题保留，纵轴及数值标签不重复 `%`。
 
-**Why:** 用户明确纠正过宽窄柱方案：两种柱要一样粗（窄柱宽度）、Non-thinking 淡色 / Thinking 深色、且必须居中对齐刻度；并要求去掉重复的百分号。
+**Why:** 用户明确纠正过宽窄柱方案：两种柱要一样粗（窄柱宽度）、颜色按用户指定、且必须居中对齐刻度；并要求去掉重复的百分号。
 
-**How to apply:** 后续加入 Thinking 成绩时保留原始分数；浅色柱被深色柱包住时，其数值标在浅色柱内部顶端。没有提供模式的历史模型不擅自标为 Non-thinking。
+**How to apply:** 后续加入 Thinking 成绩时保留原始分数；前景柱的数值标在柱内部顶端（白字）。没有提供模式的历史模型不擅自标为 Non-thinking。
