@@ -46,6 +46,13 @@
         { ...option.legend, left: 12, top: 58 } :
         { show: false };
       option.grid = { left: 44, right: 20, top: 104, bottom: 78 };
+      // Single-series Atta output marks x labels/ticks as onZero, which places
+      // category names inside the plot. Keep them below the x axis.
+      option.xAxis = {
+        ...option.xAxis,
+        axisLabel: { ...option.xAxis.axisLabel, onZero: false, inside: false },
+        axisTick: { ...option.xAxis.axisTick, onZero: false, inside: false },
+      };
       option.yAxis.axisLabel = {
         ...option.yAxis.axisLabel,
         formatter: source.yAxis.axisLabel.formatter,
