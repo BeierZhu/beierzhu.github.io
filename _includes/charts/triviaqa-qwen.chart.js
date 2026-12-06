@@ -14,7 +14,7 @@ function buildOption(data) {
   return {
     title: [
       { text: "TriviaQA · Qwen 系列 7B–9B", subtext: "EM (%) ↑" },
-      { text: "Qwen3 / Qwen3.5：浅橙宽柱为 Non-thinking，橙色窄柱为 Thinking；其余模型沿用原始结果" }
+      { text: "Qwen3 / Qwen3.5：浅橙为 Non-thinking，深橙为 Thinking，两者均从 0 起算；其余模型沿用原始结果" }
     ],
     legend: { data: ["原始结果 / Non-thinking", "Thinking"] },
     xAxis: {
@@ -51,8 +51,8 @@ function buildOption(data) {
       {
         name: "原始结果 / Non-thinking",
         type: "bar",
-        barWidth: "56%",
-        z: 2,
+        barWidth: "28%",
+        z: 3,
         data: data.filter(function (row) { return row.model.indexOf("(Thinking)") === -1; }).map(function (row) { return row.em; }),
         itemStyle: { color: "#FFD2B4", borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return formatEM(params.value); } }
@@ -61,8 +61,8 @@ function buildOption(data) {
         name: "Thinking",
         type: "bar",
         barWidth: "28%",
-        barGap: "-75%",
-        z: 3,
+        barGap: "-100%",
+        z: 2,
         data: models.map(function (model) {
           var row = data.find(function (item) { return modelName(item) === model && item.model.indexOf("(Thinking)") !== -1; });
           return row ? row.em : null;

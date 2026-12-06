@@ -1,4 +1,4 @@
-// Keep Atta's theme/layout, but restore the intentional wide/narrow overlay.
+// Keep Atta's theme, but restore the intentional same-position bar overlay.
 // This path is opt-in; existing benchmark charts continue using Atta.render.
 (() => {
   let enginePromise;
@@ -63,28 +63,30 @@
         verticalAlign: "middle",
         width: undefined,
       };
+      const paired = source.series[1].data;
       option.series = option.series.map((series, index) => {
         const original = source.series[index];
+        const label = { ...series.label, position: "top", formatter: original.label.formatter };
         return {
           ...series,
+          // Equal widths with a -100% gap keep both bars centred on the x tick.
+          data:
+            index === 0
+              ? original.data.map((value, i) =>
+                  paired[i] == null
+                    ? value
+                    : // The front bar's top sits inside the taller bar; label it inside.
+                      { value, label: { position: "insideTop", distance: 6, color: "#8A3A00" } }
+                )
+              : original.data,
           barWidth: original.barWidth,
           barMaxWidth: undefined,
           barGap: source.series[1].barGap,
+          z: original.z,
           showBackground: false,
           itemStyle: original.itemStyle,
-          label: { ...series.label, position: "top", formatter: original.label.formatter },
-          labelLayout(params) {
-            if (index === 0 && source.series[1].data[params.dataIndex] != null) {
-              return {
-                x: params.rect.x + params.rect.width / 4 - 3,
-                y: params.rect.y - 7,
-                align: "right",
-                verticalAlign: "bottom",
-                hideOverlap: true,
-              };
-            }
-            return { hideOverlap: true };
-          },
+          label,
+          labelLayout: { hideOverlap: true },
           emphasis: { focus: "none" },
         };
       });
