@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "大模型测评I：纯文本基准"
+title: "大模型测评Ⅰ：纯文本基准"
 date: 2026-11-03
 permalink: /blog/2026/text-only-benchmarks/
 description: "梳理主流纯文本基准。"
@@ -35,6 +35,21 @@ _styles: |
   .benchmark-data-row td:nth-child(4) { white-space: nowrap; overflow-wrap: normal; }
   .benchmark-citation-toggle, .benchmark-datasets-toggle, .benchmark-performance-toggle, .benchmark-examples-toggle { padding: 0; border: 0; background: none; color: var(--global-theme-color); font: inherit; font-weight: normal; text-decoration: none; cursor: pointer; }
   .benchmark-citation-toggle { max-width: 100%; white-space: normal; text-align: left; }
+  .benchmark-citation-toggle { color: var(--global-text-color); font-weight: 500; }
+  .benchmark-citation-toggle:hover, .benchmark-examples-toggle:hover, .benchmark-datasets-toggle:hover { color: var(--global-theme-color); }
+  .benchmark-publication-year { color: var(--global-text-color-light); font-size: .85em; }
+  .benchmark-datasets-toggle { color: inherit; border-bottom: 1px dotted currentColor; }
+  .benchmark-examples-toggle { color: var(--global-text-color-light); }
+  .benchmark-data-row td:nth-child(5) { color: var(--global-text-color-light); }
+  .benchmark-performance-toggle { color: var(--global-theme-color); }
+  .benchmark-performance-toggle::before { content: ""; display: inline-block; width: .95em; height: .95em; margin-right: .3em; vertical-align: -.12em; background-color: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='8' width='3.5' height='7' rx='.8'/%3E%3Crect x='6.25' y='2' width='3.5' height='13' rx='.8'/%3E%3Crect x='11.5' y='5' width='3.5' height='10' rx='.8'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='8' width='3.5' height='7' rx='.8'/%3E%3Crect x='6.25' y='2' width='3.5' height='13' rx='.8'/%3E%3Crect x='11.5' y='5' width='3.5' height='10' rx='.8'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .benchmark-performance-toggle:hover { text-decoration: underline; }
+  #table-of-contents { scroll-margin-top: 90px; }
+  #markdown-content h2 { display: flex; align-items: baseline; gap: .6rem; margin-top: 3rem; margin-bottom: .35rem; }
+  #markdown-content h2 .benchmark-section-num { color: var(--global-theme-color); font-variant-numeric: tabular-nums; }
+  #markdown-content h2 + p { margin-bottom: 1.25rem; color: var(--global-text-color-light); font-size: .95rem; letter-spacing: .02em; }
+  .benchmark-back-to-toc { margin-left: auto; color: var(--global-text-color-light); font-size: .8rem; font-weight: 400; white-space: nowrap; }
+  .benchmark-back-to-toc:hover { color: var(--global-theme-color); text-decoration: none; }
   .benchmark-publication-year { display: block; white-space: nowrap; font-weight: 400; }
   .benchmark-citation-row[hidden], .benchmark-datasets-row[hidden], .benchmark-performance-row[hidden], .benchmark-examples-row[hidden] { display: none; }
   .benchmark-citation-row td, .benchmark-datasets-row td { padding: .75rem; white-space: normal; overflow-wrap: anywhere; font-size: .85rem; line-height: 1.6; }

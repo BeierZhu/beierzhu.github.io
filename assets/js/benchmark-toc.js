@@ -6,6 +6,20 @@
 
   const headings = [...content.querySelectorAll("h2[id], h3[id]")];
   const sections = new Map();
+
+  // Section headings: accent number plus a link back to the contents.
+  content.querySelectorAll("h2[id]").forEach((heading) => {
+    const match = heading.textContent.trim().match(/^(\d+)\.\s*(.*)$/);
+    if (!match) return;
+    const number = document.createElement("span");
+    number.className = "benchmark-section-num";
+    number.textContent = match[1];
+    const back = document.createElement("a");
+    back.className = "benchmark-back-to-toc";
+    back.href = "#table-of-contents";
+    back.textContent = "↑ 目录";
+    heading.replaceChildren(number, match[2], back);
+  });
   content.querySelectorAll(".benchmark-data-row .benchmark-citation-toggle").forEach((button) => {
     const heading = headings.filter((candidate) =>
       candidate.compareDocumentPosition(button) & Node.DOCUMENT_POSITION_FOLLOWING
