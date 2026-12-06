@@ -74,7 +74,7 @@
             label: {
               show: true,
               position: "insideStartTop",
-              formatter: line.name + " " + line.value,
+              formatter: line.name + " " + Math.round(line.value),
               color: line.text,
               fontSize: 11,
             },
