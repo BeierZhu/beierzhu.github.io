@@ -28,7 +28,7 @@
     names.className = "benchmark-toc-names";
     names.append("：");
     entries.forEach((entry, index) => {
-      if (index) names.append("、");
+      if (index) names.append(", ");
       const shortcut = document.createElement("a");
       shortcut.href = "#" + entry.id;
       shortcut.textContent = entry.name;
