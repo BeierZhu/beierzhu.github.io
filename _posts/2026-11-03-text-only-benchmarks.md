@@ -2,6 +2,7 @@
 layout: post
 title: "大模型测评Ⅰ：纯文本基准"
 date: 2026-11-03
+date_locale: zh
 permalink: /blog/2026/text-only-benchmarks/
 description: "梳理主流纯文本基准。"
 tags: [大模型, 测评基准]
@@ -45,6 +46,24 @@ _styles: |
   .benchmark-performance-toggle::before { content: ""; display: inline-block; width: .95em; height: .95em; margin-right: .3em; vertical-align: -.12em; background-color: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='8' width='3.5' height='7' rx='.8'/%3E%3Crect x='6.25' y='2' width='3.5' height='13' rx='.8'/%3E%3Crect x='11.5' y='5' width='3.5' height='10' rx='.8'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='8' width='3.5' height='7' rx='.8'/%3E%3Crect x='6.25' y='2' width='3.5' height='13' rx='.8'/%3E%3Crect x='11.5' y='5' width='3.5' height='10' rx='.8'/%3E%3C/svg%3E") center / contain no-repeat; }
   .benchmark-performance-toggle:hover { text-decoration: underline; }
   #table-of-contents { scroll-margin-top: 90px; }
+  html[data-theme="dark"] #table-of-contents, html[data-theme="dark"] #markdown-content { --global-theme-color: #FF7018; }
+  .benchmark-preview-table th { color: var(--global-text-color-light); font-size: .8rem; font-weight: 500; letter-spacing: .04em; }
+  .benchmark-preview-table tbody tr.benchmark-data-row:hover { background-color: rgba(127, 127, 127, .07); }
+  @media (max-width: 767px) {
+    .benchmark-preview-table table { min-width: 0; table-layout: auto; }
+    .benchmark-preview-table table, .benchmark-preview-table tbody, .benchmark-preview-table tr, .benchmark-preview-table td { display: block; width: 100%; }
+    .benchmark-preview-table thead { display: none; }
+    .benchmark-preview-table tr[hidden] { display: none; }
+    .benchmark-preview-table .benchmark-data-row { padding: .9rem 0 .5rem; }
+    .benchmark-preview-table .benchmark-data-row td { padding: .15rem 0; }
+    .benchmark-preview-table .benchmark-data-row td:nth-child(1) { font-size: 1.05rem; }
+    .benchmark-preview-table .benchmark-data-row td:nth-child(2) { color: var(--global-text-color-light); font-size: .85rem; }
+    .benchmark-preview-table .benchmark-data-row td:nth-child(4), .benchmark-preview-table .benchmark-data-row td:nth-child(5) { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem 1rem; font-size: .9rem; }
+    .benchmark-preview-table .benchmark-data-row td:nth-child(4)::before, .benchmark-preview-table .benchmark-data-row td:nth-child(5)::before { flex: 0 0 4.5em; color: var(--global-text-color-light); font-size: .8rem; }
+    .benchmark-preview-table .benchmark-data-row td:nth-child(4)::before { content: "规模"; }
+    .benchmark-preview-table .benchmark-data-row td:nth-child(5)::before { content: "评测指标"; }
+    .benchmark-dataset-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
   #markdown-content h2 { display: flex; align-items: baseline; gap: .6rem; margin-top: 3rem; margin-bottom: .35rem; }
   #markdown-content h2 .benchmark-section-num { color: var(--global-theme-color); font-variant-numeric: tabular-nums; }
   #markdown-content h2 + p { margin-bottom: 1.25rem; color: var(--global-text-color-light); font-size: .95rem; letter-spacing: .02em; }
