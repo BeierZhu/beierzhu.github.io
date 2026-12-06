@@ -1,6 +1,6 @@
 function buildOption(data) {
   function formatScore(value) {
-    return String(Number(value)) + " 分";
+    return String(Number(value));
   }
 
   function modelName(row) {
@@ -13,7 +13,7 @@ function buildOption(data) {
 
   return {
     title: [
-      { text: "LiveBench · Qwen 系列 7B–9B", subtext: "Overall Score（满分 100 分）↑" },
+      { text: "LiveBench · Qwen 系列 7B–9B", subtext: "Overall Score ↑" },
       { text: "" }
     ],
     legend: { data: ["Non-thinking", "Thinking"] },
