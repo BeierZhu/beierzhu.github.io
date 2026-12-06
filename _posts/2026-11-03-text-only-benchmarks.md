@@ -186,7 +186,7 @@ _styles: |
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="winogrande-citation" title="展开或收起引用">WinoGrande (2019)</button>
         </td>
         <td>语境理解与指代消解</td>
-        <td>给定含有代词（如 it、she）的句子和两个候选对象，要求补全空缺、确定所指对象。采用<b>对抗过滤</b>减少词语关联等数据偏差。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="winogrande-examples" title="展开或收起两个文字样例">[样例]</button></td>
+        <td>给定含有代词（如 it、she）的句子和两个候选对象，要求补全空缺、确定所指对象。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="winogrande-examples" title="展开或收起两个文字样例">[样例]</button></td>
         <td>1,767</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="winogrande-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>

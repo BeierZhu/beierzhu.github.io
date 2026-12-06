@@ -1,18 +1,20 @@
 function buildOption(data) {
   function formatAccuracy(value) {
-    return Number(value).toFixed(1) + "%";
+    return String(Number(value)) + "%";
   }
 
   return {
     title: [
-      { text: "WinoGrande · Qwen 系列 7B", subtext: "Accuracy (%) ↑" },
-      { text: "", show: false }
+      { text: "WinoGrande · Qwen 系列 7B–9B", subtext: "Accuracy (%) ↑" },
+      { text: "Qwen3-8B 与 Qwen3.5-9B 使用 Non-thinking 模式" }
     ],
     xAxis: {
       type: "category",
       data: data.map(function (row) { return row.model; }),
       axisLabel: {
-        formatter: function (name) { return name.replace("-7B", "\n7B"); }
+        formatter: function (name) {
+          return name.replace(/^Qwen-?/, "Qwen\n").replace("(Non-thinking)", "\n(Non-thinking)");
+        }
       }
     },
     yAxis: {
