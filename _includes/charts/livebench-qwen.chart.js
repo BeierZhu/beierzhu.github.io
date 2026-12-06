@@ -55,7 +55,7 @@ function buildOption(data) {
         z: 3,
         data: data.filter(function (row) { return row.model.indexOf("(Thinking)") === -1; }).map(function (row) { return row.score; }),
         itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
-        label: { show: true, position: "top", formatter: function (params) { return formatScore(params.value); } }
+        label: { show: true, position: "top", formatter: function (params) { return String(Math.round(Number(params.value))); } }
       },
       {
         name: "Thinking",
@@ -68,7 +68,7 @@ function buildOption(data) {
           return row ? row.score : null;
         }),
         itemStyle: { color: "#FFD2B4", borderRadius: [3, 3, 0, 0] },
-        label: { show: true, position: "top", formatter: function (params) { return formatScore(params.value); } }
+        label: { show: true, position: "top", formatter: function (params) { return String(Math.round(Number(params.value))); } }
       }
     ]
   };

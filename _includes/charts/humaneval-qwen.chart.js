@@ -38,7 +38,7 @@ function buildOption(data) {
         barWidth: "28%",
         data: data.map(function (row) { return row.pass_at_1; }),
         itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
-        label: { show: true, position: "top", formatter: function (params) { return formatScore(params.value); } }
+        label: { show: true, position: "top", formatter: function (params) { return String(Math.round(Number(params.value))); } }
       }
     ]
   };

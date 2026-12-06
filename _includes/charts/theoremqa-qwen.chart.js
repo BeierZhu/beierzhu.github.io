@@ -37,7 +37,7 @@ function buildOption(data) {
         barWidth: "28%",
         data: data.map(function (row) { return row.accuracy; }),
         itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
-        label: { show: true, position: "top", formatter: function (params) { return formatAccuracy(params.value); } }
+        label: { show: true, position: "top", formatter: function (params) { return String(Math.round(Number(params.value))); } }
       }
     ]
   };
