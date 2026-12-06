@@ -4,5 +4,7 @@
   { "model": "Qwen2-7B", "em": 40.47 },
   { "model": "Qwen2.5-7B", "em": 42.54 },
   { "model": "Qwen3-8B(Non-thinking)", "em": 40.7 },
-  { "model": "Qwen3.5-9B(Non-thinking)", "em": 48.11 }
+  { "model": "Qwen3.5-9B(Non-thinking)", "em": 48.11 },
+  { "model": "Qwen3-8B(Thinking)", "em": 50.88 },
+  { "model": "Qwen3.5-9B(Thinking)", "em": 57.39 }
 ]

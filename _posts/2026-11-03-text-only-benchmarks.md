@@ -1043,4 +1043,5 @@ Instruction Following & Human Alignment
     {% include charts/do-not-answer-qwen.chart.js %}
   );
 </script>
+<script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/benchmark-performance.js' | relative_url }}" defer></script>

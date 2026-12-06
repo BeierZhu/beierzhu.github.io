@@ -66,11 +66,14 @@
         const runtime = await loadRuntime(container);
         await new Promise(requestAnimationFrame);
         if (row.hidden) return;
-        handle = await runtime.render({
+        const renderChart = container.dataset.chartLayout === "overlap" ?
+          window.renderBenchmarkOverlapChart : runtime.render;
+        handle = await renderChart({
           el: container,
           data,
           builder: window[container.dataset.chartBuilder],
           theme: chartTheme(),
+          runtime,
         });
         handle.setTheme(chartTheme());
         status.hidden = true;

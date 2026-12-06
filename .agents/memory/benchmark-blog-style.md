@@ -68,3 +68,9 @@ description: User-approved editorial presentation for the Chinese text-only benc
 **Why:** 用户要求使用 `<b>`，并明确要求不要修改 `<b>` 的定义，保持网站原有样式。
 
 **How to apply:** 新增或修改该博客及其样例时，用 `<b>` 表示强调，不为它添加局部字重覆盖。
+
+Thinking 与 Non-thinking 结果采用同一模型位置的宽窄重叠柱，不相加；柱形和颜色参考 Artificial Analysis 的 Qwen 风格。百分比单位只在图表标题保留，纵轴及数值标签不重复 `%`。
+
+**Why:** 用户认可同一位置对比两种模式，并要求参考指定 Qwen 页面样式、去掉重复的百分号。
+
+**How to apply:** 后续加入 Thinking 成绩时保留原始分数，用浅色宽柱和同色系深色窄柱区分模式；没有提供模式的历史模型不擅自标为 Non-thinking。
