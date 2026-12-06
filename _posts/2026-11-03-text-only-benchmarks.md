@@ -10,6 +10,9 @@ related_posts: false
 toc:
   beginning: true
 _styles: |
+  .benchmark-toc-names { line-height: 1.8; }
+  .benchmark-toc-names a { display: inline-block; }
+  .benchmark-data-row .benchmark-citation-toggle { scroll-margin-top: 90px; }
   .benchmark-inline-examples { margin-top: .75rem; padding: .65rem .75rem; border: 1px solid var(--global-divider-color); border-radius: 4px; font-size: inherit; line-height: inherit; }
   .benchmark-inline-examples-heading { margin: 0; padding: 0; }
   .benchmark-inline-examples .benchmark-examples-panel { font-size: inherit; line-height: inherit; }
@@ -938,6 +941,7 @@ Instruction Following & Human Alignment
 {% include benchmarks/text-benchmark-table.liquid title="指令遵循与人类对齐" rows=category_rows %}
 
 <script src="{{ '/assets/js/benchmark-citations.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/benchmark-toc.js' | relative_url }}" defer></script>
 <script>
   window.buildNaturalQuestionsQwenOption = (
     {% include charts/natural-questions-qwen.chart.js %}
