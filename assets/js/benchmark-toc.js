@@ -24,11 +24,20 @@
   toc.querySelectorAll('a[href^="#"]').forEach((link) => {
     const entries = sections.get(decodeURIComponent(link.hash.slice(1)));
     if (!entries?.length) return;
+    const row = link.closest("li");
+    row.classList.add("benchmark-toc-row");
+    // Split "1. Title" into an accent number and the section name.
+    const match = link.textContent.trim().match(/^(\d+)\.\s*(.*)$/);
+    link.classList.add("benchmark-toc-section");
+    if (match) {
+      const number = document.createElement("span");
+      number.className = "benchmark-toc-num";
+      number.textContent = match[1];
+      link.replaceChildren(number, match[2]);
+    }
     const names = document.createElement("span");
     names.className = "benchmark-toc-names";
-    names.append("：");
-    entries.forEach((entry, index) => {
-      if (index) names.append(", ");
+    entries.forEach((entry) => {
       const shortcut = document.createElement("a");
       shortcut.href = "#" + entry.id;
       shortcut.textContent = entry.name;

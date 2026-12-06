@@ -10,8 +10,15 @@ related_posts: false
 toc:
   beginning: true
 _styles: |
-  .benchmark-toc-names { line-height: 1.8; }
-  .benchmark-toc-names a { display: inline-block; }
+  #toc.section-nav { list-style: none; margin: 0; padding: 0; }
+  #toc .benchmark-toc-row { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: .5rem 1.5rem; align-items: baseline; margin: 0; padding: .75rem 0; border-top: 1px solid var(--global-divider-color); }
+  #toc .benchmark-toc-section { color: var(--global-text-color); font-weight: 600; }
+  #toc .benchmark-toc-section:hover { color: var(--global-theme-color); text-decoration: none; }
+  #toc .benchmark-toc-num { margin-right: .5rem; color: var(--global-theme-color); font-variant-numeric: tabular-nums; }
+  #toc .benchmark-toc-names { display: flex; flex-wrap: wrap; gap: .4rem; }
+  #toc .benchmark-toc-names a { padding: .1rem .65rem; border: 1px solid var(--global-divider-color); border-radius: 999px; color: var(--global-text-color); font-size: .85rem; line-height: 1.6; }
+  #toc .benchmark-toc-names a:hover { border-color: var(--global-theme-color); color: var(--global-theme-color); text-decoration: none; }
+  @media (max-width: 575px) { #toc .benchmark-toc-row { grid-template-columns: minmax(0, 1fr); } }
   .benchmark-data-row .benchmark-citation-toggle { scroll-margin-top: 90px; }
   .benchmark-inline-examples { margin-top: .75rem; padding: .65rem .75rem; border: 1px solid var(--global-divider-color); border-radius: 4px; font-size: inherit; line-height: inherit; }
   .benchmark-inline-examples-heading { margin: 0; padding: 0; }
