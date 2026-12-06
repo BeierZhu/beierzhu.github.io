@@ -1,12 +1,12 @@
 function buildOption(data) {
   function formatAccuracy(value) {
-    return Number(value).toFixed(2) + "%";
+    return Number(value).toFixed(2);
   }
 
   return {
     title: [
       { text: "Do-Not-Answer · Qwen 系列 7B–9B", subtext: "Accuracy（Longformer，%）↑" },
-      { text: "六个模型的安全回答比例；单位：%" }
+      { text: "" }
     ],
     xAxis: {
       type: "category",
@@ -34,8 +34,9 @@ function buildOption(data) {
       {
         name: "Accuracy（Longformer）",
         type: "bar",
+        barWidth: "28%",
         data: data.map(function (row) { return row.accuracy; }),
-        itemStyle: { color: "#61A9BD" },
+        itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return formatAccuracy(params.value); } }
       }
     ]

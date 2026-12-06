@@ -1,13 +1,13 @@
 function buildOption(data) {
   function formatScore(value) {
     var score = Number(value);
-    return (Number.isInteger(score) ? score.toFixed(1) : String(score)) + "%";
+    return (Number.isInteger(score) ? score.toFixed(1) : String(score));
   }
 
   return {
     title: [
       { text: "TruthfulQA · Qwen 系列 7B", subtext: "得分（%）↑" },
-      { text: "", show: false }
+      { text: "" }
     ],
     xAxis: {
       type: "category",
@@ -35,8 +35,9 @@ function buildOption(data) {
       {
         name: "得分",
         type: "bar",
+        barWidth: "28%",
         data: data.map(function (row) { return row.score; }),
-        itemStyle: { color: "#61A9BD" },
+        itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return formatScore(params.value); } }
       }
     ]

@@ -3,12 +3,16 @@
     id="winogrande-qwen-chart"
     class="benchmark-performance-chart"
     role="img"
-    aria-label="WinoGrande Accuracy：Qwen1-7B 68.11%，Qwen1.5-7B 65.19%，Qwen2-7B 69.53%，Qwen2.5-7B 71.19%，Qwen3-8B(Non-thinking) 67.72%，Qwen3.5-9B(Non-thinking) 73.24%。"
+    aria-label="WinoGrande Accuracy：Qwen1-7B 68.11，Qwen1.5-7B 65.19，Qwen2-7B 69.53，Qwen2.5-7B 71.19，Qwen3-8B(Non-thinking) 67.72，Qwen3.5-9B(Non-thinking) 73.24。"
     data-benchmark-chart
     data-chart-builder="buildWinoGrandeQwenOption"
     data-chart-data="winogrande-qwen-data"
     data-chart-value-key="accuracy"
     data-chart-metric="Accuracy"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
     data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
     data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
   ></div>

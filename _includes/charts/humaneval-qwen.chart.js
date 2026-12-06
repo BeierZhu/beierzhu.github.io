@@ -1,13 +1,13 @@
 function buildOption(data) {
   function formatScore(value) {
     var score = Number(value);
-    return String(score) + "%";
+    return String(score);
   }
 
   return {
     title: [
       { text: "HumanEval · Qwen 系列 7B–9B", subtext: "Pass@1 (%) ↑" },
-      { text: "Qwen3-8B 与 Qwen3.5-9B 使用 thinking 模式" }
+      { text: "" }
     ],
     xAxis: {
       type: "category",
@@ -35,8 +35,9 @@ function buildOption(data) {
       {
         name: "Pass@1",
         type: "bar",
+        barWidth: "28%",
         data: data.map(function (row) { return row.pass_at_1; }),
-        itemStyle: { color: "#61A9BD" },
+        itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return formatScore(params.value); } }
       }
     ]

@@ -1,12 +1,12 @@
 function buildOption(data) {
   function formatAccuracy(value) {
-    return String(Number(value)) + "%";
+    return String(Number(value));
   }
 
   return {
     title: [
       { text: "PIQA · Qwen 系列 7B–9B", subtext: "Accuracy (%) ↑" },
-      { text: "Qwen3-8B 与 Qwen3.5-9B 使用 Non-thinking 模式" }
+      { text: "" }
     ],
     xAxis: {
       type: "category",
@@ -36,8 +36,9 @@ function buildOption(data) {
       {
         name: "Accuracy",
         type: "bar",
+        barWidth: "28%",
         data: data.map(function (row) { return row.accuracy; }),
-        itemStyle: { color: "#61A9BD" },
+        itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return formatAccuracy(params.value); } }
       }
     ]

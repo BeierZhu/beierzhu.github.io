@@ -3,12 +3,16 @@
     id="mmlu-qwen-chart"
     class="benchmark-performance-chart"
     role="img"
-    aria-label="MMLU Accuracy：Qwen1-7B 53.1%，Qwen1.5-7B 57.83%，Qwen2-7B 67.02%，Qwen2.5-7B 69.95%，Qwen3-8B 71.14%，Qwen3.5-9B 78.06%。"
+    aria-label="MMLU Accuracy：Qwen1-7B 53.1，Qwen1.5-7B 57.83，Qwen2-7B 67.02，Qwen2.5-7B 69.95，Qwen3-8B 71.14，Qwen3.5-9B 78.06。"
     data-benchmark-chart
     data-chart-builder="buildMMLUQwenOption"
     data-chart-data="mmlu-qwen-data"
     data-chart-value-key="accuracy"
     data-chart-metric="Accuracy"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
     data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
     data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
   ></div>

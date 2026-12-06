@@ -1,13 +1,13 @@
 function buildOption(data) {
   function formatScore(value) {
     var score = Number(value);
-    return score.toFixed(2) + "%";
+    return score.toFixed(2);
   }
 
   return {
     title: [
       { text: "IFEval · Qwen 系列 7B–9B", subtext: "Prompt-level Strict Accuracy (%) ↑" },
-      { text: "", show: false }
+      { text: "" }
     ],
     xAxis: {
       type: "category",
@@ -35,8 +35,9 @@ function buildOption(data) {
       {
         name: "Prompt-level Strict Accuracy",
         type: "bar",
+        barWidth: "28%",
         data: data.map(function (row) { return row.score; }),
-        itemStyle: { color: "#61A9BD" },
+        itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return formatScore(params.value); } }
       }
     ]

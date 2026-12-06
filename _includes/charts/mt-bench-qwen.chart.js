@@ -1,12 +1,12 @@
 function buildOption(data) {
   function formatScore(value) {
-    return Number(value).toFixed(2) + " 分";
+    return Number(value).toFixed(2);
   }
 
   return {
     title: [
-      { text: "MT-Bench · Qwen 系列 7B–9B", subtext: "Judge Score（满分 10 分）↑" },
-      { text: "裁判：deepseekv4pro；六个模型，满分 10 分" }
+      { text: "MT-Bench · Qwen 系列 7B–9B", subtext: "Judge Score (max 10) ↑ · Judge: deepseekv4pro" },
+      { text: "" }
     ],
     xAxis: {
       type: "category",
@@ -27,15 +27,16 @@ function buildOption(data) {
         if (!params) return "";
         var item = Array.isArray(params) ? params[0] : params;
         if (!item || item.value == null) return "";
-        return item.name + "<br>Judge Score: " + formatScore(item.value) + " / 10<br>Judge: deepseekv4pro";
+        return item.name + "<br>Judge Score: " + formatScore(item.value) + "<br>Judge: deepseekv4pro";
       }
     },
     series: [
       {
         name: "Judge Score",
         type: "bar",
+        barWidth: "28%",
         data: data.map(function (row) { return row.score; }),
-        itemStyle: { color: "#61A9BD" },
+        itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return formatScore(params.value); } }
       }
     ]

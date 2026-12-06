@@ -6,7 +6,7 @@ function buildOption(data) {
   return {
     title: [
       { text: "Pile-test · Qwen 系列 7B–9B", subtext: "PPL" },
-      { text: "数值越低越好" }
+      { text: "" }
     ],
     xAxis: {
       type: "category",
@@ -35,8 +35,9 @@ function buildOption(data) {
       {
         name: "PPL",
         type: "bar",
+        barWidth: "28%",
         data: data.map(function (row) { return row.ppl; }),
-        itemStyle: { color: "#61A9BD" },
+        itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return formatValue(params.value); } }
       }
     ]

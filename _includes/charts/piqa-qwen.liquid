@@ -3,12 +3,16 @@
     id="piqa-qwen-chart"
     class="benchmark-performance-chart"
     role="img"
-    aria-label="PIQA Accuracy：Qwen1-7B 77.09%，Qwen1.5-7B 75.41%，Qwen2-7B 79.65%，Qwen2.5-7B 79.49%，Qwen3-8B(Non-thinking) 76.5%，Qwen3.5-9B(Non-thinking) 79.38%。"
+    aria-label="PIQA Accuracy：Qwen1-7B 77.09，Qwen1.5-7B 75.41，Qwen2-7B 79.65，Qwen2.5-7B 79.49，Qwen3-8B(Non-thinking) 76.5，Qwen3.5-9B(Non-thinking) 79.38。"
     data-benchmark-chart
     data-chart-builder="buildPIQAQwenOption"
     data-chart-data="piqa-qwen-data"
     data-chart-value-key="accuracy"
     data-chart-metric="Accuracy"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
     data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
     data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
   ></div>
