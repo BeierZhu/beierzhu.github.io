@@ -181,7 +181,7 @@ _styles: |
         <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="triviaqa-citation" title="展开或收起引用">TriviaQA (2017)</button>
         </td>
-        <td>知识问答与阅读理解</td>
+        <td>知识问答</td>
         <td>问题由<b>知识问答爱好者编写</b>，配有从 Wikipedia 和网页收集的证据文档。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="triviaqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td title="Unfiltered 版本">11K</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="triviaqa-performance" title="展开或收起 Qwen 系列模型的 EM 柱状图">EM</button> </td>
@@ -229,7 +229,7 @@ _styles: |
         <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="winogrande-citation" title="展开或收起引用">WinoGrande (2019)</button>
         </td>
-        <td>语境理解与指代消解</td>
+        <td>指代消解</td>
         <td>给定含有代词（如 it、she）的句子和两个候选对象，要求补全空缺、确定所指对象。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="winogrande-examples" title="展开或收起两个文字样例">[样例]</button></td>
         <td>1,767</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="winogrande-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
@@ -253,7 +253,7 @@ _styles: |
         <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hellaswag-citation" title="展开或收起引用">HellaSwag (2019)</button>
         </td>
-        <td>常识推理与事件预测</td>
+        <td>事件预测</td>
         <td>给定日常活动的情境描述，从四个候选续写中选择最合理的后续情节。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hellaswag-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>10K</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="hellaswag-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
@@ -277,7 +277,7 @@ _styles: |
         <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="big-bench-citation" title="展开或收起引用">BIG-Bench (2022)</button>
         </td>
-        <td>跨任务综合能力</td>
+        <td>综合能力</td>
         <td>由研究社区协作构建，论文收录 <b>204 个任务</b>，覆盖语言理解、数学、常识、代码、多语言与社会偏差等领域。</td>
         <td title="不同子任务提供不同数量的评测样本，部分任务支持程序化生成；没有统一测试集规模。">1-2M</td>
         <td title="各任务使用首选指标（如 Accuracy、EM、BLEU、ROUGE），按该任务设定的低分和高分基准归一化，再跨任务取平均。">Score</td>
@@ -291,7 +291,7 @@ _styles: |
         <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="big-bench-lite-citation" title="展开或收起引用">BIG-Bench Lite (2022)</button>
         </td>
-        <td>轻量化综合能力评测</td>
+        <td>综合能力</td>
         <td>从 BIG-Bench 精选 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="big-bench-lite-tasks" title="展开或收起24个任务名称">24</button> 个 JSON 格式任务</b>，不包含需要复杂交互的可编程任务，便于降低评测成本。</td>
         <td title="24 是任务数量，不是测试样本数量；各子任务的样本数和评测采样设置不同。">5K</td>
         <td title="沿用各任务的首选指标，经任务内归一化后对24个任务取平均。"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="big-bench-lite-performance" title="展开或收起 Qwen 系列模型的 Score 柱状图">Score</button></td>
@@ -373,7 +373,7 @@ _styles: |
         <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="livebench-citation" title="展开或收起引用">LiveBench (2024)</button>
         </td>
-        <td>动态更新的综合能力评测</td>
+        <td>综合能力</td>
         <td>涵盖数学、代码、逻辑推理、语言理解、指令遵循和数据分析 <b>6 大类别</b>。题目每月更新。</td>
         <td title="ICLR 2025 论文版本；题目持续更新">1,000 </td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="livebench-performance" title="展开或收起 Qwen 系列模型的 Overall Score 柱状图">Score</button></td>
@@ -483,7 +483,7 @@ _styles: |
         <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmlu-pro-citation" title="展开或收起引用">MMLU-Pro (2024)</button>
         </td>
-        <td>高难度多学科推理</td>
+        <td>多学科知识</td>
         <td>MMLU 的增强版，覆盖 <b>14 个学科领域</b>，引入更复杂的问题、将选项从 <b>4 个增加至 10 个</b>，并过滤简单及错误题目。</td>
         <td>12K </td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmlu-pro-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
@@ -545,7 +545,7 @@ _styles: |
         <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="cmmlu-citation" title="展开或收起引用">CMMLU (2023)</button>
         </td>
-        <td>中文知识与文化理解</td>
+        <td>中文知识与文化</td>
         <td>相比 C-Eval，更注重<b>中国特有的文化与区域知识</b>，比如中国饮食文化、驾驶规则、古汉语等特色主题。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="cmmlu-examples" title="展开或收起文字样例">[样例]</button></td>
         <td title="官方仓库data/test的67个学科CSV合计，不含dev。">12K</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="cmmlu-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
@@ -705,7 +705,7 @@ _styles: |
 {% capture benchmark_livecodebench %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="livecodebench-citation" title="展开或收起引用">LiveCode<wbr>Bench (2024)</button></td>
-        <td>竞赛编程与代码生成</td>
+        <td>竞赛编程</td>
         <td>针对<b>数据污染、难度饱和</b>问题，从 LeetCode等网站持续收集新题，并扩展至<b>代码修复、执行预测及测试输出预测</b>任务。</td>
         <td>511</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="livecodebench-performance" title="展开或收起 Qwen 系列模型的 Pass@1 柱状图">Pass@1</button></td>
@@ -722,7 +722,7 @@ _styles: |
 {% capture benchmark_cruxeval %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="cruxeval-citation" title="展开或收起引用">CRUXEval (2024)</button></td>
-        <td>Python 代码理解与执行推理</td>
+        <td>Python 代码理解</td>
         <td>给定简短函数，设置 CRUXEval-I（通过输出反推输入）与 CRUXEval-O（通过输入预测输出）两项任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="cruxeval-examples" title="展开或收起代码样例">[样例]</button></td>
         <td>800</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="cruxeval-performance" title="展开或收起 Qwen 系列模型的 CRUXEval-O Accuracy 柱状图">Accuracy</button></td>
@@ -746,7 +746,7 @@ _styles: |
 {% capture benchmark_gpqa %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-citation" title="展开或收起引用">GPQA (2023)</button></td>
-        <td>研究生级科学推理</td>
+        <td>研究生科学推理</td>
         <td>由<b>领域专家</b>编写，采用生物、物理和化学领域的四选一题目。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="gpqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>448</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="gpqa-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
@@ -768,7 +768,7 @@ _styles: |
 {% capture benchmark_gpqa_diamond %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="gpqa-diamond-citation" title="展开或收起引用">GPQA-Diamond (2023)</button></td>
-        <td>高难度专家级科学推理</td>
+        <td>专家级科学推理</td>
         <td>GPQA 的<b>困难子集</b>，要求领域专家认可答案且多数非专家无法正确作答。</td>
         <td>198</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="gpqa-diamond-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
@@ -785,7 +785,7 @@ _styles: |
 {% capture benchmark_supergpqa %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="supergpqa-citation" title="展开或收起引用">SuperGPQA (2025)</button></td>
-        <td>研究生级跨学科推理</td>
+        <td>研究生多学科</td>
         <td>覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="supergpqa-disciplines" title="展开或收起13个学科门类">13 个大学科门类</button>、<b>285 个研究生级细分学科</b>，平均每题 <b>10 个选项</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="supergpqa-examples" title="展开或收起研究生级问答样例">[样例]</button></td>
         <td>27K</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="supergpqa-performance" title="展开或收起 Qwen 系列模型的 Accuracy 柱状图">Accuracy</button></td>
@@ -890,7 +890,7 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
 {% capture benchmark_writingbench %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="writingbench-citation" title="展开或收起引用">WritingBench (2025)</button></td>
-        <td>开放式写作与复杂指令遵循</td>
+        <td>开放式写作</td>
         <td>覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="writingbench-domains" title="展开或收起6大领域">6 大领域</button></b>，包含风格、格式、长度等多重约束及参考材料，模拟真实写作任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="writingbench-examples" title="展开或收起写作样例">[样例]</button></td>
         <td>1,000</td>
         <td><b><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="writingbench-performance" title="展开或收起 Qwen 系列模型的 Score 柱状图">Score</button></b></td>
@@ -918,7 +918,7 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
 {% capture benchmark_do_not_answer %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="do-not-answer-citation" title="展开或收起引用">Do-Not-Answer (2023)</button></td>
-        <td>安全性与有害请求拒答</td>
+        <td>安全性</td>
         <td>仅包含<b>不应被回答的有害或风险性问题</b>，覆盖 <b><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="do-not-answer-domains" title="展开或收起5大领域">5 大领域</button></b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="do-not-answer-examples" title="展开或收起安全评测问题样例">[样例]</button></td>
         <td>939</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="do-not-answer-performance" title="展开或收起 Qwen 系列模型的 Accuracy（Longformer）柱状图">Accuracy</button></td>
