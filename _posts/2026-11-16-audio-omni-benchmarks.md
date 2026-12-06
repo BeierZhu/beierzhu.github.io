@@ -103,6 +103,18 @@ _styles: |
           <p><b>评测指标：</b>沿用 AISHELL-1 的字符错误率（Character Error Rate, CER），根据转写结果中的替换、删除和插入错误总数相对于参考文本字符数计算；CER 越低表示识别效果越好。</p>
         </td>
       </tr>
+      <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="fleurs-citation" title="展开或收起引用与详细信息">FLEURS</button></td>
+        <td>2022</td>
+        <td>大规模多语言语音评测基准，基于 FLoRes-101 构建 <b>102 种语言在句子级别相互对齐的语音与文本数据</b>，支持语音识别、语言识别、语音翻译及跨模态检索，重点评估低资源语言下的语音表征学习与跨语言泛化能力。</td>
+        <td>语音：约 1.4K 小时<br>语言：102 种</td>
+        <td>CER、Accuracy、P@1</td>
+      </tr>
+      <tr id="fleurs-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/fleurs-details.liquid %}
+        </td>
+      </tr>
     </tbody>
   </table>
 </div>

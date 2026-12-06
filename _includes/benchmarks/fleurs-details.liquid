@@ -1,0 +1,19 @@
+Conneau et al. <em>FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech.</em> SLT, 2022（会议于 2023 年 1 月举行）。
+<a href="https://arxiv.org/abs/2205.12446">论文链接</a> ·
+<a href="https://huggingface.co/datasets/google/fleurs">数据集链接</a>。
+
+<p><b>数据集构成：</b>FLEURS 基于多语言机器翻译基准 FLoRes-101 构建，从其公开验证集和测试集中选取 2,009 个经过人工翻译的 Wikipedia 句子，覆盖 102 种语言和 27 种书写系统，涉及自然、政治、科学、旅游和体育等领域。数据集包含约 1,390 小时语音，每种语言平均提供约 12 小时的语音监督数据。原始文本按照训练集（1,509 句）、验证集（150 句）和测试集（350 句）划分，对应语音时长分别为 987、120 和 283 小时，训练集与验证集、测试集之间不存在说话人重叠。</p>
+
+<p><b>数据构建与标注：</b>采用 Bottom-up（自底向上）的数据构建方法，先获得跨语言对齐的文本句子，再邀请各语言的三名不同母语者分别朗读录音，并通过人工审核过滤无效录音。每段语音时长不超过 30 秒，采样率为 16 kHz。每个句子具有统一的索引编号，以实现 102 种语言之间的句子级语义对齐（N-way Parallel Speech and Text）。文本提供原始文本（SRC_RAW）、归一化文本（SRC_NORM）和字符级文本（SRC_CHAR）三种形式，以统一多语言语音识别的建模与评测标准。</p>
+
+<p><b>评测任务与指标：</b>原论文主要针对三类任务建立评测基线：</p>
+<ul>
+  <li><b>Automatic Speech Recognition（ASR，自动语音识别）：</b>将输入语音转写为对应语言的文本，采用 Character Error Rate（CER，字符错误率）作为评测指标。</li>
+  <li><b>Speech Language Identification（语音语言识别）：</b>根据输入语音判断其所属语言，采用 Macro-averaged Accuracy（宏平均准确率）作为评测指标。</li>
+  <li><b>Cross-modal Speech-Text Retrieval（跨模态语音—文本检索）：</b>包含 Speech-to-Text Retrieval 和 Text-to-Speech Retrieval 两个方向，要求根据语音或文本查询检索对应的另一模态样本，采用 Precision@1（P@1）作为评测指标。</li>
+</ul>
+<p>此外，跨语言对齐的数据结构也支持语音到文本翻译、语音到语音翻译及跨语言检索等任务。语音翻译属于数据集支持的任务，并非原论文实际报告实验结果的任务。</p>
+
+<p><b>评测设置与结果：</b>论文采用预训练后微调的方式建立多语言评测基线，比较仅使用语音预训练的 w2v-BERT-51（0.6B）与联合语音和文本预训练的 mSLAM（0.6B），并根据预训练阶段是否包含相应语言的语音数据，将 102 种语言划分为 Seen Languages（54 种）和 Unseen Languages（48 种）。在 ASR 任务上，两种模型的平均 CER 分别为 14.1% 和 14.6%；在语言识别任务上，平均准确率分别为 71.4% 和 73.3%；mSLAM 在语音到文本和文本到语音检索任务上的 P@1 分别为 76.9% 和 74.4%。模型在不同语言及地理区域之间存在明显的性能差异，尤其在预训练语音资源不足的语言上表现较弱。以上数据规模及实验结果采用 arXiv v1 版本。</p>
+
+<p><b>基准定位与局限：</b>FLEURS 的核心特色在于大规模语言覆盖与跨语言、跨模态的句子级语义对齐，适合评估多语言语音识别、低资源语言学习及通用语音表征能力。但其语音主要来自预设文本的人工朗读（Read Speech），而非自然对话（Spontaneous Speech），且语音片段较短，因此无法充分评估真实交互场景中的长语音理解、多人对话及复杂副语言信息感知能力。</p>
