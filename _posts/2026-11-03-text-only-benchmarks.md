@@ -1006,8 +1006,11 @@ Instruction Following & Human Alignment
   window.buildMATHQwenOption = (
     {% include charts/math-qwen.chart.js %}
   );
-  window.buildAIMEQwenOption = (
-    {% include charts/aime-qwen.chart.js %}
+  window.buildAIME2024QwenOption = (
+    {% include charts/aime-2024-qwen.chart.js %}
+  );
+  window.buildAIME2025QwenOption = (
+    {% include charts/aime-2025-qwen.chart.js %}
   );
   window.buildHumanEvalQwenOption = (
     {% include charts/humaneval-qwen.chart.js %}

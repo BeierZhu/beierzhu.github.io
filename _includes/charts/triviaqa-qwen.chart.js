@@ -30,7 +30,7 @@ function buildOption(data) {
       type: "value",
       min: 0,
       max: 100,
-      axisLabel: { formatter: formatEM }
+      axisLabel: { formatter: function (value) { return String(Number(value)); } }
     },
     tooltip: {
       trigger: "axis",

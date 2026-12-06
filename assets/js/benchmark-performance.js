@@ -38,8 +38,9 @@
   }
 
   document.querySelectorAll(".benchmark-performance-row").forEach((row) => {
-    const container = row.querySelector("[data-benchmark-chart]");
-    const status = row.querySelector(".benchmark-performance-status");
+    row.querySelectorAll("[data-benchmark-chart]").forEach((container) => {
+    const status = container.closest(".benchmark-performance-panel")
+      .querySelector(".benchmark-performance-status");
     const data = JSON.parse(document.getElementById(container.dataset.chartData).textContent);
     const valueKey = container.dataset.chartValueKey || "em";
     const metric = container.dataset.chartMetric || "EM";
@@ -96,5 +97,6 @@
     new MutationObserver(() => {
       if (handle) handle.setTheme(chartTheme());
     }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    });
   });
 })();

@@ -20,7 +20,7 @@ function buildOption(data) {
       min: 0,
       max: 35,
       interval: 5,
-      axisLabel: { formatter: formatValue }
+      axisLabel: { formatter: function (value) { return String(Number(value)); } }
     },
     tooltip: {
       trigger: "axis",

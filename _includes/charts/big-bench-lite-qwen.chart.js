@@ -20,7 +20,7 @@ function buildOption(data) {
     yAxis: {
       type: "value",
       min: 0,
-      axisLabel: { formatter: formatScore }
+      axisLabel: { formatter: function (value) { return String(Number(value)); } }
     },
     tooltip: {
       trigger: "axis",
