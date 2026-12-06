@@ -240,6 +240,46 @@ _styles: |
 </div>
 
 <br>
+### 1.4 语音交互与指令遵循
+
+Speech Interaction and Instruction Following
+
+<div class="table-responsive benchmark-preview-table" markdown="0">
+  <table aria-label="语音交互与指令遵循基准">
+    <colgroup>
+      <col style="width: 12%">
+      <col style="width: 7%">
+      <col style="width: 54%">
+      <col style="width: 15%">
+      <col style="width: 12%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th scope="col">名称</th>
+        <th scope="col">年份</th>
+        <th scope="col">简介</th>
+        <th scope="col">规模</th>
+        <th scope="col">评测指标</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="voicebench-citation" title="展开或收起引用与详细信息">VoiceBench</button></td>
+        <td>2024</td>
+        <td>面向大语言模型语音助手的综合评测基准，区别于传统 ASR 和音频分析任务，<b>直接以语音作为指令输入</b>，评估通用知识、指令遵循和安全性，并通过说话人、环境及内容三类变化系统评估模型在真实语音交互场景下的鲁棒性。</td>
+        <td>语音指令：5,783<br>子数据集：7 个<br>最长：30 秒</td>
+        <td>GPT Score、Accuracy、Refusal Rate</td>
+      </tr>
+      <tr id="voicebench-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/voicebench-details.liquid %}
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<br>
 ## 2. 全模态基准
 
 ### 2.1 通用全模态理解与推理
