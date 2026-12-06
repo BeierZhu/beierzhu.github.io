@@ -37,6 +37,57 @@
     let currentData = data;
     let currentTheme = theme;
 
+    // Optional human baselines (data-human-baseline / data-expert-baseline):
+    // dashed horizontal lines, light for average humans and dark for experts.
+    function addHumanBaselines(option, source) {
+      const human = parseFloat(el.dataset.humanBaseline);
+      const expert = parseFloat(el.dataset.expertBaseline);
+      const lines = [];
+      const dark = currentTheme === "AttaDark";
+      if (!isNaN(human)) lines.push({ name: "Human", value: human, color: dark ? "#8A8A8A" : "#BDBDBD", text: dark ? "#A8A8A8" : "#8A8A8A" });
+      if (!isNaN(expert)) lines.push({ name: "Expert", value: expert, color: dark ? "#F2F2F2" : "#3A3A3A", text: dark ? "#F2F2F2" : "#3A3A3A" });
+      if (!lines.length) return;
+      const barNames = option.series.map((series) => series.name).filter(Boolean);
+      const legendBase = option.legend && option.legend.show !== false ? option.legend : {};
+      option.legend = {
+        textStyle: { color: dark ? "#CFCFCF" : "#555555", fontSize: 11 },
+        ...legendBase,
+        show: true,
+        left: 12,
+        top: 58,
+        data: [...(source.legend ? source.legend.data : barNames), ...lines.map((line) => line.name)],
+      };
+      lines.forEach((line) => {
+        option.series.push({
+          name: line.name,
+          type: "line",
+          data: [],
+          silent: true,
+          lineStyle: { color: line.color, width: 2, type: "dashed" },
+          itemStyle: { color: line.color },
+          symbol: "none",
+          markLine: {
+            silent: true,
+            symbol: "none",
+            animation: false,
+            lineStyle: { color: line.color, width: 2, type: "dashed" },
+            label: {
+              show: true,
+              position: "insideStartTop",
+              formatter: line.name + " " + line.value,
+              color: line.text,
+              fontSize: 11,
+            },
+            data: [{ yAxis: line.value }],
+          },
+        });
+      });
+      if (option.yAxis.max == null) {
+        const values = source.series.flatMap((series) => series.data).filter((v) => v != null);
+        option.yAxis.max = Math.ceil(Math.max(...values, ...lines.map((l) => l.value)) / 10) * 10;
+      }
+    }
+
     function draw() {
       const source = builder(currentData);
       const option = runtime.optimizeAttaChart(source, currentTheme).option;
@@ -89,6 +140,7 @@
           emphasis: { focus: "none" },
         };
       });
+      addHumanBaselines(option, source);
       chart.setOption(option, true);
       chart.resize();
     }
