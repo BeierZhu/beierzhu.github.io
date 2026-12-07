@@ -880,7 +880,12 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
         <td>未见约束泛化</td>
         <td>针对模型容易过拟合 IFEval 的问题，设计 <b>58 种全新的可验证分布外（OOD）约束</b>，覆盖计数、比例、词汇、句子、格式、自定义及内容复制 <b>7 类能力</b>，并与留出的 WildChat 指令组合。</td>
         <td>300</td>
-        <td>Strict Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="ifbench-performance" title="展开或收起 Qwen 系列模型的 Prompt-level Strict Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="ifbench-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/ifbench-qwen.liquid %}
+        </td>
       </tr>
       <tr id="ifbench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -1083,6 +1088,9 @@ Instruction Following & Human Alignment
   );
   window.buildIFEvalQwenOption = (
     {% include charts/ifeval-qwen.chart.js %}
+  );
+  window.buildIFBenchQwenOption = (
+    {% include charts/ifbench-qwen.chart.js %}
   );
   window.buildDoNotAnswerQwenOption = (
     {% include charts/do-not-answer-qwen.chart.js %}
