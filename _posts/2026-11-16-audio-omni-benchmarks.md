@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "大模型测评III：音频与全模态基准"
+title: "大模型测评（三）：音频与全模态基准"
 date: 2026-11-16
 permalink: /blog/2026/audio-omni-benchmarks/
+list_description: false
 description: "梳理主流音频与全模态测评基准"
 tags: [大模型, 测评基准]
 categories: [blog]

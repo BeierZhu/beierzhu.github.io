@@ -4,6 +4,7 @@ title: "大模型测评（一）：纯文本基准"
 date: 2026-11-03
 date_locale: zh
 permalink: /blog/2026/text-only-benchmarks/
+list_description: false
 description: "梳理主流纯文本基准。"
 tags: [大模型, 测评基准]
 categories: [blog]

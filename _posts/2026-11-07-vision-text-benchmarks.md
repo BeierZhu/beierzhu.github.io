@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "大模型测评II：视觉文本基准"
+title: "大模型测评（二）：视觉文本基准"
 date: 2026-11-07
 permalink: /blog/2026/vision-text-benchmarks/
+list_description: false
 description: "梳理主流视觉文本基准。"
 tags: [大模型, 测评基准]
 categories: [blog]

@@ -32,6 +32,9 @@ layout: default
               {% endfor %}
             {% endif %}
           </p>
+          {% if post.description and post.list_description != false %}
+            <p class="post-description">{{ post.description }}</p>
+          {% endif %}
         </li>
       {% endfor %}
     </ul>
