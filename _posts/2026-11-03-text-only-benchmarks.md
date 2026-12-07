@@ -877,8 +877,8 @@ Zhou et al. <em>Instruction-Following Evaluation for Large Language Models.</em>
 {% capture benchmark_ifbench %}
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ifbench-citation" title="展开或收起详细信息与样例">IFBench (2025)</button></td>
-        <td>未见约束泛化</td>
-        <td>针对模型容易过拟合 IFEval 的问题，设计 <b>58 种全新的可验证分布外（OOD）约束</b>，覆盖计数、比例、词汇、句子、格式、自定义及内容复制 <b>7 类能力</b>，并与留出的 WildChat 指令组合。</td>
+        <td>可验证指令遵循</td>
+        <td>针对模型容易过拟合 IFEval 的问题，设计 <b>58 种全新的可验证约束</b>，覆盖计数、比例、词汇、句子、格式、自定义及内容复制 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="ifbench-citation" title="展开或收起 IFBench 的约束类别与详情">7 类能力</button>。</td>
         <td>300</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="ifbench-performance" title="展开或收起 Qwen 系列模型的 Prompt-level Strict Accuracy 柱状图">Accuracy</button></td>
       </tr>
