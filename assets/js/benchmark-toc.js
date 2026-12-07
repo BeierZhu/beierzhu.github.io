@@ -9,7 +9,7 @@
 
   // Section headings: accent number plus a link back to the contents.
   content.querySelectorAll("h2[id]").forEach((heading) => {
-    const match = heading.textContent.trim().match(/^(\d+)\.\s*(.*)$/);
+    const match = heading.textContent.trim().match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/);
     if (!match) return;
     const number = document.createElement("span");
     number.className = "benchmark-section-num";
@@ -37,11 +37,22 @@
 
   toc.querySelectorAll('a[href^="#"]').forEach((link) => {
     const entries = sections.get(decodeURIComponent(link.hash.slice(1)));
-    if (!entries?.length) return;
+    if (!entries?.length) {
+      // A parent section (its sub-sections hold the benchmarks): number only.
+      const parent = link.textContent.trim().match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/);
+      if (parent && link.closest("li")?.querySelector("ul")) {
+        const number = document.createElement("span");
+        number.className = "benchmark-toc-num";
+        number.textContent = parent[1];
+        link.classList.add("benchmark-toc-parent");
+        link.replaceChildren(number, parent[2]);
+      }
+      return;
+    }
     const row = link.closest("li");
     row.classList.add("benchmark-toc-row");
     // Split "1. Title" into an accent number and the section name.
-    const match = link.textContent.trim().match(/^(\d+)\.\s*(.*)$/);
+    const match = link.textContent.trim().match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/);
     link.classList.add("benchmark-toc-section");
     if (match) {
       const number = document.createElement("span");
