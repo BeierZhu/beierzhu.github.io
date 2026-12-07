@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "大模型测评Ⅰ：纯文本基准"
+title: "大模型测评（一）：纯文本基准"
 date: 2026-11-03
 date_locale: zh
 permalink: /blog/2026/text-only-benchmarks/
