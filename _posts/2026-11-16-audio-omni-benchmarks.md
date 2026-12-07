@@ -109,11 +109,11 @@ Audio Benchmarks
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="自动语音识别基准">
     <colgroup>
-      <col style="width: 15%">
       <col style="width: 17%">
+      <col style="width: 15%">
       <col style="width: 38%">
-      <col style="width: 16%">
-      <col style="width: 14%">
+      <col style="width: 18%">
+      <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
@@ -198,11 +198,11 @@ Audio Benchmarks
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="基础音频感知基准">
     <colgroup>
-      <col style="width: 15%">
       <col style="width: 17%">
+      <col style="width: 15%">
       <col style="width: 38%">
-      <col style="width: 16%">
-      <col style="width: 14%">
+      <col style="width: 18%">
+      <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
@@ -250,11 +250,11 @@ Audio Benchmarks
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="音频理解与推理基准">
     <colgroup>
-      <col style="width: 15%">
       <col style="width: 17%">
+      <col style="width: 15%">
       <col style="width: 38%">
-      <col style="width: 16%">
-      <col style="width: 14%">
+      <col style="width: 18%">
+      <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
@@ -321,11 +321,11 @@ Speech Interaction and Instruction Following
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="语音交互与指令遵循基准">
     <colgroup>
-      <col style="width: 15%">
       <col style="width: 17%">
+      <col style="width: 15%">
       <col style="width: 38%">
-      <col style="width: 16%">
-      <col style="width: 14%">
+      <col style="width: 18%">
+      <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
@@ -364,11 +364,11 @@ Omni-modal Benchmarks
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="通用全模态理解与推理基准">
     <colgroup>
-      <col style="width: 15%">
       <col style="width: 17%">
+      <col style="width: 15%">
       <col style="width: 38%">
-      <col style="width: 16%">
-      <col style="width: 14%">
+      <col style="width: 18%">
+      <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
@@ -490,11 +490,11 @@ Omni-modal Benchmarks
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="全模态情感理解基准">
     <colgroup>
-      <col style="width: 15%">
       <col style="width: 17%">
+      <col style="width: 15%">
       <col style="width: 38%">
-      <col style="width: 16%">
-      <col style="width: 14%">
+      <col style="width: 18%">
+      <col style="width: 12%">
     </colgroup>
     <thead>
       <tr>
