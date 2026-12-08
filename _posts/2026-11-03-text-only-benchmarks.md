@@ -358,7 +358,12 @@ _styles: |
         <td>逻辑推理</td>
         <td>采用逻辑网格谜题，根据自然语言线索推导人物与属性的唯一分配结果。<b>题目复杂度可控、答案唯一且可程序化验证</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="zebralogic-examples" title="展开或收起 ZebraLogic 样例">[样例]</button></td>
         <td>1,000</td>
-        <td>Accuracy </td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="zebralogic-performance" title="展开或收起 Qwen 系列模型的 Puzzle-level Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="zebralogic-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/zebralogic-qwen.liquid %}
+        </td>
       </tr>
       <tr id="zebralogic-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -516,7 +521,7 @@ _styles: |
         </td>
       </tr>
       <tr id="agieval-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5">Zhong et al. <em>AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models.</em> arXiv:2304.06364, 2023. <a href="https://arxiv.org/abs/2304.06364">论文链接</a> · <a href="https://github.com/ruixiangcui/AGIEval">官方仓库</a> · <a href="https://github.com/ruixiangcui/AGIEval/tree/main/data/v1">原版数据</a>。规模按原论文 §3.3.1 的 8,062 道评测题统计；仓库后续版本及输入变体的文件条数可能不同。指标按原论文区分：选择题使用 Accuracy，填空题使用 EM / F1。</td>
+        <td colspan="5">Zhong et al. <em>AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models.</em> arXiv:2304.06364, 2023. <a href="https://arxiv.org/abs/2304.06364">论文链接</a> · <a href="https://github.com/ruixiangcui/AGIEval">官方仓库</a> · <a href="https://github.com/ruixiangcui/AGIEval/tree/main/data/v1">原版数据</a>。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_ceval %}
@@ -540,7 +545,7 @@ _styles: |
         </td>
       </tr>
       <tr id="ceval-citation" class="benchmark-citation-row" hidden>
-        <td colspan="5"><b>C-Eval:</b>Chinese Evaluation Suite <br> Huang et al. <em>C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.</em> NeurIPS, 2023. <a href="https://arxiv.org/abs/2305.08322">论文链接</a> · <a href="https://cevalbenchmark.com/">官方网站</a> · <a href="https://huggingface.co/datasets/ceval/ceval-exam">数据集</a>。规模为 52 个学科的 test 划分合计 12,342 题，不含 dev 和 val；13,948 为所有划分的总题数。</td>
+        <td colspan="5"><b>C-Eval:</b>Chinese Evaluation Suite <br> Huang et al. <em>C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.</em> NeurIPS, 2023. <a href="https://arxiv.org/abs/2305.08322">论文链接</a> · <a href="https://cevalbenchmark.com/">官方网站</a> · <a href="https://huggingface.co/datasets/ceval/ceval-exam">数据集</a>。</td>
       </tr>
 {% endcapture %}
 {% capture benchmark_cmmlu %}
@@ -1018,6 +1023,9 @@ Instruction Following & Human Alignment
   );
   window.buildBBHQwenOption = (
     {% include charts/bbh-qwen.chart.js %}
+  );
+  window.buildZebraLogicQwenOption = (
+    {% include charts/zebralogic-qwen.chart.js %}
   );
   window.buildBigBenchLiteQwenOption = (
     {% include charts/big-bench-lite-qwen.chart.js %}

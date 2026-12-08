@@ -1,0 +1,10 @@
+[
+  { "model": "Qwen1-7B", "accuracy": 3.05 },
+  { "model": "Qwen1.5-7B", "accuracy": 2.6 },
+  { "model": "Qwen2-7B", "accuracy": 8.5 },
+  { "model": "Qwen2.5-7B", "accuracy": 10.9 },
+  { "model": "Qwen3-8B(Non-thinking)", "accuracy": 24.7 },
+  { "model": "Qwen3.5-9B(Non-thinking)", "accuracy": 69 },
+  { "model": "Qwen3-8B(Thinking)", "accuracy": 83 },
+  { "model": "Qwen3.5-9B(Thinking)", "accuracy": 92.9 }
+]
