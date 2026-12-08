@@ -22,11 +22,36 @@ _styles: |
   #toc .benchmark-toc-names a:hover { border-color: var(--global-theme-color); color: var(--global-theme-color); text-decoration: none; }
   @media (max-width: 575px) { #toc .benchmark-toc-row { grid-template-columns: minmax(0, 1fr); } }
   .benchmark-data-row .benchmark-citation-toggle { scroll-margin-top: 90px; }
-  .benchmark-inline-examples { margin-top: .75rem; padding: .65rem .75rem; border: 1px solid var(--global-divider-color); border-radius: 4px; font-size: inherit; line-height: inherit; }
-  .benchmark-inline-examples-heading { margin: 0; padding: 0; }
-  .benchmark-inline-examples .benchmark-examples-panel { font-size: inherit; line-height: inherit; }
-  .benchmark-inline-examples-content > :first-child, .benchmark-inline-examples-content .benchmark-example:first-child > :first-child { margin-top: 0; padding-top: 0; }
-  .benchmark-inline-examples-content > :last-child { margin-bottom: 0; }
+  .benchmark-inline-examples { margin-top: 1rem; padding: .85rem 1rem; border: 0; border-left: 3px solid var(--global-theme-color); border-radius: 0 6px 6px 0; background: rgba(127, 127, 127, .07); font-size: .95rem; line-height: 1.65; }
+  .benchmark-inline-examples-heading { margin: 0 0 .25rem; color: var(--global-text-color-light); font-size: .8rem; letter-spacing: .08em; }
+  .benchmark-inline-examples-heading b { font-weight: 500; }
+  .benchmark-examples-panel { position: sticky; left: 0; width: min(100%, calc(100vw - 60px)); counter-reset: benchmark-example; }
+  .benchmark-example { padding: .85rem 0; border-bottom: 1px dashed var(--global-divider-color); }
+  .benchmark-example:first-child { padding-top: .25rem; }
+  .benchmark-example:last-child { padding-bottom: 0; border-bottom: 0; }
+  .benchmark-examples-panel > .benchmark-example:not(:only-child)::before { counter-increment: benchmark-example; content: "样例 " counter(benchmark-example); display: block; margin-bottom: .45rem; color: var(--global-theme-color); font-size: .8rem; font-weight: 600; letter-spacing: .04em; }
+  .benchmark-example p { margin-bottom: .4rem; }
+  .benchmark-example p:last-child { margin-bottom: 0; }
+  .benchmark-example-title { color: var(--global-text-color-light); font-weight: 600; }
+  .benchmark-field { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr); gap: .15rem .85rem; margin-bottom: .65rem; }
+  .benchmark-field:last-child { margin-bottom: 0; }
+  .benchmark-field-label { padding-top: .2rem; color: var(--global-text-color-light); font-size: .78rem; font-weight: 500; letter-spacing: .06em; white-space: nowrap; }
+  .benchmark-field-body { min-width: 0; overflow-wrap: anywhere; }
+  .benchmark-field-body > :last-child { margin-bottom: 0; }
+  .benchmark-translation { color: var(--global-text-color-light); font-size: .92em; }
+  .benchmark-answer { display: inline-block; padding: 0 .6rem; border-radius: 4px; background: rgba(255, 112, 24, .13); color: var(--global-theme-color); font-weight: 600; }
+  .benchmark-options { display: grid; gap: .35rem; margin: 0; padding: 0; list-style: none; }
+  .benchmark-options-inline { grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
+  .benchmark-option { display: flex; align-items: flex-start; gap: .7rem; margin: 0; padding: .4rem .65rem; border: 1px solid var(--global-divider-color); border-radius: 6px; }
+  .benchmark-option-label { display: inline-flex; flex: 0 0 1.5rem; align-items: center; justify-content: center; height: 1.5rem; border-radius: 50%; background: rgba(127, 127, 127, .2); font-size: .78rem; font-weight: 600; }
+  .benchmark-option-text { min-width: 0; overflow-wrap: anywhere; }
+  .benchmark-option-text .benchmark-translation { display: block; }
+  .benchmark-option.is-correct { border-color: rgba(25, 135, 84, .55); background: rgba(25, 135, 84, .12); }
+  .benchmark-option.is-correct .benchmark-option-label { background: #198754; color: #fff; }
+  .benchmark-example .highlight { margin: 0; max-width: 100%; border-radius: 6px; }
+  .benchmark-example pre { max-width: 100%; overflow-x: auto; white-space: pre; }
+  .benchmark-example mark { padding: 0 .15rem; border-radius: 3px; background: rgba(255, 112, 24, .22); color: inherit; }
+  @media (max-width: 575px) { .benchmark-field { grid-template-columns: minmax(0, 1fr); } .benchmark-field-label { padding-top: 0; } }
   .benchmark-preview-table table { width: 100%; min-width: 800px; table-layout: fixed; margin-bottom: 0; }
   .benchmark-preview-table thead { background-image: linear-gradient(var(--global-divider-color), var(--global-divider-color)), linear-gradient(var(--global-divider-color), var(--global-divider-color)); background-size: 100% 1px; background-position: top, bottom; background-repeat: no-repeat; }
   .benchmark-preview-table th { white-space: nowrap; text-align: left; vertical-align: middle; padding: .5rem 0; border: 0; }
@@ -80,21 +105,6 @@ _styles: |
   .benchmark-performance-chart { width: 100%; height: 430px; }
   .benchmark-performance-status { margin: .5rem 0; font-size: .85rem; }
   .benchmark-examples-row td { padding: .75rem; white-space: normal; overflow-wrap: anywhere; }
-  .benchmark-examples-panel { position: sticky; left: 0; width: min(100%, calc(100vw - 60px)); font-size: .95rem; line-height: 1.65; }
-  .benchmark-example { padding: .75rem 0; border-bottom: 1px solid var(--global-divider-color); }
-  .benchmark-example:first-child { padding-top: 0; }
-  .benchmark-example:last-child { padding-bottom: 0; border-bottom: 0; }
-  .benchmark-example p { margin-bottom: .4rem; }
-  .benchmark-example p:last-child { margin-bottom: 0; }
-  .benchmark-example .highlight { margin: 0; max-width: 100%; }
-  .benchmark-example pre { max-width: 100%; overflow-x: auto; white-space: pre; }
-  .benchmark-example-correct { background-color: rgba(97, 169, 189, .25); }
-  .benchmark-example-result-correct { color: #198754; font-weight: bold; }
-  .benchmark-example-result-incorrect { color: #bd4147; font-weight: bold; }
-  .benchmark-winogrande-example { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem 1rem; }
-  .benchmark-winogrande-example p { margin-bottom: 0; }
-  .benchmark-winogrande-choices { white-space: nowrap; }
-  @media (max-width: 575px) { .benchmark-winogrande-example { grid-template-columns: minmax(0, 1fr); } }
 ---
 
 

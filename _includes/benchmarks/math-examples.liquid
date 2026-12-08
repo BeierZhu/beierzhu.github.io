@@ -1,13 +1,37 @@
-<div class="benchmark-examples-panel" lang="en">
-  <section class="benchmark-example" aria-label="MATH example: marble combinations">
-    <p><b>Problem:</b> Tom has a red marble, a green marble, a blue marble, and three identical yellow marbles. How many different groups of two marbles can Tom choose?</p>
-    <p><b>Solution:</b> There are two cases here: either Tom chooses two yellow marbles (1 result), or, he chooses two marbles of different colors (\(\binom{4}{2}=6\) results). The total number of distinct pairs of marbles Tom can choose is \(1+6=\boxed{7}\).</p>
+<div class="benchmark-examples-panel">
+  <section class="benchmark-example" aria-label="MATH 样例：弹珠组合">
+    <div class="benchmark-field">
+      <span class="benchmark-field-label">题目</span>
+      <div class="benchmark-field-body">
+        <p lang="en">Tom has a red marble, a green marble, a blue marble, and three identical yellow marbles. How many different groups of two marbles can Tom choose?</p>
+        <p class="benchmark-translation" lang="zh-CN">Tom 有一颗红色弹珠、一颗绿色弹珠、一颗蓝色弹珠，以及三颗完全相同的黄色弹珠。Tom 能选出多少种不同的两颗弹珠组合？</p>
+      </div>
+    </div>
+    <div class="benchmark-field">
+      <span class="benchmark-field-label">解答</span>
+      <div class="benchmark-field-body">
+        <p lang="en">There are two cases here: either Tom chooses two yellow marbles (1 result), or, he chooses two marbles of different colors (\(\binom{4}{2}=6\) results). The total number of distinct pairs of marbles Tom can choose is \(1+6=\boxed{7}\).</p>
+        <p class="benchmark-translation" lang="zh-CN">分两种情况：Tom 选两颗黄色弹珠（1 种），或者选两颗不同颜色的弹珠（\(\binom{4}{2}=6\) 种）。因此 Tom 一共能选出的不同组合数为 \(1+6=\boxed{7}\)。</p>
+      </div>
+    </div>
   </section>
-  <section class="benchmark-example" aria-label="MATH example: complex solutions">
-    <p><b>Problem:</b> The equation \(x^2+2x=i\) has two complex solutions. Determine the product of their real parts.</p>
-    <p><b>Solution:</b> Complete the square by adding 1 to each side. Then \((x+1)^2=1+i=e^{\frac{i\pi}{4}}\sqrt{2}\), so \(x+1=\pm e^{\frac{i\pi}{8}}\sqrt[4]{2}\). The desired product is then</p>
-    <p>\(\left(-1+\cos\left(\frac{\pi}{8}\right)\sqrt[4]{2}\right)\left(-1-\cos\left(\frac{\pi}{8}\right)\sqrt[4]{2}\right)\)</p>
-    <p>\(=1-\cos^2\left(\frac{\pi}{8}\right)\sqrt{2}\)</p>
-    <p>\(=1-\frac{1+\cos\left(\frac{\pi}{4}\right)}{2}\sqrt{2}=\boxed{\frac{1-\sqrt{2}}{2}}.\)</p>
+  <section class="benchmark-example" aria-label="MATH 样例：复数解">
+    <div class="benchmark-field">
+      <span class="benchmark-field-label">题目</span>
+      <div class="benchmark-field-body">
+        <p lang="en">The equation \(x^2+2x=i\) has two complex solutions. Determine the product of their real parts.</p>
+        <p class="benchmark-translation" lang="zh-CN">方程 \(x^2+2x=i\) 有两个复数解，求它们实部的乘积。</p>
+      </div>
+    </div>
+    <div class="benchmark-field">
+      <span class="benchmark-field-label">解答</span>
+      <div class="benchmark-field-body">
+        <p lang="en">Complete the square by adding 1 to each side. Then \((x+1)^2=1+i=e^{\frac{i\pi}{4}}\sqrt{2}\), so \(x+1=\pm e^{\frac{i\pi}{8}}\sqrt[4]{2}\). The desired product is then</p>
+        <p>\(\left(-1+\cos\left(\frac{\pi}{8}\right)\sqrt[4]{2}\right)\left(-1-\cos\left(\frac{\pi}{8}\right)\sqrt[4]{2}\right)\)</p>
+        <p>\(=1-\cos^2\left(\frac{\pi}{8}\right)\sqrt{2}\)</p>
+        <p>\(=1-\frac{1+\cos\left(\frac{\pi}{4}\right)}{2}\sqrt{2}=\boxed{\frac{1-\sqrt{2}}{2}}.\)</p>
+        <p class="benchmark-translation" lang="zh-CN">两边同时加 1 配方，得 \((x+1)^2=1+i=e^{\frac{i\pi}{4}}\sqrt{2}\)，所以 \(x+1=\pm e^{\frac{i\pi}{8}}\sqrt[4]{2}\)。因此所求乘积如上式所示，最终结果为 \(\boxed{\frac{1-\sqrt{2}}{2}}\)。</p>
+      </div>
+    </div>
   </section>
 </div>
