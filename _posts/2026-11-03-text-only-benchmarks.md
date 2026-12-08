@@ -38,7 +38,9 @@ _styles: |
   .benchmark-field-label { padding-top: .2rem; color: var(--global-text-color-light); font-size: .78rem; font-weight: 500; letter-spacing: .06em; white-space: nowrap; }
   .benchmark-field-body { min-width: 0; overflow-wrap: anywhere; }
   .benchmark-field-body > :last-child { margin-bottom: 0; }
-  .benchmark-translation { color: var(--global-text-color-light); font-size: .92em; }
+  .benchmark-field-body > ol, .benchmark-field-body > ul:not(.benchmark-options) { margin: 0 0 .4rem; padding-left: 1.4rem; }
+  .benchmark-translation, .benchmark-translation li { color: var(--global-text-color-light); }
+  .benchmark-translation { font-size: .92em; }
   .benchmark-answer { display: inline-block; padding: 0 .6rem; border-radius: 4px; background: rgba(255, 112, 24, .13); color: var(--global-theme-color); font-weight: 600; }
   .benchmark-options { display: grid; gap: .35rem; margin: 0; padding: 0; list-style: none; }
   .benchmark-options-inline { grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
@@ -365,17 +367,7 @@ _styles: |
       </tr>
       <tr id="zebralogic-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
-          <p><b>Question:</b> There are 3 houses, numbered 1 to 3 from left to right. Each house is occupied by a different person, with a unique favorite drink and hobby.</p>
-          <p><b>Clues:</b></p>
-          <ol>
-            <li>Arnold is not in the first house.</li>
-            <li>The person who likes milk is Eric.</li>
-            <li>The photography enthusiast is not in the first house.</li>
-            <li>The person who loves cooking is directly left of the person who likes milk.</li>
-            <li>The one who only drinks water is Arnold.</li>
-            <li>The person who likes milk is not in the second house.</li>
-          </ol>
-          <p><b>Task:</b> Determine the name, favorite drink, and hobby of each person in the three houses.</p>
+          {% include benchmarks/zebralogic-examples.liquid %}
         </td>
       </tr>
 {% endcapture %}
