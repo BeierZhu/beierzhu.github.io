@@ -343,8 +343,8 @@ _styles: |
         <td>
           <button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="zebralogic-citation" title="展开或收起引用与详细信息">ZebraLogic (2025)</button>
         </td>
-        <td>逻辑演绎与约束求解</td>
-        <td>采用逻辑网格谜题（Zebra Puzzles），根据自然语言线索推导人物与属性的唯一分配结果。<b>题目复杂度可控、答案唯一且可程序化验证</b>，用于分析模型规模和推理时计算量的影响。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="zebralogic-examples" title="展开或收起 ZebraLogic 样例">[样例]</button></td>
+        <td>逻辑推理</td>
+        <td>采用逻辑网格谜题，根据自然语言线索推导人物与属性的唯一分配结果。<b>题目复杂度可控、答案唯一且可程序化验证</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="zebralogic-examples" title="展开或收起 ZebraLogic 样例">[样例]</button></td>
         <td>1,000</td>
         <td>Accuracy </td>
       </tr>
