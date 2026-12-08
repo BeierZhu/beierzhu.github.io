@@ -68,9 +68,12 @@ $$
 $$
 
 Let 
+
 $$
 \Delta_{\boldsymbol{\theta}}(\mathbf{z}) \overset{\text{def}}{=} \frac{d \hat{\boldsymbol{\theta}}_{\epsilon,\mathbf{z}} }{d \epsilon}\bigg|_{\epsilon = 0} 
-$$ be the **infinitesimal parameter change**. Using first-order Taylor expansion, we have
+$$
+
+be the **infinitesimal parameter change**. Using first-order Taylor expansion, we have
 
 $$
 \hat{\boldsymbol{\theta}}_{-\mathbf{z}} - \hat{\boldsymbol{\theta}} \approx -\frac1n\frac{d \hat{\boldsymbol{\theta}}_{\epsilon,\mathbf{z}} }{d \epsilon}\bigg|_{\epsilon = 0}=-\frac1n \Delta_{\boldsymbol{\theta}}(\mathbf{z})
@@ -152,9 +155,11 @@ $$
 The learned parameter $$\hat{\boldsymbol{\theta}}$$ can be viewed as a local equilibrium determined by all training samples. Each point contributes a gradient, which indicates the direction in which it tends to pull the model in order to reduce its own loss. Removing one sample $$\mathbf z$$ removes this pull, and the optimum shifts slightly as a result.
 
 The gradient
+
 $$
 \nabla_{\boldsymbol{\theta}}\ell(\mathbf z,\hat{\boldsymbol{\theta}})
 $$
+
 captures the individual effect of sample $$\mathbf z$$, while the inverse Hessian $$H_{\hat{\boldsymbol{\theta}}}^{-1}$$ adjusts this effect according to the local curvature of the loss landscape. Directions with high curvature are harder to move, whereas flatter directions are more sensitive. Therefore, this formula says that **the parameter change caused by removing one point is approximately its own gradient contribution, scaled by $$1/n$$ and corrected by the local geometry**.
 
 
@@ -208,6 +213,7 @@ $$
 It compares the direction in which the test point would like to move the parameters with the direction contributed by the training point, after correcting for the local geometry of the loss landscape.
 
 Let
+
 $$
 S(\mathbf z,\mathbf z_{\mathsf{test}})
 :=
@@ -215,21 +221,26 @@ S(\mathbf z,\mathbf z_{\mathsf{test}})
 H^{-1}_{\hat{\boldsymbol{\theta}}}
 \nabla_{\boldsymbol{\theta}}\ell(\mathbf{z},\hat{\boldsymbol{\theta}}).
 $$
+
 Then:
 
 - If $$S(\mathbf z,\mathbf z_{\mathsf{test}}) > 0$$, then
+  
   $$
   \ell(\mathbf{z}_{\mathsf{test}}, \hat{\boldsymbol{\theta}}_{-\mathbf{z}})  -  \ell(\mathbf{z}_{\mathsf{test}}, \hat{\boldsymbol{\theta}})  > 0,
   $$
+
   so removing $$\mathbf z$$ increases the test loss: $$\mathbf z$$ is **helpful** for $$\mathbf z_{\mathsf{test}}$$.
 
 - If $$S(\mathbf z,\mathbf z_{\mathsf{test}}) < 0$$, then
+  
   $$
   \ell(\mathbf{z}_{\mathsf{test}}, \hat{\boldsymbol{\theta}}_{-\mathbf{z}})
   -
   \ell(\mathbf{z}_{\mathsf{test}}, \hat{\boldsymbol{\theta}})
   < 0,
   $$
+
   so removing $$\mathbf z$$ decreases the test loss: $$\mathbf z$$ is **harmful** for $$\mathbf z_{\mathsf{test}}$$.
 
 - If $$S(\mathbf z,\mathbf z_{\mathsf{test}}) \approx 0$$, then removing $$\mathbf z$$ has little first-order effect on the prediction at $$\mathbf z_{\mathsf{test}}$$.
@@ -323,11 +334,13 @@ H_{\hat{\boldsymbol\theta}}^{-1}
 $$
 
 It tells us how much the prediction at $$\mathbf x_{\mathsf{test}}$$ changes when the contribution of training point $$\mathbf z$$ is removed. The quantity
+
 $$
 \nabla_{\boldsymbol\theta} f(\mathbf x_{\mathsf{test}},\hat{\boldsymbol\theta})^\top
 H_{\hat{\boldsymbol\theta}}^{-1}
 \nabla_{\boldsymbol\theta}\ell(\mathbf z,\hat{\boldsymbol\theta})
 $$
+
 can be viewed as a curvature-adjusted alignment between the training-point gradient and the sensitivity of the test output.
 
 #### 3.3.1 Self influence
@@ -346,13 +359,17 @@ H_{\hat{\boldsymbol\theta}}^{-1}
 $$
 
 This quantity measures how much the model’s own prediction on a training point changes after that point is removed from the training set. Unlike the self-loss influence, its sign is not necessarily fixed: depending on the local geometry and on the relation between
+
 $$
 \nabla_{\boldsymbol\theta} f(\mathbf x,\hat{\boldsymbol\theta})
 $$
+
  and 
+
 $$
 \nabla_{\boldsymbol\theta}\ell(\mathbf z,\hat{\boldsymbol\theta}),
 $$
+
 the output may either increase or decrease.
 
 ### 3.4 Special Cases
@@ -417,9 +434,11 @@ $$
 ##### Linear regression
 
 For squared-loss linear regression,
+
 $$
 \ell(\mathbf z,\boldsymbol\theta)=\frac12(\boldsymbol\theta^\top\mathbf x-y)^2.
 $$
+
 Then
 
 $$
@@ -432,11 +451,7 @@ $$
 \mathbf x\mathbf x^\top.
 $$
 
-Hence (recall that $$
-H_{\hat{\boldsymbol{\theta}}}
-=
-\frac{1}{n}\sum_{i=1}^n \nabla_{\boldsymbol{\theta}}^2 \ell(\mathbf z_i,\hat{\boldsymbol{\theta}})
-$$),
+Hence (recall that $$ H_{\hat{\boldsymbol{\theta}}} = \frac{1}{n}\sum_{i=1}^n \nabla_{\boldsymbol{\theta}}^2 \ell(\mathbf z_i,\hat{\boldsymbol{\theta}}) $$),
 
 $$
 \hat{\boldsymbol\theta}_{-\mathbf z}-\hat{\boldsymbol\theta}
@@ -543,10 +558,12 @@ $$
 $$
 
 where
+
 $$
 \nabla_{\mathbf{x}}\nabla_{\boldsymbol{\theta}}\ell(\mathbf{z},\hat{\boldsymbol{\theta}})
 \in \mathbb{R}^{p\times d}.
 $$
+
 Substituting this into the perturbed parameter-change formula gives
 
 $$
@@ -571,6 +588,7 @@ H_{\hat{\boldsymbol{\theta}}}^{-1}
 $$
 
 Differentiating with respect to $$\boldsymbol{\delta}$$ and applying the chain rule, we define the **infinitesimal loss** change due to perturbing the training input as
+
 $$
 \Delta_\ell(\mathbf{z},\mathbf{z}_{\mathsf{test}})
 \overset{\text{def}}{=}
@@ -578,6 +596,7 @@ $$
 \ell(\mathbf{z}_{\mathsf{test}},\hat{\boldsymbol{\theta}}_{\mathbf{z}_{\boldsymbol{\delta}},-\mathbf{z}})
 \bigg|_{\boldsymbol{\delta}=0}.
 $$
+
 It is given by
 
 $$
@@ -611,15 +630,9 @@ In this section, we first review the direct method (exact computation), and then
 
 ### 5.1 Direct method
 
-The most direct approach is to first compute the full Hessian matrix $$
-H_{\hat{\boldsymbol{\theta}}}
-=
-\frac1n\sum_{i=1}^n \nabla_{\boldsymbol{\theta}}^2 \ell(\mathbf z_i,\hat{\boldsymbol{\theta}})
-$$
+The most direct approach is to first compute the full Hessian matrix $$ H_{\hat{\boldsymbol{\theta}}} = \frac1n\sum_{i=1}^n \nabla_{\boldsymbol{\theta}}^2 \ell(\mathbf z_i,\hat{\boldsymbol{\theta}}) $$
 and then compute its inverse
-$$
-H_{\hat{\boldsymbol{\theta}}}^{-1}
-$$. However, if the model has $$p$$ parameters, forming the Hessian costs $$O(np^2)$$ operations and storing it requires $$O(p^2)$$ memory, while matrix inversion costs an additional $$O(p^3)$$. This quickly becomes prohibitive for modern models.
+$$ H_{\hat{\boldsymbol{\theta}}}^{-1} $$. However, if the model has $$p$$ parameters, forming the Hessian costs $$O(np^2)$$ operations and storing it requires $$O(p^2)$$ memory, while matrix inversion costs an additional $$O(p^3)$$. This quickly becomes prohibitive for modern models.
 
  
 In PyTorch, this direct method can be implemented by defining the empirical risk as a function of the parameter vector and then calling `torch.autograd.functional.hessian` to obtain the full Hessian matrix. Once the Hessian is formed, one can compute its inverse explicitly. E.g.
@@ -653,9 +666,11 @@ H_{\hat{\boldsymbol{\theta}}}\mathbf t-\mathbf v.
 $$
 
 Setting the gradient to zero, the minimizer must satisfy
+
 $$
 H_{\hat{\boldsymbol{\theta}}}\mathbf t=\mathbf v.
 $$
+
 Since $$H_{\hat{\boldsymbol{\theta}}}$$ is invertible, the unique solution is
 
 $$
@@ -735,10 +750,12 @@ The last term captures the interactions among different search directions.
 Consequently, the optimal step size along one direction generally depends on the coefficients along the other directions. Thus, optimizing a new direction may change the optimal coefficient of a previously optimized direction, leading to repeated corrections.
 
 If the directions are mutually $$A$$-conjugate,
+
 $$
 \mathbf{g}_i^\top A\mathbf{g}_j = 0,
  \forall i \neq j,
 $$
+
 all cross terms vanish. This motivates constructing mutually $$A$$-conjugate search directions instead.
 
 **From Gradient Descent to Conjugate Directions** 
@@ -753,9 +770,11 @@ $$
 $$
 
 In gradient descent, the update direction is always chosen as
+
 $$
 \mathbf{d}_k=-\mathbf{g}_k.
 $$
+
 To meet the $$A$$-conjugate, at timestep $$k+1$$, instead of directly following $$-\mathbf{g}_{k+1}$$, conjugate gradient constructs a modified search direction
 
 $$
@@ -781,9 +800,11 @@ $$
 $$
 
 Although this choice explicitly imposes only
+
 $$
 \mathbf{d}_{k+1}^\top A\mathbf{d}_k=0,
 $$
+
 the conjugate-gradient recurrence, together with exact line search, implies that $$\mathbf{d}_{k+1}$$ is automatically $$A$$-conjugate to all earlier search directions.
 
 **Assume that** the existing directions are mutually $$A$$-conjugate:
@@ -949,21 +970,29 @@ tute the full H with a draw from any unbiased (and faster-to-compute) estimator 
 Since $$\mathbb{E}[\tilde{H}_j^{-1}]=H_j^{-1}$$, we still have $$\mathbb{E}[\tilde{H}_j^{-1}]\rightarrow H^{-1}$$.
 
 In particular, for any training point $$\mathbf z_i$$, we can use
+
 $$
 \nabla_{\boldsymbol{\theta}}^2 \ell(\mathbf z_i,\hat{\boldsymbol{\theta}})
 $$
+
 as an unbiased estimator of
+
 $$
 H_{\hat{\boldsymbol{\theta}}}.
 $$
+
 This leads to the following stochastic procedure: uniformly sample $$t$$ points
+
 $$
 \mathbf z_{s_1},\ldots,\mathbf z_{s_t}
 $$
+
 from the training data, initialize
+
 $$
 \tilde H_0^{-1}\mathbf v=\mathbf v,
 $$
+
 and recursively compute
 
 $$
@@ -976,13 +1005,17 @@ $$
 $$
 
 We then take
+
 $$
 \tilde H_t^{-1}\mathbf v
 $$
+
 as the final unbiased estimate of
+
 $$
 H_{\hat{\boldsymbol{\theta}}}^{-1}\mathbf v.
 $$
+
 In practice, we choose $$t$$ large enough so that the recursion stabilizes, and to reduce variance, we repeat this procedure $$r$$ times and average the results.
 
 ### 5.4 Outer-product approximation
@@ -1013,6 +1046,7 @@ $$
 $$
 
 where
+
 $$
 \mathbf e(\mathbf x,\boldsymbol{\theta})
 =
@@ -1078,9 +1112,11 @@ e_i(\mathbf x,\boldsymbol{\theta})
 $$
 
 When the residual terms
+
 $$
 e_i(\mathbf x,\boldsymbol{\theta})
 $$
+
 are small, the second term is negligible. In that case, we obtain the approximation
 
 $$
@@ -1090,13 +1126,16 @@ $$
 $$
 
 This motivates the outer-product approximation to the Hessian. In practice, one may then replace the empirical-risk Hessian
+
 $$
 H_{\hat{\boldsymbol{\theta}}}
 =
 \frac1n\sum_{j=1}^n
 \nabla_{\boldsymbol{\theta}}^2 \ell(\mathbf z_j,\hat{\boldsymbol{\theta}})
 $$
+
 by
+
 $$
 \tilde H
 =

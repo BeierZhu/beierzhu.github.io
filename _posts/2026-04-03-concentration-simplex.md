@@ -20,10 +20,13 @@ Let us begin with the simplest case.
 ## 1. Estimating the mean of a single random variable
 
 Suppose $$X \in [0,1]$$ is a scalar random variable with mean
+
 $$
 \mu=\mathbb{E}[X].
 $$
+
 Given $$N$$ i.i.d. samples $$X^{(1)},\dots,X^{(N)}$$, the natural estimator is the sample mean
+
 $$
 \hat{\mu}=\frac1N\sum_{n=1}^N X^{(n)}.
 $$
@@ -32,7 +35,7 @@ A classic result, [Hoeffding's inequality](/assets/pdf/Inequalities.pdf), tells 
 the probability that the absolute difference between $$\mu$$ and $$\hat{\mu}$$ exceeds $$\varepsilon > 0$$  is at most $$2\exp(-2N\varepsilon^2)$$,
 
 $$
-\mathbb{P}\left(|\hat{\mu}-\mu| \geq \varepsilon \right) \leq 2\exp(-2N\varepsilon^2)。
+\mathbb{P}\left(|\hat{\mu}-\mu| \geq \varepsilon \right) \leq 2\exp(-2N\varepsilon^2).
 $$
 
 This  captures the basic message of finite-sample mean estimation: 
@@ -43,14 +46,15 @@ So far, everything is completely standard. We are estimating one number, and Hoe
 ---
 ## 2. From a scalar to a vector
 
-Now let us move from a scalar to a $$K$$-dimensional random vector $$
-X=(X_1,...,X_K) \in \mathbb{R}^K,
-$$
+Now let us move from a scalar to a $$K$$-dimensional random vector $$ X=(X_1,...,X_K) \in \mathbb{R}^K, $$
 and suppose we want to estimate its mean
+
 $$
 \boldsymbol{\mu} = \mathbb{E}[X].
 $$
+
 Given i.i.d. samples $$X^{(1)},\dots,X^{(N)}$$, we again use the empirical mean
+
 $$
 \hat{\boldsymbol{\mu}}=\frac1N\sum_{n=1}^N X^{(n)}.
 $$
@@ -59,11 +63,12 @@ At first glance, the most natural strategy is coordinate-wise estimation.
 If each coordinate satisfies $$X_i \in [0,1]$$, then Hoeffding applies coordinate by coordinate:
 
 $$
-\mathbb{P}\left(|\hat{\mu}_i-\mu_i| \geq \varepsilon \right) \leq 2\exp(-2N\varepsilon^2)。
+\mathbb{P}\left(|\hat{\mu}_i-\mu_i| \geq \varepsilon \right) \leq 2\exp(-2N\varepsilon^2).
 $$
 
 This is fine as far as it goes. But it only tells us that each coordinate is accurate separately. It does **not** yet say how well the whole vector is estimated.
 If we care about the entire vector, a natural quantity is
+
 $$
 \|\hat{\boldsymbol{\mu}}-\boldsymbol{\mu}\|_1=\sum_{i=1}^K|\hat{\mu}_i-\mu_i|.
 $$
@@ -87,13 +92,17 @@ $$
 <summary class="proof-title">Proof (Click to expand)</summary>
 <div class="proof-content" markdown="1">
 If
+
 $$
 \|\hat{\boldsymbol{\mu}}-\boldsymbol{\mu}\|_1 \ge t,
 $$
+
 then at least one coordinate must satisfy
+
 $$
 |\hat{\mu}_i-\mu_i| \ge \frac{\varepsilon}{K},
 $$
+
 since otherwise all $$K$$ coordinates would be smaller than $$\varepsilon/K$$, and their sum could not reach $$\varepsilon$$. Hence
   
 $$
@@ -195,6 +204,7 @@ f(X^{(1)},\dots,\tilde X^{(j)},\dots,X^{(N)})
 $$
 
 Now any two points in the simplex are at $$L_1$$ distance at most 2, so
+
 $$
 \left|f(\cdots)-f(\cdots)\right|\le \frac{2}{N}.
 $$
@@ -224,9 +234,11 @@ $$
 $$
 
 It remains to bound the expectation term. By Cauchy--Schwarz,
+
 $$
 \|\mathbf{u}\|_1\le \sqrt{K}\,\|\mathbf{u}\|_2,
 $$
+
 hence
 
 $$
@@ -238,6 +250,7 @@ $$
 $$
 
 Since the samples are independent,
+
 $$
 \mathbb{E}\|\hat{\mathbf{p}}-\mathbf{p}\|_2^2
 =
@@ -245,6 +258,7 @@ $$
 $$
 
 Also, because $$\mathbf{p}=\mathbb{E}[X]$$,
+
 $$
 \mathbb{E}\|X-\mathbf{p}\|_2^2
 =
@@ -252,6 +266,7 @@ $$
 $$
 
 Finally, since $$X\in\Delta^{K-1}$$,
+
 $$
 \|X\|_2^2
 =
@@ -261,7 +276,9 @@ $$
 =
 1.
 $$
+
 Therefore,
+
 $$
 \mathbb{E}\|X-\mathbf{p}\|_2^2
 \le
@@ -271,6 +288,7 @@ $$
 $$
 
 Combining the above inequalities yields
+
 $$
 \mathbb{E}\|\hat{\mathbf{p}}-\mathbf{p}\|_1
 \le
@@ -280,6 +298,7 @@ $$
 $$
 
 Substituting this into the McDiarmid bound gives
+
 $$
 \mathbb{P}\left(
 \|\hat{\mathbf{p}}-\mathbf{p}\|_1
@@ -289,11 +308,15 @@ $$
 \le
 \exp\left(-\frac{Nt^2}{2}\right).
 $$
+
 Finally, setting
+
 $$
 t=\sqrt{\frac{2\log(1/\delta)}{N}}
 $$
+
 gives the high-probability form
+
 $$
 \|\hat{\mathbf{p}}-\mathbf{p}\|_1
 \le
@@ -301,6 +324,7 @@ $$
 +
 \sqrt{\frac{2\log(1/\delta)}{N}}
 $$
+
 with probability at least $$1-\delta$$.
 
 <div class="proof-end">□</div>
@@ -407,10 +431,13 @@ $$
 $$
 
 Therefore, to ensure
+
 $$
 \|\hat{\mathbf{p}}-\mathbf{p}\|_1 \le \varepsilon,
 $$
+
 it is enough to require
+
 $$
 \sqrt{\frac{K}{N}}
 +
@@ -442,12 +469,15 @@ N
 \ge
 \frac{K+2\log(1/\delta)+2\sqrt{2K\log(1/\delta)}}{\varepsilon^2}.
 $$
+
 Thus,
+
 $$
 N = \mathcal{O}\left(\frac{K+\log(1/\delta)+\sqrt{K\log(1/\delta)}}{\varepsilon^2}\right).
 $$
 
 In particular, this implies
+
 $$
 N = \mathcal{O}\left(\frac{K+\log(1/\delta)}{\varepsilon^2}\right).
 $$
@@ -500,9 +530,13 @@ This comparison makes the difference transparent:
 $$
 \text{General simplex: } \mathcal{O}\left(\frac{K}{\varepsilon^2}\right),
 $$
+
+
 $$
 \text{Weissman (one-hot): } \mathcal{O}\left(\frac{K}{\varepsilon^2}\right),
 $$
+
+
 $$
 \text{Hoeffding: } \mathcal{O}\left(\frac{K^2\log K}{\varepsilon^2}\right).
 $$
@@ -512,9 +546,11 @@ In other words, the coordinate-wise Hoeffding argument loses a full factor of $$
 #### 3.3.1 Choice of norm matters
 
 It is also worth noting that this gap is largely a consequence of measuring error in $$L_1$$ distance. For $$L_1$$, the coordinate-wise Hoeffding argument must first reduce the event
+
 $$
 \|\hat{\mathbf{p}}-\mathbf{p}\|_1 \ge \varepsilon
 $$
+
 to the existence of at least one coordinate deviation of size $$\varepsilon/K$$, which is exactly where the extra factor of $$K^2$$ in the exponent comes from.
 By contrast, if we measure the error in $$L_\infty$$ distance, then
 
@@ -556,13 +592,17 @@ $$
 
 That is, conditional on the soft vector $$X^{(n)}$$, we sample a one-hot vector according to its coordinates.
 By construction,
+
 $$
 \mathbb{E}\!\left[Y^{(n)} \mid X^{(n)}\right] = X^{(n)},
 $$
+
 and therefore
+
 $$
 \mathbb{E}[Y^{(n)}] = \mathbb{E}[X^{(n)}] = \mathbf{p}.
 $$
+
 So the hard and soft samples have the same mean, but the hard sample is more extreme since it lives on the vertices of the simplex.
 The key observation is that this hardening operation can only increase dispersion under convex losses.
 
@@ -579,10 +619,13 @@ $$
 $$
 
 where
+
 $$
 \hat{\mathbf{p}}_{\mathsf{hard}} = \frac{1}{N}\sum_{n=1}^N Y^{(n)}
 $$
+
 and
+
 $$
 \hat{\mathbf{p}}_{\mathsf{soft}} = \frac{1}{N}\sum_{n=1}^N X^{(n)}.
 $$
@@ -595,11 +638,13 @@ $$
 <div class="proof-content" markdown="1">
 
 Since
+
 $$
 \hat{\mathbf{p}}_{\mathrm{hard}}
 =
 \frac{1}{N}\sum_{n=1}^N Y^{(n)},
 $$
+
 we have
 
 $$
@@ -613,11 +658,13 @@ $$
 $$
 
 Therefore,
+
 $$
 \hat{\mathbf{p}}_{\mathrm{soft}}-\mathbf{p}
 =
 \mathbb{E}\!\left[\hat{\mathbf{p}}_{\mathrm{hard}}-\mathbf{p}\mid X^{(1)},\dots,X^{(N)}\right].
 $$
+
 Applying Jensen's inequality conditionally gives
 
 $$
@@ -641,15 +688,19 @@ Taking expectation on both sides proves the claim.
 
 
 In particular, taking
+
 $$
 \varphi(\mathbf{u})=\|\mathbf{u}\|_1
 $$
+
 shows that
+
 $$
 \mathbb{E}\!\left[\|\hat{\mathbf{p}}_{\mathsf{soft}}-\mathbf{p}\|_1\right]
 \le
 \mathbb{E}\!\left[\|\hat{\mathbf{p}}_{\mathsf{hard}}-\mathbf{p}\|_1\right].
 $$
+
 Therefore, although Weissman's inequality is stated for one-hot categorical samples, it should be viewed as a conservative worst-case reference for general simplex-valued samples.
 
 ---

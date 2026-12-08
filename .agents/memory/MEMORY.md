@@ -4,3 +4,4 @@
 - [Browser verification](browser-verification.md) — native collapsed content can retain layout dimensions; browser probes must keep all runtime state outside the workspace.
 - [Benchmark blog style](benchmark-blog-style.md) — 用户认可简洁对比表格及按需展开补充信息的呈现方式，后续条目沿用此风格。
 - [Chart optimizer constraints](chart-optimizer-constraints.md) — Atta can overwrite overlap geometry and return frozen nested arrays; verify actual bars, not only builder options.
+- [Kramdown display math](kramdown-math-blocks.md) — multi-line $$ blocks need blank lines around them or they render as small inline math.

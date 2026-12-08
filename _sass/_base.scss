@@ -740,6 +740,15 @@ footer.sticky-bottom {
   }
 }
 
+// Long display equations stay inside the content column and scroll sideways
+// on narrow screens instead of being cut off at the edge.
+article mjx-container[jax="CHTML"][display="true"] {
+  max-width: 100%;
+  padding: 0.3em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
 .post-title {
   mjx-container[jax="CHTML"][display="true"] {
     display: unset;

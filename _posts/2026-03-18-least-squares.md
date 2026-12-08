@@ -111,9 +111,11 @@ A\mathbf{w}_i=\lambda_i \mathbf{w}_i,\quad i=1,2,\dots,n.
 $$
 
 Without loss of generality, assume that
+
 $$
 0<\lambda_1\le \lambda_2\le \cdots \le \lambda_n.
 $$
+
 Now let $$\mathbf{u} \in \mathbb{R}^n$$ be arbitrary and write it as
 
 $$
@@ -138,23 +140,31 @@ c_1^2\lambda_1^2+\cdots+c_n^2\lambda_n^2.
 $$
 
 Since $$\lambda_i\le \lambda_n$$ for all $$i$$, it follows that
+
 $$
 \|A\mathbf{u}\|_2^2
 \le
 (c_1^2+\cdots+c_n^2)\lambda_n^2.
 $$
+
 Again by orthonormality,
+
 $$
 \|\mathbf{u}\|_2^2=c_1^2+\cdots+c_n^2.
 $$
+
 Hence
+
 $$
 \|A\mathbf{u}\|_2^2 \le \lambda_n^2 \|\mathbf{u}\|_2^2,
 $$
+
 and therefore
+
 $$
 \|A\mathbf{u}\|_2 \le \lambda_n \|\mathbf{u}\|_2.
 $$
+
 By the definition of the matrix $$\ell_2$$-norm, this implies
 
 $$
@@ -227,6 +237,7 @@ forming $$A^\top A$$ squares the condition number and may significantly worsen n
 This is why, despite its simple closed form, the normal-equation approach is often avoided in practice.
 
 For example, if
+
 $$
 A=
 \begin{pmatrix}
@@ -234,11 +245,14 @@ A=
 0 & 1
 \end{pmatrix}
 $$
+
 where $$\varepsilon\in(0,1)$$, then $$\kappa_2(A)=\varepsilon^{-1}>1$$, while
+
 $$
 \kappa_2(A^\top A)=\varepsilon^{-2}
 =\varepsilon^{-1}\kappa_2(A)\gg \kappa_2(A)
 $$
+
 when $$0<\varepsilon\ll 1$$.  
 
 ---
@@ -351,7 +365,7 @@ $$
 \min_\mathbf{x}\|A\mathbf{x}-\mathbf{b}\|_2^2=\min_\mathbf{x}\|QR\mathbf{x}-\mathbf{b}\|_2^2.
 $$
 
-Decompose $\mathbf{b}$ as 
+Decompose $$\mathbf{b}$$ as
 
 $$
 \mathbf{b}=QQ^\top\mathbf{b} + (I-QQ^\top)\mathbf{b}.
@@ -439,11 +453,13 @@ This decomposition reveals the geometry of the least-squares problem:
 
 
 Using the SVD of $$A$$, we obtain
+
 $$
 \|A\mathbf{x}-\mathbf{b}\|_2^2
 =
 \|U\Sigma V^\top \mathbf{x}-\mathbf{b}\|_2^2.
 $$
+
 Since $$U$$ is orthogonal and preserves the Euclidean norm,
 
 $$
@@ -503,9 +519,11 @@ $$
 
 The second term is independent of $$\mathbf{x}$$, and the first term depends only on $$\mathbf{y}$$, not on $$\mathbf{z}$$. 
 Since $$\Sigma_1$$ is invertible, the minimizing choice of $$\mathbf{y}$$ is
+
 $$
 \mathbf{y}=\Sigma_1^{-1}\mathbf{c}=\Sigma_1^{-1}U_1^\top \mathbf{b}.
 $$
+
 Thus every least-squares solution can be written as
 
 $$
@@ -517,9 +535,11 @@ V_1\Sigma_1^{-1}U_1^\top \mathbf{b}+V_2\mathbf{z},
 $$
 
 Equivalently, if we define
+
 $$
 \mathbf{x}^\dagger:=V_1\Sigma_1^{-1}U_1^\top \mathbf{b},
 $$
+
 then all least-squares solutions are of the form
 
 $$
@@ -568,9 +588,11 @@ $$
 where $$\eta>0$$ is the step size.
 
 When the least-squares solution is not unique, gradient descent exhibits an important implicit bias:  if initialized at
+
 $$
 \mathbf{x}_0=0,
 $$
+
 then, under a suitable choice of step size, it converges to the same minimum-norm least-squares solution derived in the previous section, namely
 
 $$
@@ -587,6 +609,7 @@ $$
 $$
 
 Since $$\mathbf{x}_0=0\in \mathrm{range}(A^\top)$$, it follows by induction that
+
 $$
 \mathbf{x}_t\in \mathrm{range}(A^\top)
 \qquad \text{for all } t\ge 0.
@@ -605,12 +628,15 @@ $$
 where $$\mathbf{x}^\dagger=A^+\mathbf{b}$$ is the minimum-norm least-squares solution.
 
 Now recall the fundamental orthogonal decomposition
+
 $$
 \mathbb{R}^n
 =
 \mathrm{range}(A^\top)\oplus \mathrm{Null}(A).
 $$
+
 Therefore, among all least-squares solutions, the unique one that lies entirely in $$\mathrm{range}(A^\top)$$ is precisely $$\mathbf{x}^\dagger$$. Since gradient descent initialized at zero never leaves $$\mathrm{range}(A^\top)$$, if it converges to a least-squares solution, that limit must be
+
 $$
 \mathbf{x}^\dagger=A^+\mathbf{b}.
 $$
