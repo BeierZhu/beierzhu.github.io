@@ -151,9 +151,19 @@ Automatic Speech Recognition
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aishell1-citation" title="展开或收起引用">AISHELL-1 (2017)</button></td>
         <td>中文语音识别</td>
-        <td>包含不同性别、年龄和地域口音的语音数据，语音文本涵盖金融、科技、体育、娱乐和新闻五个领域。</td>
+        <td>包含不同性别、年龄和<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="aishell1-accents" title="展开或收起地域口音分类">地域口音</button>的语音数据，语音文本涵盖金融、科技、体育、娱乐和新闻五个领域。</td>
         <td title="语音：约 170 小时；说话人：400">5 h</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aishell1-performance" title="展开或收起 Qwen 音频模型的 CER 柱状图">CER</button></td>
+      </tr>
+      <tr id="aishell1-accents" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <ul class="benchmark-dataset-list">
+            <li>北方</li>
+            <li>南方</li>
+            <li>广东-广西-福建</li>
+            <li>其他</li>
+          </ul>
+        </td>
       </tr>
       <tr id="aishell1-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
@@ -170,7 +180,7 @@ Automatic Speech Recognition
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aishell2-citation" title="展开或收起引用">AISHELL-2 (2018)</button></td>
         <td>中文语音识别</td>
-        <td>AISHELL-1 的大规模扩展，面向工业级中文普通话语音识别应用。</td>
+        <td>AISHELL-1 的大规模工业级扩展。</td>
         <td title="语音：约 1K 小时；说话人：1,991">1K h</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aishell2-performance" title="展开或收起 Qwen 音频模型的 CER 柱状图">CER</button></td>
       </tr>
