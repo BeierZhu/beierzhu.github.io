@@ -13,7 +13,7 @@ function buildOption(data) {
       { text: "DeafTest · Qwen 音频模型", subtext: "Accuracy (%) ↑" },
       { text: "" }
     ],
-    legend: { show: true, data: data.map(function (row) { return row.model; }) },
+    legend: { show: true, data: data.map(function (row) { return row.model; }).concat(["Random (50)"]) },
     xAxis: {
       type: "category",
       data: tasks.map(function (task) { return task.label; }),
@@ -42,6 +42,22 @@ function buildOption(data) {
         itemStyle: { color: colors[index], borderRadius: [3, 3, 0, 0] },
         label: { show: true, position: "top", formatter: function (params) { return String(Number(params.value)); } }
       };
-    })
+    }).concat([{
+      name: "Random (50)",
+      type: "line",
+      data: [],
+      silent: true,
+      symbol: "none",
+      lineStyle: { color: "#8A8A8A", width: 2, type: "dashed" },
+      itemStyle: { color: "#8A8A8A" },
+      markLine: {
+        silent: true,
+        symbol: "none",
+        animation: false,
+        lineStyle: { color: "#8A8A8A", width: 2, type: "dashed" },
+        label: { show: false },
+        data: [{ yAxis: 50 }]
+      }
+    }])
   };
 }
