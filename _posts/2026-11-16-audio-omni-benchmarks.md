@@ -95,6 +95,10 @@ _styles: |
   .benchmark-field-body > :last-child { margin-bottom: 0; }
   .benchmark-translation { color: var(--global-text-color-light); font-size: .92em; }
   @media (max-width: 575px) { .benchmark-field { grid-template-columns: minmax(0, 1fr); } .benchmark-field-label { padding-top: 0; } }
+  .benchmark-answer { display: inline-block; padding: 0 .6rem; border-radius: 4px; background: rgba(255, 112, 24, .13); color: var(--global-theme-color); font-weight: 600; }
+  .benchmark-audio-item { display: flex; align-items: center; gap: .6rem; margin-bottom: .4rem; }
+  .benchmark-audio-item:last-child { margin-bottom: 0; }
+  .benchmark-audio-name { flex: 0 0 3.2rem; color: var(--global-text-color-light); font-size: .85em; }
   .benchmark-example audio { display: block; width: 100%; max-width: 420px; height: 36px; }
   .benchmark-example p:last-child { margin-bottom: 0; }
   .benchmark-example .highlight { margin: 0; max-width: 100%; }
@@ -287,7 +291,7 @@ Basic Audio Perception
       </tr>
       <tr id="deaftest-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
-          <img class="benchmark-example-image" src="{{ '/assets/img/benchmarks/deaftest-example.png' | relative_url }}" alt="DeafTest 响度比较和音高比较样例，展示音频波形、模型回答与错误标记" loading="lazy">
+          {% include benchmarks/deaftest-examples.liquid %}
         </td>
       </tr>
     </tbody>
