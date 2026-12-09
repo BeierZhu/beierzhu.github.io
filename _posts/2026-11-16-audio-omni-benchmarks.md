@@ -107,6 +107,8 @@ Audio Benchmarks
 
 ### 1.1 自动语音识别
 
+Automatic Speech Recognition
+
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="自动语音识别基准">
     <colgroup>
@@ -129,7 +131,7 @@ Audio Benchmarks
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="librispeech-citation" title="展开或收起引用">LibriSpeech (2015)</button></td>
         <td>英语语音识别</td>
-        <td> 英语 ASR 基准，基于公共领域有声书构建，提供高质量的音频与文本转录对齐数据，并通过 Clean 和 Other 子集评估不同难度下的语音识别性能。</td>
+        <td> 英语 ASR 基准，基于公共有声书构建，提供高质量的音频与文本转录对齐数据，并通过 Clean 和 Other 子集评估不同难度下的语音识别性能。</td>
         <td title="音频：约 1K 小时；说话人：2,484">1K h</td>
         <td>WER</td>
       </tr>
@@ -196,6 +198,8 @@ Audio Benchmarks
 
 ### 1.2 基础音频感知
 
+Basic Audio Perception
+
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="基础音频感知基准">
     <colgroup>
@@ -247,6 +251,8 @@ Audio Benchmarks
 </div>
 
 ### 1.3 音频理解与推理
+
+Audio Understanding and Reasoning
 
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="音频理解与推理基准">
@@ -319,6 +325,8 @@ Audio Benchmarks
 
 Speech Interaction and Instruction Following
 
+Speech Interaction and Instruction Following
+
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="语音交互与指令遵循基准">
     <colgroup>
@@ -361,6 +369,8 @@ Speech Interaction and Instruction Following
 Omni-modal Benchmarks
 
 ### 2.1 通用全模态理解与推理
+
+General Omni-modal Understanding and Reasoning
 
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="通用全模态理解与推理基准">
@@ -487,6 +497,8 @@ Omni-modal Benchmarks
 </div>
 
 ### 2.2 情感理解
+
+Emotion Understanding
 
 <div class="table-responsive benchmark-preview-table" markdown="0">
   <table aria-label="全模态情感理解基准">
