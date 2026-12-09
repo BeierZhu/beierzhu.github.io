@@ -318,7 +318,12 @@ Audio Understanding and Reasoning
         <td>音频理解与推理</td>
         <td>大规模多任务音频理解与推理基准，覆盖语音、环境声音和音乐三个领域，设计信息提取与复杂推理任务，评估模型的细粒度音频感知、知识检索及多步推理能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmau-examples" title="展开或收起 MMAU 样例">[样例]</button></td>
         <td title="音频片段：10K；任务类型：27；平均时长：10.14 秒">10K</td>
-        <td>Micro-averaged Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmau-performance" title="展开或收起 Qwen 音频模型的 Accuracy 柱状图">Micro-averaged Accuracy</button></td>
+      </tr>
+      <tr id="mmau-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/mmau-audio.liquid %}
+        </td>
       </tr>
       <tr id="mmau-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -344,7 +349,12 @@ Audio Understanding and Reasoning
         <td>语音理解与推理</td>
         <td>面向语音大模型（SpeechLLMs）的综合语音理解与推理基准，系统覆盖<b>语义、音系和副语言现象</b>，评估模型对语音内容、声学线索及说话人表达意图的细粒度感知与推理能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmsu-examples" title="展开或收起 MMSU 样例">[样例]</button></td>
         <td title="问答对：5,000；任务：47 类；平均音频：7.01 秒">5,000</td>
-        <td>Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmsu-performance" title="展开或收起 Qwen 音频模型的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="mmsu-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/mmsu-audio.liquid %}
+        </td>
       </tr>
       <tr id="mmsu-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -671,6 +681,12 @@ Emotion Understanding
   );
   window.buildDeafTestAudioOption = (
     {% include charts/deaftest-audio.chart.js %}
+  );
+  window.buildMMAUAudioOption = (
+    {% include charts/mmau-audio.chart.js %}
+  );
+  window.buildMMSUAudioOption = (
+    {% include charts/mmsu-audio.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>

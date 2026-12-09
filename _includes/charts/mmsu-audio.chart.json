@@ -1,0 +1,5 @@
+[
+  { "model": "Qwen-Audio-Chat", "perception": 33.39, "reasoning": 52.18, "avg": 44.24 },
+  { "model": "Qwen2-Audio-7B", "perception": 47.25, "reasoning": 69.61, "avg": 60.1 },
+  { "model": "Qwen2.5-Omni-7B", "perception": 47.6, "reasoning": 80.54, "avg": 63.54 }
+]

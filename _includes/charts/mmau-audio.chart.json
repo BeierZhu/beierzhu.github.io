@@ -1,0 +1,5 @@
+[
+  { "model": "Qwen-Audio-Chat", "sound": 49.85, "music": 29.64, "speech": 36.64, "avg": 38.7 },
+  { "model": "Qwen2-Audio-7B", "sound": 66.37, "music": 60.78, "speech": 57.66, "avg": 61.6 },
+  { "model": "Qwen2.5-Omni-7B", "sound": 84.68, "music": 71.56, "speech": 72.97, "avg": 76.4 }
+]

@@ -1,0 +1,22 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="mmau-audio-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="MMAU Accuracy（%）。Qwen-Audio-Chat：Sound 49.85，Music 29.64，Speech 36.64，Avg (Test-mini) 38.7。Qwen2-Audio-7B：Sound 66.37，Music 60.78，Speech 57.66，Avg (Test-mini) 61.6。Qwen2.5-Omni-7B：Sound 84.68，Music 71.56，Speech 72.97，Avg (Test-mini) 76.4。"
+    data-benchmark-chart
+    data-chart-builder="buildMMAUAudioOption"
+    data-chart-data="mmau-audio-data"
+    data-chart-value-key="avg"
+    data-chart-metric="MMAU Avg (Test-mini) Accuracy"
+    data-chart-value-suffix=""
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="mmau-audio-data">
+    {% include charts/mmau-audio.chart.json %}
+  </script>
+</div>

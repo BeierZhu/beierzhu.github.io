@@ -1,0 +1,22 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="mmsu-audio-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="MMSU Accuracy（%）。Qwen-Audio-Chat：Perception 33.39，Reasoning 52.18，Overall 44.24。Qwen2-Audio-7B：Perception 47.25，Reasoning 69.61，Overall 60.1。Qwen2.5-Omni-7B：Perception 47.6，Reasoning 80.54，Overall 63.54。"
+    data-benchmark-chart
+    data-chart-builder="buildMMSUAudioOption"
+    data-chart-data="mmsu-audio-data"
+    data-chart-value-key="avg"
+    data-chart-metric="MMSU Overall Accuracy"
+    data-chart-value-suffix=""
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="mmsu-audio-data">
+    {% include charts/mmsu-audio.chart.json %}
+  </script>
+</div>
