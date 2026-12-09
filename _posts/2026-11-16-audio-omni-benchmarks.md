@@ -88,6 +88,14 @@ _styles: |
   .benchmark-example:first-child { padding-top: 0; }
   .benchmark-example:last-child { padding-bottom: 0; border-bottom: 0; }
   .benchmark-example p { margin-bottom: .4rem; }
+  .benchmark-field { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr); gap: .15rem .85rem; margin-bottom: .65rem; }
+  .benchmark-field:last-child { margin-bottom: 0; }
+  .benchmark-field-label { padding-top: .2rem; color: var(--global-text-color-light); font-size: .78rem; font-weight: 500; letter-spacing: .06em; white-space: nowrap; }
+  .benchmark-field-body { min-width: 0; overflow-wrap: anywhere; }
+  .benchmark-field-body > :last-child { margin-bottom: 0; }
+  .benchmark-translation { color: var(--global-text-color-light); font-size: .92em; }
+  @media (max-width: 575px) { .benchmark-field { grid-template-columns: minmax(0, 1fr); } .benchmark-field-label { padding-top: 0; } }
+  .benchmark-example audio { display: block; width: 100%; max-width: 420px; height: 36px; }
   .benchmark-example p:last-child { margin-bottom: 0; }
   .benchmark-example .highlight { margin: 0; max-width: 100%; }
   .benchmark-example pre { max-width: 100%; overflow-x: auto; white-space: pre; }
@@ -132,13 +140,18 @@ Automatic Speech Recognition
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="librispeech-citation" title="展开或收起引用">LibriSpeech (2015)</button></td>
         <td>英语语音识别</td>
-        <td> 基于公共有声书构建，提供高质量的音频与文本对齐数据，通过 Clean（容易）和 Other（困难）子集评估 ASR 性能。</td>
+        <td> 基于公共有声书构建，提供高质量的音频与文本对齐数据，通过 Clean（容易）和 Other（困难）子集评估 ASR 性能。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="librispeech-examples" title="展开或收起 LibriSpeech 样例">[样例]</button></td>
         <td title="音频：约 1K 小时；说话人：2,484">10.5 h</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="librispeech-performance" title="展开或收起 Qwen 音频模型的 WER 柱状图">WER</button></td>
       </tr>
       <tr id="librispeech-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
           {% include charts/librispeech-audio.liquid %}
+        </td>
+      </tr>
+      <tr id="librispeech-examples" class="benchmark-examples-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/librispeech-examples.liquid %}
         </td>
       </tr>
       <tr id="librispeech-citation" class="benchmark-citation-row" hidden>
@@ -181,7 +194,7 @@ Automatic Speech Recognition
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aishell2-citation" title="展开或收起引用">AISHELL-2 (2018)</button></td>
         <td>中文语音识别</td>
         <td>AISHELL-1 的大规模工业级扩展。</td>
-        <td title="语音：约 1K 小时；说话人：1,991">1K h</td>
+        <td title="语音：约 1K 小时；说话人：1,991">4 h</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aishell2-performance" title="展开或收起 Qwen 音频模型的 CER 柱状图">CER</button></td>
       </tr>
       <tr id="aishell2-performance" class="benchmark-performance-row" hidden>
