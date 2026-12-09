@@ -164,7 +164,7 @@ Automatic Speech Recognition
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aishell1-citation" title="展开或收起引用">AISHELL-1 (2017)</button></td>
         <td>中文语音识别</td>
-        <td>包含不同性别、年龄和<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="aishell1-accents" title="展开或收起地域口音分类">地域口音</button>的语音数据，语音文本涵盖金融、科技、体育、娱乐和新闻五个领域。</td>
+        <td>包含不同性别、年龄和<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="aishell1-accents" title="展开或收起地域口音分类">地域口音</button>的语音数据，语音文本涵盖金融、科技、体育、娱乐和新闻五个领域。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="aishell1-examples" title="展开或收起 AISHELL-1 样例">[样例]</button></td>
         <td title="语音：约 170 小时；说话人：400">5 h</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aishell1-performance" title="展开或收起 Qwen 音频模型的 CER 柱状图">CER</button></td>
       </tr>
@@ -183,6 +183,11 @@ Automatic Speech Recognition
           {% include charts/aishell1-audio.liquid %}
         </td>
       </tr>
+      <tr id="aishell1-examples" class="benchmark-examples-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/aishell1-examples.liquid %}
+        </td>
+      </tr>
       <tr id="aishell1-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
           Bu et al. <em>AISHELL-1: An Open-Source Mandarin Speech Corpus and A Speech Recognition Baseline.</em> O-COCOSDA, 2017.
@@ -193,13 +198,18 @@ Automatic Speech Recognition
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aishell2-citation" title="展开或收起引用">AISHELL-2 (2018)</button></td>
         <td>中文语音识别</td>
-        <td>AISHELL-1 的大规模工业级扩展。</td>
+        <td>AISHELL-1 的大规模工业级扩展。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="aishell2-examples" title="展开或收起 AISHELL-2 样例">[样例]</button></td>
         <td title="语音：约 1K 小时；说话人：1,991">4 h</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aishell2-performance" title="展开或收起 Qwen 音频模型的 CER 柱状图">CER</button></td>
       </tr>
       <tr id="aishell2-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
           {% include charts/aishell2-audio.liquid %}
+        </td>
+      </tr>
+      <tr id="aishell2-examples" class="benchmark-examples-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/aishell2-examples.liquid %}
         </td>
       </tr>
       <tr id="aishell2-citation" class="benchmark-citation-row" hidden>
