@@ -317,7 +317,7 @@ Audio Understanding and Reasoning
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmau-citation" title="展开或收起引用与详细信息">MMAU (2024)</button></td>
         <td>音频理解与推理</td>
         <td>覆盖语音、环境声音和音乐三个领域，评估模型的细粒度音频感知、知识检索及多步推理能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmau-examples" title="展开或收起 MMAU 样例">[样例]</button></td>
-        <td title="音频片段：10K；任务类型：27；平均时长：10.14 秒">1000</td>
+        <td title="音频片段：10K；任务类型：27；平均时长：10.14 秒">1,000</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmau-performance" title="展开或收起 Qwen 音频模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="mmau-performance" class="benchmark-performance-row" hidden>
@@ -340,7 +340,7 @@ Audio Understanding and Reasoning
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmsu-citation" title="展开或收起引用与详细信息">MMSU (2025)</button></td>
         <td>语音理解与推理</td>
-        <td>面向语音大模型（SpeechLLMs）的综合语音理解与推理基准，系统覆盖<b>语义、音系和副语言现象</b>，评估模型对语音内容、声学线索及说话人表达意图的细粒度感知与推理能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmsu-examples" title="展开或收起 MMSU 样例">[样例]</button></td>
+        <td>覆盖<b>语义、音系和副语言现象</b>，评估模型对语音内容、声学线索及说话人表达意图的细粒度感知与推理能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmsu-examples" title="展开或收起 MMSU 样例">[样例]</button></td>
         <td title="问答对：5,000；任务：47 类；平均音频：7.01 秒">5,000</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmsu-performance" title="展开或收起 Qwen 音频模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -391,7 +391,7 @@ Speech Interaction and Instruction Following
         <td>语音助手交互</td>
         <td>面向大语言模型语音助手的综合评测基准，区别于传统 ASR 和音频分析任务，<b>直接以语音作为指令输入</b>，评估通用知识、指令遵循和安全性，并通过说话人、环境及内容三类变化系统评估模型在真实语音交互场景下的鲁棒性。</td>
         <td title="语音指令：5,783；子数据集：7 个；最长：30 秒">5,783</td>
-        <td>GPT Score、Accuracy、Refusal Rate</td>
+        <td>Score</td>
       </tr>
       <tr id="voicebench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
