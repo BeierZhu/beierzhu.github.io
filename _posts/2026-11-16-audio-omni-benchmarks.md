@@ -146,7 +146,6 @@ Automatic Speech Recognition
           Panayotov et al. <em>LibriSpeech: An ASR Corpus Based on Public Domain Audio Books.</em> ICASSP, 2015.
           <a href="https://www.clsp.jhu.edu/wp-content/uploads/2015/11/icassp2015_librispeech.pdf">论文链接</a> ·
           <a href="https://www.openslr.org/12/">数据集链接</a>。
-          <p><b>评测指标：</b>词错误率（Word Error Rate, WER），根据模型转写结果与参考文本之间的替换错误数（S）、删除错误数（D）和插入错误数（I）计算：WER = (S + D + I) / N，其中 N 为参考文本的单词总数。WER 越低表示识别效果越好。</p>
         </td>
       </tr>
       <tr class="benchmark-data-row">
