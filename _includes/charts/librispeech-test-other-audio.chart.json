@@ -1,0 +1,5 @@
+[
+  { "model": "Qwen-Audio-Chat", "score": 4.97 },
+  { "model": "Qwen2-Audio-7B", "score": 4.95 },
+  { "model": "Qwen2.5-Omni-7B", "score": 3.66 }
+]

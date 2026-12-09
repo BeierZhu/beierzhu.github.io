@@ -18,7 +18,7 @@ _styles: |
   #toc .benchmark-toc-num { margin-right: .5rem; color: var(--global-theme-color); font-variant-numeric: tabular-nums; }
   #toc .benchmark-toc-parent { display: block; margin-top: 1rem; color: var(--global-text-color); font-weight: 600; }
   #toc .benchmark-toc-parent:hover { color: var(--global-theme-color); text-decoration: none; }
-  #markdown-content h3 { margin-top: 2rem; margin-bottom: .35rem; }
+  #markdown-content h3 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: .35rem; }
   #markdown-content h3 + p { margin-bottom: 1.25rem; color: var(--global-text-color-light); font-size: .95rem; letter-spacing: .02em; }
   #toc .benchmark-toc-names { display: flex; flex-wrap: wrap; gap: .4rem; }
   #toc .benchmark-toc-names a { padding: .1rem .65rem; border: 1px solid var(--global-divider-color); border-radius: 999px; color: var(--global-text-color); font-size: .85rem; line-height: 1.6; }
@@ -134,21 +134,32 @@ Automatic Speech Recognition
         <td>英语语音识别</td>
         <td> 基于公共有声书构建，提供高质量的音频与文本对齐数据，通过 Clean（容易）和 Other（困难）子集评估 ASR 性能。</td>
         <td title="音频：约 1K 小时；说话人：2,484">10.5 h</td>
-        <td>WER</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="librispeech-performance" title="展开或收起 Qwen 音频模型的 WER 柱状图">WER</button></td>
+      </tr>
+      <tr id="librispeech-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/librispeech-audio.liquid %}
+        </td>
       </tr>
       <tr id="librispeech-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
           Panayotov et al. <em>LibriSpeech: An ASR Corpus Based on Public Domain Audio Books.</em> ICASSP, 2015.
           <a href="https://www.clsp.jhu.edu/wp-content/uploads/2015/11/icassp2015_librispeech.pdf">论文链接</a> ·
           <a href="https://www.openslr.org/12/">数据集链接</a>。
+          <p><b>评测指标：</b>词错误率（Word Error Rate, WER），根据模型转写结果与参考文本之间的替换错误数（S）、删除错误数（D）和插入错误数（I）计算：WER = (S + D + I) / N，其中 N 为参考文本的单词总数。WER 越低表示识别效果越好。</p>
         </td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aishell1-citation" title="展开或收起引用">AISHELL-1 (2017)</button></td>
         <td>中文语音识别</td>
-        <td>中文普通话 ASR 基准，包含不同性别、年龄和地域口音的语音数据，提供人工转录文本及发音词典。</td>
+        <td>包含不同性别、年龄和地域口音的语音数据，提供人工转录文本及发音词典。</td>
         <td title="语音：约 170 小时；说话人：400">170 h</td>
-        <td>CER</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aishell1-performance" title="展开或收起 Qwen 音频模型的 CER 柱状图">CER</button></td>
+      </tr>
+      <tr id="aishell1-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/aishell1-audio.liquid %}
+        </td>
       </tr>
       <tr id="aishell1-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -165,7 +176,12 @@ Automatic Speech Recognition
         <td>中文语音识别</td>
         <td>AISHELL-1 的大规模扩展，面向工业级中文普通话语音识别应用。</td>
         <td title="语音：约 1K 小时；说话人：1,991">1K h</td>
-        <td>CER</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aishell2-performance" title="展开或收起 Qwen 音频模型的 CER 柱状图">CER</button></td>
+      </tr>
+      <tr id="aishell2-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/aishell2-audio.liquid %}
+        </td>
       </tr>
       <tr id="aishell2-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -613,3 +629,19 @@ Emotion Understanding
 
 <script src="{{ '/assets/js/benchmark-citations.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/benchmark-toc.js' | relative_url }}" defer></script>
+<script>
+  window.buildLibriSpeechCleanAudioOption = (
+    {% include charts/librispeech-test-clean-audio.chart.js %}
+  );
+  window.buildLibriSpeechOtherAudioOption = (
+    {% include charts/librispeech-test-other-audio.chart.js %}
+  );
+  window.buildAISHELL1AudioOption = (
+    {% include charts/aishell1-audio.chart.js %}
+  );
+  window.buildAISHELL2AudioOption = (
+    {% include charts/aishell2-audio.chart.js %}
+  );
+</script>
+<script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/benchmark-performance.js' | relative_url }}" defer></script>

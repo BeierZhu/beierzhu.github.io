@@ -1,0 +1,23 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="aishell1-audio-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="AISHELL-1 CER（%）：Qwen-Audio-Chat 1.5，Qwen2-Audio-7B 3.68，Qwen2.5-Omni-7B 1.12。"
+    data-benchmark-chart
+    data-chart-builder="buildAISHELL1AudioOption"
+    data-chart-data="aishell1-audio-data"
+    data-chart-value-key="score"
+    data-chart-metric="AISHELL-1 CER"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="aishell1-audio-data">
+    {% include charts/aishell1-audio.chart.json %}
+  </script>
+</div>
