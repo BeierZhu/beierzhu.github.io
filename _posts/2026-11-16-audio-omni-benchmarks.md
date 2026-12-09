@@ -18,7 +18,8 @@ _styles: |
   #toc .benchmark-toc-num { margin-right: .5rem; color: var(--global-theme-color); font-variant-numeric: tabular-nums; }
   #toc .benchmark-toc-parent { display: block; margin-top: 1rem; color: var(--global-text-color); font-weight: 600; }
   #toc .benchmark-toc-parent:hover { color: var(--global-theme-color); text-decoration: none; }
-  #markdown-content h3 { margin-top: 2rem; margin-bottom: .6rem; }
+  #markdown-content h3 { margin-top: 2rem; margin-bottom: .35rem; }
+  #markdown-content h3 + p { margin-bottom: 1.25rem; color: var(--global-text-color-light); font-size: .95rem; letter-spacing: .02em; }
   #toc .benchmark-toc-names { display: flex; flex-wrap: wrap; gap: .4rem; }
   #toc .benchmark-toc-names a { padding: .1rem .65rem; border: 1px solid var(--global-divider-color); border-radius: 999px; color: var(--global-text-color); font-size: .85rem; line-height: 1.6; }
   #toc .benchmark-toc-names a:hover { border-color: var(--global-theme-color); color: var(--global-theme-color); text-decoration: none; }
@@ -320,10 +321,7 @@ Audio Understanding and Reasoning
   </table>
 </div>
 
-<br>
 ### 1.4 语音交互与指令遵循
-
-Speech Interaction and Instruction Following
 
 Speech Interaction and Instruction Following
 
