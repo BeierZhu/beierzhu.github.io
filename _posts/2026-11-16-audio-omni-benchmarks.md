@@ -318,7 +318,7 @@ Audio Understanding and Reasoning
         <td>音频理解与推理</td>
         <td>大规模多任务音频理解与推理基准，覆盖语音、环境声音和音乐三个领域，设计信息提取与复杂推理任务，评估模型的细粒度音频感知、知识检索及多步推理能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmau-examples" title="展开或收起 MMAU 样例">[样例]</button></td>
         <td title="音频片段：10K；任务类型：27；平均时长：10.14 秒">10K</td>
-        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmau-performance" title="展开或收起 Qwen 音频模型的 Accuracy 柱状图">Micro-averaged Accuracy</button></td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmau-performance" title="展开或收起 Qwen 音频模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="mmau-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
