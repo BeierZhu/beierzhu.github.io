@@ -263,7 +263,7 @@ Basic Audio Perception
         <td>底层声学感知</td>
         <td>评估底层声学属性的感知能力，包含声音计数、响度比较、音高比较和时长比较四类任务。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="deaftest-examples" title="展开或收起 DeafTest 样例">[样例]</button></td>
         <td title="问题：400；任务：4 类">400</td>
-        <td>Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="deaftest-performance" title="展开或收起 Qwen 音频模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="deaftest-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -278,6 +278,11 @@ Basic Audio Perception
             <li><b>Duration Comparison（时长比较）：</b>判断两段音频中哪段持续时间更长；短音频为 1–3 秒，长音频为 4–6 秒。</li>
           </ul>
           <p><b>评测指标：</b>采用 Accuracy 衡量各任务表现。所有问题均为二选一，随机猜测基线为 50%。论文实验中，Gemini 1.5 Pro 在声音计数和时长比较上分别达到 81% 和 84%；所有受测模型在响度比较和音高比较上的准确率均低于 65%。结果显示，高层音频语义理解能力不必然意味着具备良好的底层音频感知能力，而这类感知不足可能成为复杂音视频联合理解与推理的瓶颈。</p>
+        </td>
+      </tr>
+      <tr id="deaftest-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/deaftest-audio.liquid %}
         </td>
       </tr>
       <tr id="deaftest-examples" class="benchmark-examples-row" hidden>
@@ -667,6 +672,9 @@ Emotion Understanding
   );
   window.buildAISHELL2AudioOption = (
     {% include charts/aishell2-audio.chart.js %}
+  );
+  window.buildDeafTestAudioOption = (
+    {% include charts/deaftest-audio.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>

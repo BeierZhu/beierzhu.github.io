@@ -1,0 +1,5 @@
+[
+  { "model": "Qwen-Audio-Chat", "counting": 47, "loudness": 48, "pitch": 48, "duration": 40, "avg": 45.8 },
+  { "model": "Qwen2-Audio-7B", "counting": 53, "loudness": 48, "pitch": 42, "duration": 58, "avg": 50.2 },
+  { "model": "Qwen2.5-Omni-7B", "counting": 47, "loudness": 97, "pitch": 62, "duration": 95, "avg": 75.2 }
+]

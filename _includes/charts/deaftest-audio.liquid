@@ -1,0 +1,22 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="deaftest-audio-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="DeafTest Accuracy（%）。Qwen-Audio-Chat：Sound Counting 47，Loudness Comparison 48，Pitch Comparison 48，Duration Comparison 40，Avg 45.8。Qwen2-Audio-7B：53，48，42，58，Avg 50.2。Qwen2.5-Omni-7B：47，97，62，95，Avg 75.2。"
+    data-benchmark-chart
+    data-chart-builder="buildDeafTestAudioOption"
+    data-chart-data="deaftest-audio-data"
+    data-chart-value-key="avg"
+    data-chart-metric="DeafTest Avg Accuracy"
+    data-chart-value-suffix=""
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="deaftest-audio-data">
+    {% include charts/deaftest-audio.chart.json %}
+  </script>
+</div>
