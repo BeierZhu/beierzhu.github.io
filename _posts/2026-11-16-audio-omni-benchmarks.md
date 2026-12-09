@@ -316,8 +316,8 @@ Audio Understanding and Reasoning
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmau-citation" title="展开或收起引用与详细信息">MMAU (2024)</button></td>
         <td>音频理解与推理</td>
-        <td>大规模多任务音频理解与推理基准，覆盖语音、环境声音和音乐三个领域，设计信息提取与复杂推理任务，评估模型的细粒度音频感知、知识检索及多步推理能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmau-examples" title="展开或收起 MMAU 样例">[样例]</button></td>
-        <td title="音频片段：10K；任务类型：27；平均时长：10.14 秒">10K</td>
+        <td>覆盖语音、环境声音和音乐三个领域，评估模型的细粒度音频感知、知识检索及多步推理能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmau-examples" title="展开或收起 MMAU 样例">[样例]</button></td>
+        <td title="音频片段：10K；任务类型：27；平均时长：10.14 秒">1000</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmau-performance" title="展开或收起 Qwen 音频模型的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="mmau-performance" class="benchmark-performance-row" hidden>
@@ -330,13 +330,6 @@ Audio Understanding and Reasoning
           Sakshi et al. <em>MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark.</em> arXiv:2410.19168, 2024.
           <a href="https://arxiv.org/abs/2410.19168">论文链接</a> ·
           <a href="https://sakshi113.github.io/mmau_homepage/">项目主页</a>。
-          <p><b>数据集构成：</b>MMAU 从 13 个音频语料库中收集真实录音，并补充合成音频，构建包含 10,000 个音频—问题—答案样本的基准。覆盖 Speech（语音）、Sound（环境声音）和 Music（音乐）三个领域，其中语音约占 33%、环境声音约占 42%、音乐约占 25%。数据集包含 1,000 个 Test-mini 样本和 9,000 个 Test 样本，前者用于模型调参与开发，后者用于正式评测。音频平均时长为 10.14 秒。</p>
-          <p><b>标注形式：</b>每个音频样本配有人类专家编写和审核的自然语言问题及答案，采用四选一的多项选择题形式。问题分为两类：</p>
-          <ul>
-            <li><b>Information Extraction（信息提取）：</b>共 3,499 个样本，涵盖关键信息提取、对话事实检索、音素重音模式分析、声源识别、乐器理解等 11 类技能。</li>
-            <li><b>Reasoning（推理）：</b>共 6,501 个样本，涵盖时间事件推理、音系序列解码、多说话人角色映射、情感冲突解读、情绪转变检测、社会文化解读及声学场景推理等 16 类技能。</li>
-          </ul>
-          <p><b>评测任务与指标：</b>MMAU 共设置 27 类任务，要求模型根据音频内容回答涉及细粒度感知、时间关系、因果推断和领域知识的问题。采用 Micro-averaged Accuracy（微平均准确率）作为主要指标，即所有测试样本中预测正确的数量占总样本数量的比例。论文还通过随机打乱选项顺序进行五次评测，以降低选项位置偏差。此外，作者设计了音频替换为高斯噪声的消融实验，检验模型是否真正依赖音频输入；并通过 Audio Caption + LLM 的级联实验，分析音频感知与语言推理的互补性。</p>
         </td>
       </tr>
       <tr id="mmau-examples" class="benchmark-examples-row" hidden>
