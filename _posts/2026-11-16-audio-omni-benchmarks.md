@@ -194,9 +194,6 @@ Automatic Speech Recognition
           <em>AISHELL-2: Transforming Mandarin ASR Research Into Industrial Scale.</em>
           <a href="https://arxiv.org/abs/1808.10583">论文链接</a> ·
           <a href="https://www.aishelltech.com/aishell_2">数据集链接</a>。
-          <p><b>数据集构成：</b>作为 AISHELL-1 的大规模扩展，数据规模从约 170 小时增至约 1,000 小时，包含约 100 万条语音和 1,991 名说话人。录音由 iOS、Android 和高保真麦克风三类设备同步采集；除录音室外，还包含具有自然混响的客厅环境，以提升模型对不同录音条件的适应能力。</p>
-          <p><b>录音设备与评测设置：</b>训练集仅公开 iOS 通道，验证集和测试集提供 iOS、Android 与高保真麦克风三个通道，可分别比较不同设备下的普通话识别性能。</p>
-          <p><b>评测指标：</b>沿用 AISHELL-1 的字符错误率（Character Error Rate, CER），根据转写结果中的替换、删除和插入错误总数相对于参考文本字符数计算；CER 越低表示识别效果越好。</p>
         </td>
       </tr>
       <tr class="benchmark-data-row">
