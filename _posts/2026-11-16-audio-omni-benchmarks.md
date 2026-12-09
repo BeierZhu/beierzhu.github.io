@@ -151,8 +151,8 @@ Automatic Speech Recognition
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="aishell1-citation" title="展开或收起引用">AISHELL-1 (2017)</button></td>
         <td>中文语音识别</td>
-        <td>包含不同性别、年龄和地域口音的语音数据，提供人工转录文本及发音词典。</td>
-        <td title="语音：约 170 小时；说话人：400">170 h</td>
+        <td>包含不同性别、年龄和地域口音的语音数据，语音文本涵盖金融、科技、体育、娱乐和新闻五个领域。</td>
+        <td title="语音：约 170 小时；说话人：400">5 h</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="aishell1-performance" title="展开或收起 Qwen 音频模型的 CER 柱状图">CER</button></td>
       </tr>
       <tr id="aishell1-performance" class="benchmark-performance-row" hidden>
@@ -165,9 +165,6 @@ Automatic Speech Recognition
           Bu et al. <em>AISHELL-1: An Open-Source Mandarin Speech Corpus and A Speech Recognition Baseline.</em> O-COCOSDA, 2017.
           <a href="https://arxiv.org/abs/1709.05522">论文链接</a> ·
           <a href="https://openslr.org/33/">数据集下载</a>。
-          <p><b>数据集构成：</b>AISHELL-1 是 AISHELL-ASR0009 普通话语音数据库的开源子集，包含来自中国不同地区的 400 名说话人，男性占 47%、女性占 53%，约 80% 的说话人年龄为 16–25 岁。原始语音通过高保真麦克风、Android 手机和 iPhone 三类设备同步录制，开源版本使用高保真麦克风录音，并统一重采样为 16 kHz、16-bit WAV 格式。语音文本涵盖金融、科技、体育、娱乐和新闻五个领域。数据集按说话人互不重叠划分为训练集（120,098 条、340 人、150 小时）、验证集（14,326 条、40 人、10 小时）和测试集（7,176 条、20 人、5 小时）。</p>
-          <p><b>标注形式：</b>每段语音提供人工转录的中文文本，并通过质量检查剔除转录不一致及明显发音错误的样本。文本经过规范化处理，涵盖数字、英文缩写和专有名词等。此外，数据集提供中文发音词典（Lexicon），收录常用汉字、词语及其声韵母发音表示，支持语音识别系统的建模与解码。</p>
-          <p><b>评测任务与指标：</b>面向中文自动语音识别（Automatic Speech Recognition, ASR），要求将输入语音转写为对应中文文本。采用字符错误率（Character Error Rate, CER），以替换（Substitution）、删除（Deletion）和插入（Insertion）错误总数除以参考文本字符数计算；CER 越低表示识别效果越好。论文提供 GMM-HMM、TDNN-HMM 和 LF-MMI 三类基线，测试集 CER 分别为 12.23%、8.42% 和 7.62%。</p>
         </td>
       </tr>
       <tr class="benchmark-data-row">
