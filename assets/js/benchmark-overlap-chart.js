@@ -37,14 +37,16 @@
     let currentData = data;
     let currentTheme = theme;
 
-    // Optional human baselines (data-human-baseline / data-expert-baseline):
-    // dashed horizontal lines, light for average humans and dark for experts.
+    // Optional baselines (data-random-baseline / data-human-baseline / data-expert-baseline):
+    // dashed horizontal lines; gray for random guessing and average humans, dark for experts.
     function addHumanBaselines(option, source) {
       const human = parseFloat(el.dataset.humanBaseline);
       const expert = parseFloat(el.dataset.expertBaseline);
+      const random = parseFloat(el.dataset.randomBaseline);
       const lines = [];
       const dark = currentTheme === "AttaDark";
       if (!isNaN(human)) lines.push({ name: "Human", value: human, color: dark ? "#8A8A8A" : "#BDBDBD", text: dark ? "#A8A8A8" : "#8A8A8A" });
+      if (!isNaN(random)) lines.push({ name: "Random (" + random + ")", value: random, hideLabel: true, color: dark ? "#8A8A8A" : "#BDBDBD", text: dark ? "#A8A8A8" : "#8A8A8A" });
       if (!isNaN(expert)) lines.push({ name: "Expert", value: expert, color: dark ? "#F2F2F2" : "#3A3A3A", text: dark ? "#F2F2F2" : "#3A3A3A" });
       if (!lines.length) return;
       const barNames = option.series.map((series) => series.name).filter(Boolean);
@@ -72,7 +74,7 @@
             animation: false,
             lineStyle: { color: line.color, width: 2, type: "dashed" },
             label: {
-              show: true,
+              show: !line.hideLabel,
               position: "insideStartTop",
               formatter: line.name + " " + Math.round(line.value),
               color: line.text,

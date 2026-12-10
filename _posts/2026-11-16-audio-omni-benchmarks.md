@@ -434,7 +434,7 @@ General Omni-modal Understanding and Reasoning
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="omnibench-citation" title="展开或收起引用">OmniBench (2024)</button></td>
         <td>三模态联合推理</td>
-        <td>面向图像、音频和文本三模态联合理解与推理的基准，强调视觉与听觉信息的互补性，涵盖时空实体理解、因果推理和抽象概念理解。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="omnibench-examples" title="展开或收起 OmniBench 样例">[样例]</button></td>
+        <td>面向图像、音频和文本理解与推理，音频包括语音、环境音和音乐，涵盖时空实体理解、因果推理和抽象概念理解。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="omnibench-examples" title="展开或收起 OmniBench 样例">[样例]</button></td>
         <td title="问答对：1,142；平均音频：9.22 秒；最长：30 秒">1,142</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="omnibench-performance" title="展开或收起 Qwen2.5-Omni-7B 的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
