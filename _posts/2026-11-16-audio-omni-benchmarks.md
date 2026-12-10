@@ -469,7 +469,23 @@ General Omni-modal Understanding and Reasoning
       </tr>
       <tr id="av-odyssey-task-types" class="benchmark-datasets-row" hidden>
         <td colspan="5">
-          <p>围绕七个音频相关维度组织 26 类任务：Timbre（音色），如乐器、歌手、动物、材质和交通工具识别；Tone（语气），如语音情感与幽默理解；Melody（旋律），如音乐情感、风格分类及舞蹈/电影与音乐匹配；Space（空间），包括四通道空间音频下的声源角度与距离估计；Time（时间），包括音频定位、音视频同步与动作顺序识别；Hallucination（幻觉），判断特定声音是否真实存在；Intricacy（复杂综合理解），结合视觉与多种音频属性进行动作预测和回溯。</p>
+          <p>围绕七个音频相关维度组织 26 类任务：</p>
+          <div class="table-responsive">
+            <table class="table table-sm" aria-label="AV-Odyssey Bench 任务类型">
+              <thead>
+                <tr><th style="width: 30%">音频维度</th><th>涵盖任务</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Timbre（音色）</td><td>乐器、歌手、动物、材质和交通工具识别</td></tr>
+                <tr><td>Tone（语气）</td><td>语音情感与幽默理解</td></tr>
+                <tr><td>Melody（旋律）</td><td>音乐情感、风格分类，以及舞蹈/电影与音乐匹配</td></tr>
+                <tr><td>Space（空间）</td><td>四通道空间音频下的声源角度与距离估计</td></tr>
+                <tr><td>Time（时间）</td><td>音频定位、音视频同步与动作顺序识别</td></tr>
+                <tr><td>Hallucination（幻觉）</td><td>判断特定声音是否真实存在</td></tr>
+                <tr><td>Intricacy（复杂综合理解）</td><td>结合视觉与多种音频属性进行动作预测和回溯</td></tr>
+              </tbody>
+            </table>
+          </div>
         </td>
       </tr>
       <tr id="av-odyssey-citation" class="benchmark-citation-row" hidden>
