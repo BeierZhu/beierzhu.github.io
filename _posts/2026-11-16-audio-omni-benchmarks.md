@@ -515,13 +515,19 @@ General Omni-modal Understanding and Reasoning
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="video-mme-citation" title="展开或收起引用与详细信息">Video-MME (2025)</button></td>
         <td>视频理解</td>
-        <td>面向多模态大模型的视频理解综合评测基准，覆盖多领域、不同时间尺度的视频，结合视频帧、字幕和音频，评估模型的视觉感知、时序推理及长视频信息整合能力。</td>
+        <td>覆盖<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="video-mme-dataset-details" title="展开或收起 Video-MME 的领域与时间尺度">多领域和不同时间尺度</button>的视频，评估模型的视觉感知、时序推理及长视频信息整合能力。</td>
         <td title="视频：900 个（总计 254 小时）；问答：2,700 对；类别：6 大领域、30 个子类别">2,700</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="video-mme-performance" title="展开或收起 Qwen2.5-Omni-7B 的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="video-mme-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
           {% include charts/video-mme-omni.liquid %}
+        </td>
+      </tr>
+      <tr id="video-mme-dataset-details" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <p><b>视频领域：</b>Knowledge（知识）、Film &amp; Television（影视）、Sports Competition（体育竞技）、Artistic Performance（艺术表演）、Life Record（生活记录）和 Multilingual（多语言）。<b>细粒度类别：</b>包括科技、纪录片、新闻报道、电竞、魔术表演和时尚等。</p>
+          <p><b>时间尺度：</b>Short（小于 2 分钟）、Medium（4–15 分钟）和 Long（30–60 分钟）；视频整体覆盖 11 秒至 1 小时。</p>
         </td>
       </tr>
       <tr id="video-mme-citation" class="benchmark-citation-row" hidden>
