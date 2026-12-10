@@ -434,7 +434,7 @@ General Omni-modal Understanding and Reasoning
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="omnibench-citation" title="展开或收起引用">OmniBench (2024)</button></td>
         <td>三模态联合推理</td>
-        <td>面向图像、音频和文本理解与推理，音频包括语音、环境音和音乐，涵盖时空实体理解、因果推理和抽象概念理解。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="omnibench-examples" title="展开或收起 OmniBench 样例">[样例]</button></td>
+        <td>静态图像、音频和文本理解与推理，音频包括语音、环境音和音乐，涵盖时空实体理解、因果推理和抽象概念理解。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="omnibench-examples" title="展开或收起 OmniBench 样例">[样例]</button></td>
         <td title="问答对：1,142；平均音频：9.22 秒；最长：30 秒">1,142</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="omnibench-performance" title="展开或收起 Qwen2.5-Omni-7B 的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -448,12 +448,6 @@ General Omni-modal Understanding and Reasoning
           Li et al. <em>OmniBench: Towards The Future of Universal Omni-Language Models.</em> NeurIPS, 2025（2024 年首次发布）。
           <a href="https://arxiv.org/abs/2409.15272">论文链接</a> ·
           <a href="https://m-a-p.ai/OmniBench">项目主页、代码与数据</a>。
-          <p><b>数据集构成：</b>包含 1,142 个由人工构建的四选一问答样本，每个样本由单张静态图像（非视频）、音频片段及文本问题与选项组成。音频包括 Speech（771）、Sound Event（265）和 Music（106）。这种设置减少视觉时序信息干扰，突出音视觉信息的互补理解与推理。</p>
-          <p><b>任务类型：</b>包含三大类、八个子任务：Temporal-Spatial Entity（时空实体理解：Object Identification &amp; Description，211；Contextual &amp; Environmental，141）；Causal Inference（因果推理：Story Cause Description，230；Current Action &amp; Activity，251；Future Plot and Purpose Inference，237）；Abstract Concept（抽象概念理解：Identity &amp; Relationship，32；Text &amp; Symbols，25；Count &amp; Quantity，15）。</p>
-          <p><b>标注形式与质量控制：</b>每个样本提供四个候选答案、唯一正确答案、音频转录或描述，以及分别对应视觉和音频模态的答案依据（Rationale）。数据经过人工交叉审核与 LLaVA-1.6-34B 自动筛选，并通过 Image + Text、Audio Transcript + Text 和 Text Only 三种模态消融设置，过滤仅凭部分模态即可答对的样本。</p>
-          <p><b>评测设置：</b>Omni-Understanding 输入原始图像、音频和文本，评估三模态联合能力；Modality Ablation 移除图像或音频，分析各模态贡献；Textual Approximation 使用人工标注的 Audio Transcript 或 VLM 生成的 Image Caption 替代原始模态，以比较多模态模型、音频模型和纯文本模型的感知与推理表现。</p>
-          <p><b>评测指标：</b>使用 Accuracy，即预测选项与正确答案一致的样本比例。所有问题均为四选一，随机猜测准确率为 25%。</p>
-          <p><b>配套训练数据：</b>作者另构建 OmniInstruct，用 MSRVTT-QA、AVQA 和 Music-AVQA 2.0 进行静态图像提取与跨模态问答筛选，包含 84,580 条训练样本和 11,525 条验证样本，用于三模态联合指令微调（SFT）。数据规模依据论文 Table 1 和 Table 2，任务分类及质量控制依据 Section 3，评测设置与指标依据 Section 4。</p>
         </td>
       </tr>
       <tr id="omnibench-examples" class="benchmark-examples-row" hidden>
