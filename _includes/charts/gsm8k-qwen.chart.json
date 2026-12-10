@@ -1,8 +1,8 @@
 [
-  { "model": "Qwen1-7B", "accuracy": 47.76 },
-  { "model": "Qwen1.5-7B", "accuracy": 60.20 },
-  { "model": "Qwen2-7B", "accuracy": 81.05 },
-  { "model": "Qwen2.5-7B", "accuracy": 85.52 },
-  { "model": "Qwen3-8B", "accuracy": 95.53 },
-  { "model": "Qwen3.5-9B", "accuracy": 96.89 }
+  { "model": "Qwen1-7B", "accuracy": 49.89 },
+  { "model": "Qwen1.5-7B", "accuracy": 57.92 },
+  { "model": "Qwen2-7B", "accuracy": 77.94 },
+  { "model": "Qwen2.5-7B", "accuracy": 83.32 },
+  { "model": "Qwen3-8B", "accuracy": 94.31 },
+  { "model": "Qwen3.5-9B", "accuracy": 94.84 }
 ]
