@@ -515,7 +515,7 @@ General Omni-modal Understanding and Reasoning
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="video-mme-citation" title="展开或收起引用与详细信息">Video-MME (2025)</button></td>
         <td>视频理解</td>
-        <td>覆盖<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="video-mme-dataset-details" title="展开或收起 Video-MME 的领域与时间尺度">多领域和不同时间尺度</button>的视频，评估模型的视觉感知、时序推理及长视频信息整合能力。</td>
+        <td>覆盖<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="video-mme-dataset-details" title="展开或收起 Video-MME 的领域与时间尺度">多领域和不同时间尺度</button>的视频，评估模型的<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="video-mme-capabilities" title="展开或收起 Video-MME 的评测维度">视觉感知、时序推理及长视频信息整合能力</button>。</td>
         <td title="视频：900 个（总计 254 小时）；问答：2,700 对；类别：6 大领域、30 个子类别">2,700</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="video-mme-performance" title="展开或收起 Qwen2.5-Omni-7B 的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -528,6 +528,22 @@ General Omni-modal Understanding and Reasoning
         <td colspan="5">
           <p><b>视频领域：</b>Knowledge（知识）、Film &amp; Television（影视）、Sports Competition（体育竞技）、Artistic Performance（艺术表演）、Life Record（生活记录）和 Multilingual（多语言）。<b>细粒度类别：</b>包括科技、纪录片、新闻报道、电竞、魔术表演和时尚等。</p>
           <p><b>时间尺度：</b>Short（小于 2 分钟）、Medium（4–15 分钟）和 Long（30–60 分钟）；视频整体覆盖 11 秒至 1 小时。</p>
+        </td>
+      </tr>
+      <tr id="video-mme-capabilities" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <div class="table-responsive">
+            <table class="table table-sm" aria-label="Video-MME 评测维度">
+              <thead>
+                <tr><th style="width: 30%">评测维度</th><th>能力说明</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Perception（感知）</td><td>识别视频中的物体、动作及视觉属性等。</td></tr>
+                <tr><td>Reasoning（推理）</td><td>结合视频内容进行空间、时序及复杂关系推理。</td></tr>
+                <tr><td>Information Synthesis（信息综合）</td><td>整合视频中分散的信息，完成跨片段的信息关联与综合判断。</td></tr>
+              </tbody>
+            </table>
+          </div>
         </td>
       </tr>
       <tr id="video-mme-citation" class="benchmark-citation-row" hidden>
