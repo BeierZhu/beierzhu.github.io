@@ -1,0 +1,23 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="av-odyssey-audio-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="AV-Odyssey Bench Accuracy（%），Qwen2.5-Omni-7B：Timbre 31.08，Tone 25，Melody 27.88，Space 22.5，Time 23.83，Hallucination 23，Intricacy 39.59，All Avg 29.44。"
+    data-benchmark-chart
+    data-chart-builder="buildAVOdysseyAudioOption"
+    data-chart-data="av-odyssey-audio-data"
+    data-chart-value-key="avg"
+    data-chart-metric="AV-Odyssey Bench All Avg Accuracy"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="av-odyssey-audio-data">
+    {% include charts/av-odyssey-audio.chart.json %}
+  </script>
+</div>

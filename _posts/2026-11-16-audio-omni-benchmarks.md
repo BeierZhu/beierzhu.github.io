@@ -436,7 +436,12 @@ General Omni-modal Understanding and Reasoning
         <td>三模态联合推理</td>
         <td>面向图像、音频和文本三模态联合理解与推理的基准，强调视觉与听觉信息的互补性，涵盖时空实体理解、因果推理和抽象概念理解。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="omnibench-examples" title="展开或收起 OmniBench 样例">[样例]</button></td>
         <td title="问答对：1,142；平均音频：9.22 秒；最长：30 秒">1,142</td>
-        <td>Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="omnibench-performance" title="展开或收起 Qwen2.5-Omni-7B 的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="omnibench-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/omnibench-audio.liquid %}
+        </td>
       </tr>
       <tr id="omnibench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -461,7 +466,12 @@ General Omni-modal Understanding and Reasoning
         <td>音视频交错理解</td>
         <td>相比 OmniBench，扩展了音频属性、应用领域和任务类型，支持文本、图像、视频与音频交错输入。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="av-odyssey-examples" title="展开或收起 AV-Odyssey Bench 样例">[样例]</button></td>
         <td title="问题：4,555；平均时长：16 秒">4,555</td>
-        <td>Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="av-odyssey-performance" title="展开或收起 Qwen2.5-Omni-7B 的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="av-odyssey-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/av-odyssey-audio.liquid %}
+        </td>
       </tr>
       <tr id="av-odyssey-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -680,6 +690,12 @@ Emotion Understanding
   );
   window.buildMMSUAudioOption = (
     {% include charts/mmsu-audio.chart.js %}
+  );
+  window.buildOmniBenchAudioOption = (
+    {% include charts/omnibench-audio.chart.js %}
+  );
+  window.buildAVOdysseyAudioOption = (
+    {% include charts/av-odyssey-audio.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>

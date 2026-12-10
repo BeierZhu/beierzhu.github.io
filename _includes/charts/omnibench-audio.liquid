@@ -1,0 +1,23 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="omnibench-audio-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="OmniBench Accuracy（%），Qwen2.5-Omni-7B：Speech 56.29，Sound 60，Music 50.94，Avg 56.65。"
+    data-benchmark-chart
+    data-chart-builder="buildOmniBenchAudioOption"
+    data-chart-data="omnibench-audio-data"
+    data-chart-value-key="avg"
+    data-chart-metric="OmniBench Avg Accuracy"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="omnibench-audio-data">
+    {% include charts/omnibench-audio.chart.json %}
+  </script>
+</div>
