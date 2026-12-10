@@ -458,7 +458,7 @@ General Omni-modal Understanding and Reasoning
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="av-odyssey-citation" title="展开或收起引用与详细信息">AV-Odyssey Bench (2024)</button></td>
         <td>音视频交错理解</td>
-        <td>相比 OmniBench，扩展了音频属性、应用领域和任务类型，支持文本、图像、视频与音频交错输入。<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="av-odyssey-task-types" title="展开或收起 AV-Odyssey Bench 任务类型">任务类型</button><button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="av-odyssey-examples" title="展开或收起 AV-Odyssey Bench 样例">[样例]</button></td>
+        <td>相比 OmniBench，扩展了音频属性、应用领域和<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="av-odyssey-task-types" title="展开或收起 AV-Odyssey Bench 任务类型">任务类型</button>，支持文本、图像、视频与音频交错输入。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="av-odyssey-examples" title="展开或收起 AV-Odyssey Bench 样例">[样例]</button></td>
         <td title="问题：4,555；平均时长：16 秒">4,555</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="av-odyssey-performance" title="展开或收起 Qwen2.5-Omni-7B 的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
