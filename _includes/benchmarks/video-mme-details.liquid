@@ -1,37 +1,3 @@
 Fu et al. <em>Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis.</em> CVPR, 2025.
 <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Fu_Video-MME_The_First-Ever_Comprehensive_Evaluation_Benchmark_of_Multi-modal_LLMs_in_CVPR_2025_paper.html">论文链接</a> ·
 <a href="https://video-mme.github.io/">项目主页</a>。
-
-<p><b>数据集构成：</b>Video-MME 从 YouTube 收集 900 个视频，总时长约 254 小时，覆盖六大领域及 30 个细粒度类别。视频按照时长划分为 Short、Medium 和 Long 三个子集，每个子集包含 300 个视频。</p>
-<ul>
-  <li><b>视频领域：</b>Knowledge（知识）、Film &amp; Television（影视）、Sports Competition（体育竞技）、Artistic Performance（艺术表演）、Life Record（生活记录）和 Multilingual（多语言）。细粒度类别包括科技、纪录片、新闻报道、电竞、魔术表演和时尚等。</li>
-  <li><b>时间尺度：</b>Short（小于 2 分钟）、Medium（4–15 分钟）和 Long（30–60 分钟），视频整体覆盖 11 秒至 1 小时。</li>
-  <li><b>多模态信息：</b>900 个视频均提供音频，其中 744 个视频提供字幕，支持研究音频和字幕对视频理解的辅助作用。</li>
-</ul>
-
-<p><b>标注形式：</b>每个视频由标注人员完整观看，并人工构建 3 道四选一问题，共计 2,700 个 QA 样本。所有问题经过独立标注人员复核，确保问题表达清晰、选项逻辑一致、答案正确。数据集包含 12 种任务类型，涵盖三个主要能力维度：</p>
-<ul>
-  <li><b>Perception（感知）：</b>识别视频中的物体、动作及视觉属性等。</li>
-  <li><b>Reasoning（推理）：</b>结合视频内容进行空间、时序及复杂关系推理。</li>
-  <li><b>Information Synthesis（信息综合）：</b>整合视频中分散的信息，完成跨片段的信息关联与综合判断。</li>
-</ul>
-
-<p><b>质量控制：</b>为避免模型仅凭问题文本或常识就能回答，作者使用 Gemini 1.5 Pro 对仅包含问题和选项的文本输入进行测试，过滤掉无需观看视频即可回答的样本。最终文本单独输入时的准确率低于 15%，确保评测问题主要依赖视频内容。</p>
-
-<p><b>评测设置：</b>采用 Multiple-choice QA，要求模型根据视频内容从四个候选选项中选择正确答案。设置三种模态输入方式：</p>
-<ul>
-  <li><b>Frames Only：</b>仅输入视频采样帧，评估基础视频理解能力。</li>
-  <li><b>Frames + Subtitles：</b>在视频帧基础上增加对应时间戳的字幕，评估视觉与语言信息融合能力。</li>
-  <li><b>Frames + Audio：</b>在视频帧基础上增加音频，评估视觉与听觉信息融合能力。</li>
-</ul>
-
-<p><b>评测指标：</b>采用 Accuracy（准确率），即模型预测正确的样本数量占总样本数量的比例。对于四选一问题，随机猜测基线为 25%。</p>
-
-<p><b>时序难度分析：</b>作者引入 Certificate Length 衡量回答问题所需的视频证据长度，即能够说服人工验证者确认答案正确所需的最小视频片段集合的总时长。在抽样分析中，Short、Medium 和 Long 的中位证据长度分别为 26 秒、164.7 秒和 890.7 秒，说明部分长视频问题需要整合跨越较长时间范围的信息，而不是依赖单个局部片段。</p>
-
-<p><b>主要实验发现：</b></p>
-<ul>
-  <li><b>长视频理解仍然困难：</b>随着视频长度增加，模型准确率普遍下降，主要受到长程时序建模、视频帧采样稀疏及复杂推理任务比例增加的影响。</li>
-  <li><b>额外模态能够提升性能：</b>Gemini 1.5 Pro 在仅输入视频帧时准确率为 75.0%；加入字幕后提升至 81.3%，加入音频后提升至 79.4%。</li>
-  <li><b>图像理解是视频理解的基础：</b>仅支持图像输入的 MLLM 通过多帧图像输入，也能取得具有竞争力的视频理解表现。</li>
-</ul>
