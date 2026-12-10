@@ -1,0 +1,22 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="video-mme-omni-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="Video-MME Accuracy（%），Qwen2.5-Omni-7B：Short 78.11，Medium 66.78，Long 56.89，Overall 67.26。"
+    data-benchmark-chart
+    data-chart-builder="buildVideoMmeOmniOption"
+    data-chart-data="video-mme-omni-data"
+    data-chart-value-key="overall"
+    data-chart-metric="Video-MME Overall Accuracy"
+    data-chart-value-suffix=""
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="video-mme-omni-data">
+    {% include charts/video-mme-omni.chart.json %}
+  </script>
+</div>

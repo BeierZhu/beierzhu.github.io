@@ -517,7 +517,12 @@ General Omni-modal Understanding and Reasoning
         <td>视频理解</td>
         <td>面向多模态大模型的视频理解综合评测基准，覆盖多领域、不同时间尺度的视频，结合视频帧、字幕和音频，评估模型的视觉感知、时序推理及长视频信息整合能力。</td>
         <td title="视频：900 个（总计 254 小时）；问答：2,700 对；类别：6 大领域、30 个子类别">2,700</td>
-        <td>Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="video-mme-performance" title="展开或收起 Qwen2.5-Omni-7B 的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="video-mme-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/video-mme-omni.liquid %}
+        </td>
       </tr>
       <tr id="video-mme-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -690,6 +695,9 @@ Emotion Understanding
   );
   window.buildAVOdysseyAudioOption = (
     {% include charts/av-odyssey-audio.chart.js %}
+  );
+  window.buildVideoMmeOmniOption = (
+    {% include charts/video-mme-omni.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>
