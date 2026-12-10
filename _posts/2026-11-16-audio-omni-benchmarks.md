@@ -458,13 +458,18 @@ General Omni-modal Understanding and Reasoning
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="av-odyssey-citation" title="展开或收起引用与详细信息">AV-Odyssey Bench (2024)</button></td>
         <td>音视频交错理解</td>
-        <td>相比 OmniBench，扩展了音频属性、应用领域和任务类型，支持文本、图像、视频与音频交错输入。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="av-odyssey-examples" title="展开或收起 AV-Odyssey Bench 样例">[样例]</button></td>
+        <td>相比 OmniBench，扩展了音频属性、应用领域和任务类型，支持文本、图像、视频与音频交错输入。<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="av-odyssey-task-types" title="展开或收起 AV-Odyssey Bench 任务类型">任务类型</button><button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="av-odyssey-examples" title="展开或收起 AV-Odyssey Bench 样例">[样例]</button></td>
         <td title="问题：4,555；平均时长：16 秒">4,555</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="av-odyssey-performance" title="展开或收起 Qwen2.5-Omni-7B 的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="av-odyssey-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
           {% include charts/av-odyssey-audio.liquid %}
+        </td>
+      </tr>
+      <tr id="av-odyssey-task-types" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <p>围绕七个音频相关维度组织 26 类任务：Timbre（音色），如乐器、歌手、动物、材质和交通工具识别；Tone（语气），如语音情感与幽默理解；Melody（旋律），如音乐情感、风格分类及舞蹈/电影与音乐匹配；Space（空间），包括四通道空间音频下的声源角度与距离估计；Time（时间），包括音频定位、音视频同步与动作顺序识别；Hallucination（幻觉），判断特定声音是否真实存在；Intricacy（复杂综合理解），结合视觉与多种音频属性进行动作预测和回溯。</p>
         </td>
       </tr>
       <tr id="av-odyssey-citation" class="benchmark-citation-row" hidden>
@@ -474,7 +479,6 @@ General Omni-modal Understanding and Reasoning
           <a href="https://av-odyssey.github.io/">项目主页</a>。
           <p><b>数据集构成：</b>包含 4,555 道四选一问题，覆盖 26 类任务和 10 个应用领域，包括音乐、动物、交通、日常生活、场景、动作及语音等。数据来自公开数据集及互联网资源，通过自动化问题构建与人工审核相结合的方式生成；每个问题均包含文本、视觉和音频三种模态。</p>
           <p><b>输入形式：</b>支持多张图像、多段音频及视频与文本交错输入。多图像 + 单音频：2,610 题；单图像 + 多音频：891 题；单图像 + 单音频：434 题；单视频 + 单音频：220 题；单视频 + 多音频：400 题。</p>
-          <p><b>评测任务：</b>围绕七个音频相关维度组织 26 类任务：Timbre（音色），如乐器、歌手、动物、材质和交通工具识别；Tone（语气），如语音情感与幽默理解；Melody（旋律），如音乐情感、风格分类及舞蹈/电影与音乐匹配；Space（空间），包括四通道空间音频下的声源角度与距离估计；Time（时间），包括音频定位、音视频同步与动作顺序识别；Hallucination（幻觉），判断特定声音是否真实存在；Intricacy（复杂综合理解），结合视觉与多种音频属性进行动作预测和回溯。</p>
           <p><b>质量控制：</b>使用 InternVL2、Qwen2-VL 等视觉语言模型以及 Qwen2-Audio、SALMONN 等音频语言模型进行单模态测试，过滤可由全部受测视觉模型或全部受测音频模型独立解答的问题，共过滤 2.54%，以降低单模态信息冗余。</p>
           <p><b>评测指标：</b>使用 Accuracy 衡量各任务及整体音视频理解表现；所有题目均为四选一，随机猜测基线为 25%。论文中 GPT-4o Audio Caption 和 Gemini 1.5 Pro 的整体准确率分别为 34.5% 和 30.8%。对 Gemini 1.5 Pro 的错误归因显示，感知错误占 81%，其中音频理解错误占 63%，说明音频感知不足是音视频联合理解的重要瓶颈。</p>
           <p><b>与 OmniBench 的主要区别：</b></p>
