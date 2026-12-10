@@ -593,8 +593,8 @@ Emotion Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="dfew-citation" title="展开或收起引用">DFEW (2020)</button></td>
         <td>面部表情识别</td>
-        <td>面向真实场景的<b>面部表情识别</b>基准，涵盖复杂光照、面部遮挡和姿态变化等干扰；原始视频音轨可用于扩展音视频情绪识别。</td>
-        <td title="视频片段：16,372；平均时长：3.42 秒">16,372</td>
+        <td>从高清中采集的面部表情片段，涵盖复杂光照、面部遮挡和姿态变化等干扰；视频平均时长约 4 秒（含音频）。</td>
+        <td title="视频片段：16,372；平均时长：3.42 秒">16K</td>
         <td>UAR / WAR</td>
       </tr>
       <tr id="dfew-citation" class="benchmark-citation-row" hidden>
