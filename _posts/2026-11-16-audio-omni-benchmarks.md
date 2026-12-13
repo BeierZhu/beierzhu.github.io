@@ -661,7 +661,7 @@ Emotion Understanding
         <td>可解释情绪识别</td>
         <td>基于 MER 2023 的中文影视片段构建可解释多模态情绪识别任务，要求模型结合视觉、音频和文本线索生成情绪解释，并识别开放词汇情绪标签。</td>
         <td title="视频片段：332；平均时长：3.78 秒">332</td>
-        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="emer-performance" title="展开或收起 Qwen2.5-Omni-7B 的 EMER 结果图">Accuracy / Recall / Avg</button></td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="emer-performance" title="展开或收起 Qwen2.5-Omni-7B 的 EMER 结果图"> Set-level F1 </button></td>
       </tr>
       <tr id="emer-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
@@ -682,7 +682,12 @@ Emotion Understanding
         <td>开放词汇情绪识别</td>
         <td>与 EMER 和 MER 2024 的 MER-OV 使用相同的视频样本，并进一步提供<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="ov-merd-merge-details" title="展开或收起 OV-MERD 的语义归并方法">基于 Emotion Wheel 的语义归并方法</button>。</td>
         <td title="视频片段：332；情绪类别：236；时长主要为 1–4 秒">332</td>
-        <td>Set-level F1</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="ov-merd-performance" title="展开或收起 Qwen2.5-Omni-7B 的 OV-MERD 结果图">Set-level F1</button></td>
+      </tr>
+      <tr id="ov-merd-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/ov-merd-qwen.liquid %}
+        </td>
       </tr>
       <tr id="ov-merd-merge-details" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -737,6 +742,9 @@ Emotion Understanding
   );
   window.buildEMERQwenOption = (
     {% include charts/emer-qwen.chart.js %}
+  );
+  window.buildOVMERDQwenOption = (
+    {% include charts/ov-merd-qwen.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>
