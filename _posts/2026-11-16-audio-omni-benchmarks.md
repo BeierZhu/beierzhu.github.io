@@ -661,7 +661,12 @@ Emotion Understanding
         <td>可解释情绪识别</td>
         <td>基于 MER 2023 的中文影视片段构建可解释多模态情绪识别任务，要求模型结合视觉、音频和文本线索生成情绪解释，并识别开放词汇情绪标签。</td>
         <td title="视频片段：332；平均时长：3.78 秒">332</td>
-        <td>Accuracy / Recall / Avg</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="emer-performance" title="展开或收起 Qwen2.5-Omni-7B 的 EMER 结果图">Accuracy / Recall / Avg</button></td>
+      </tr>
+      <tr id="emer-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/emer-qwen.liquid %}
+        </td>
       </tr>
       <tr id="emer-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -675,21 +680,19 @@ Emotion Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="ov-merd-citation" title="展开或收起引用">OV-MERD (2025)</button></td>
         <td>开放词汇情绪识别</td>
-        <td>开放词汇多模态情绪识别数据集，与 EMER 和 MER 2024 的 MER-OV 使用相同的 332 个视频样本。以集合级 F1 作为主要指标，并提供基于 Emotion Wheel 的语义归并方法，降低对 GPT API 的依赖。</td>
+        <td>与 EMER 和 MER 2024 的 MER-OV 使用相同的视频样本，并进一步提供<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="ov-merd-merge-details" title="展开或收起 OV-MERD 的语义归并方法">基于 Emotion Wheel 的语义归并方法</button>。</td>
         <td title="视频片段：332；情绪类别：236；时长主要为 1–4 秒">332</td>
-        <td>Set-level Precision / Recall / F1</td>
+        <td>Set-level F1</td>
+      </tr>
+      <tr id="ov-merd-merge-details" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <p>EMER 和 MER-OV 主要使用 GPT 归并相近情绪；OV-MERD 进一步提供基于 Emotion Wheel 的归并方法，降低对 GPT API 的依赖。</p>
+        </td>
       </tr>
       <tr id="ov-merd-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
           <em>OV-MER: Towards Open-Vocabulary Multimodal Emotion Recognition.</em> ICML, 2025.
           <a href="https://arxiv.org/abs/2410.01495">论文链接</a> · <a href="https://github.com/zeroQiaoba/AffectGPT">代码与数据</a>。
-          <p><b>数据集构成：</b>与 EMER（2023）和 MER 2024 的 MER-OV 使用相同的 332 个视频样本，但对标注和评测方式进行了改进。最终覆盖 236 种情绪类别，每个样本包含 1–9 个情绪标签，多数为 2–4 个；视频时长主要集中在 1–4 秒。</p>
-          <ul>
-            <li><b>标注：</b>EMER 侧重情绪解释，MER-OV 沿用其开放词汇标签；OV-MERD 通过人类与大模型协作重新整理标注。</li>
-            <li><b>评测：</b>EMER 和 MER-OV 使用集合级 Precision（原文称 Accuracy）与 Recall 的算术平均作为排名指标；OV-MERD 改用集合级 F1（调和平均），更强调准确性与覆盖率的平衡。</li>
-            <li><b>语义匹配：</b>EMER 和 MER-OV 主要使用 GPT 归并相近情绪；OV-MERD 进一步提供基于 Emotion Wheel 的归并方法，降低对 GPT API 的依赖。</li>
-          </ul>
-          <p><b>评测指标：</b>Set-level Precision、Recall 和 F1，其中 F1 为主要指标。</p>
         </td>
       </tr>
     </tbody>
@@ -731,6 +734,9 @@ Emotion Understanding
   );
   window.buildMER2023QwenOption = (
     {% include charts/mer2023-qwen.chart.js %}
+  );
+  window.buildEMERQwenOption = (
+    {% include charts/emer-qwen.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>
