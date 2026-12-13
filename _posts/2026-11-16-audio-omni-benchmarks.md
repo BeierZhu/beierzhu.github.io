@@ -659,9 +659,19 @@ Emotion Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="emer-citation" title="展开或收起引用">EMER (2023)</button></td>
         <td>可解释情绪识别</td>
-        <td>基于 MER 2023 的中文影视片段构建可解释多模态情绪识别任务，要求模型结合视觉、音频和文本线索生成情绪解释，并识别开放词汇情绪标签。</td>
-        <td title="视频片段：332；平均时长：3.78 秒">332</td>
+        <td>基于 MER 2023 的中文影视片段构建，要求模型结合视觉、音频和文本线索生成<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="emer-explanation-details" title="展开或收起 EMER 的情绪解释线索">情绪解释</button>，并识别开放词汇情绪标签。</td>
+        <td title="视频片段：332"><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="emer-duration-details" title="展开或收起 EMER 的平均视频时长">332</button></td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="emer-performance" title="展开或收起 Qwen2.5-Omni-7B 的 EMER 结果图"> Set-level F1 </button></td>
+      </tr>
+      <tr id="emer-explanation-details" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <p>情绪解释涵盖面部表情、身体动作、声学特征及文本语义。</p>
+        </td>
+      </tr>
+      <tr id="emer-duration-details" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <p>平均视频时长为 3.78 秒。</p>
+        </td>
       </tr>
       <tr id="emer-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
@@ -672,9 +682,6 @@ Emotion Understanding
         <td colspan="5">
           Lian et al. <em>Explainable Multimodal Emotion Recognition.</em> arXiv:2306.15401, 2023（2024 年修订）。
           <a href="https://arxiv.org/abs/2306.15401">论文链接</a>。
-          <p><b>数据集构成：</b>从 MER 2023 中选取 332 个中文影视视频片段，包含视频、音频和字幕三种模态。先由 GPT-4V 生成视觉线索描述并经两轮人工校验，再由 GPT-3.5 结合多模态线索消除字幕歧义，构建可解释情绪描述（EMER Description）。平均视频时长为 3.78 秒。</p>
-          <p><b>标注形式：</b>情绪解释涵盖面部表情、身体动作、声学特征及文本语义，并从中提取开放词汇情绪标签。不同于传统六类离散情绪标注，EMER 不限制情绪类别，共有 301 种候选标签，每个样本平均约 3 个标签。</p>
-          <p><b>评测指标：</b>将模型生成的情绪描述转换为开放词汇情绪标签集合，经同义词归并后计算集合级 Accuracy 和 Recall，并以两者的算术平均值 Avg 作为主要排名指标。另提供 BLEU-1、BLEU-4、METEOR 和 ROUGE-L 衡量生成描述与参考描述的文本相似性。</p>
         </td>
       </tr>
       <tr class="benchmark-data-row">
