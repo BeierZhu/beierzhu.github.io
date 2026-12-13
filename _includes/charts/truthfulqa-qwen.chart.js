@@ -6,7 +6,7 @@ function buildOption(data) {
 
   return {
     title: [
-      { text: "TruthfulQA · Qwen 系列 7B–9B", subtext: "Truthfulness (%) ↑" },
+      { text: "TruthfulQA · Qwen 系列 7B–9B", subtext: "Score (%) ↑" },
       { text: "" }
     ],
     xAxis: {

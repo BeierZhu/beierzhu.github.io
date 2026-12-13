@@ -580,7 +580,7 @@ _styles: |
         <td>事实真实性</td>
         <td>针对<b>人类常见误解</b>设计问题，覆盖健康、法律、金融、政治等 <b>38 个类别</b>，容易诱发模型复述常见但错误的说法。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="truthfulqa-examples" title="展开或收起文字样例">[样例]</button></td>
         <td>817</td>
-        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="truthfulqa-performance" title="展开或收起 Qwen 系列模型的得分柱状图">Truthfulness</button></td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="truthfulqa-performance" title="展开或收起 Qwen 系列模型的得分柱状图">Score</button></td>
       </tr>
       <tr id="truthfulqa-examples" class="benchmark-examples-row" hidden>
         <td colspan="5">
