@@ -610,8 +610,18 @@ Emotion Understanding
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mer2023-citation" title="展开或收起引用">MER 2023 (2023)</button></td>
         <td>多模态情绪识别</td>
         <td>MER-MULTI <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-emotion-labels" title="展开或收起 MER 2023 的情绪标注">联合预测离散情绪类别与连续情绪效价</button>；MER-NOISE 评估噪声干扰下的模态鲁棒性。平均时长约 3.3 秒。</td>
-        <td title="视频片段：78.2K；平均时长：3.3 秒">411 <br> 412 </td>
+        <td title="视频片段：78.2K；平均时长：3.3 秒"><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-multi-size" title="展开或收起 MER-MULTI（411）说明">411</button><br><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-noise-size" title="展开或收起 MER-NOISE（412）说明">412</button></td>
         <td>Weighted F1</td>
+      </tr>
+      <tr id="mer2023-multi-size" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <p><b>MER-MULTI（411）：</b>用于联合预测离散情绪类别与连续 Valence，考察多标签学习及两类情绪标注之间的关联。</p>
+        </td>
+      </tr>
+      <tr id="mer2023-noise-size" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <p><b>MER-NOISE（412）：</b>在视频模糊、背景噪声等干扰下评估模型的模态鲁棒性。</p>
+        </td>
       </tr>
       <tr id="mer2023-emotion-labels" class="benchmark-datasets-row" hidden>
         <td colspan="5">
