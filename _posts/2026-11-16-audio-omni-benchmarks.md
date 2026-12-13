@@ -610,7 +610,7 @@ Emotion Understanding
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mer2023-citation" title="展开或收起引用">MER 2023 (2023)</button></td>
         <td>多模态情绪识别</td>
         <td>MER-MULTI <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-emotion-labels" title="展开或收起 MER 2023 的情绪标注">联合预测离散情绪类别与连续情绪效价</button>；MER-NOISE 评估噪声干扰下的模态鲁棒性。平均时长约 3.3 秒。</td>
-        <td title="视频片段：78.2K；平均时长：3.3 秒"><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-multi-size" title="展开或收起 MER-MULTI（411）说明">411</button><br><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-noise-size" title="展开或收起 MER-NOISE（412）说明">412</button></td>
+        <td title="视频片段：78.2K；平均时长：3.3 秒"><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-size-details" title="展开或收起 MER 2023 子集规模和视频来源">823</button></td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mer2023-performance" title="展开或收起 Qwen2.5-Omni-7B 的 MER 2023 F1w 结果">F1w</button></td>
       </tr>
       <tr id="mer2023-performance" class="benchmark-performance-row" hidden>
@@ -618,14 +618,10 @@ Emotion Understanding
           {% include charts/mer2023-qwen.liquid %}
         </td>
       </tr>
-      <tr id="mer2023-multi-size" class="benchmark-datasets-row" hidden>
+      <tr id="mer2023-size-details" class="benchmark-datasets-row" hidden>
         <td colspan="5">
-          <p><b>MER-MULTI（411）：</b>用于联合预测离散情绪类别与连续 Valence，考察多标签学习及两类情绪标注之间的关联。</p>
-        </td>
-      </tr>
-      <tr id="mer2023-noise-size" class="benchmark-datasets-row" hidden>
-        <td colspan="5">
-          <p><b>MER-NOISE（412）：</b>在视频模糊、背景噪声等干扰下评估模型的模态鲁棒性。</p>
+          <p><b>MER-MULTI：</b>411 条；<b>MER-NOISE：</b>412 条。</p>
+          <p>视频主要来源于中文电影和电视剧中的人物情绪表达片段。</p>
         </td>
       </tr>
       <tr id="mer2023-emotion-labels" class="benchmark-datasets-row" hidden>
@@ -637,14 +633,6 @@ Emotion Understanding
         <td colspan="5">
           Lian et al. <em>MER 2023: Multi-label Learning, Modality Robustness, and Semi-Supervised Learning.</em> ACM MM, 2023.
           <a href="https://arxiv.org/abs/2304.08981">论文链接</a>。
-          <p><b>数据集构成：</b>基于 CHEAVD 扩展构建，包含 Train&Val（3,373）、MER-MULTI（411）、MER-NOISE（412）和 MER-SEMI（834 个标注样本及 73,148 个未标注样本），共计 78,178 个视频片段。平均时长约 3.3 秒，视频主要来源于中文电影和电视剧中的人物情绪表达片段。</p>
-          <p><b>标注形式：</b>提供离散与维度情绪标注。离散情绪包括 Neutral、Anger、Happiness、Sadness、Worry 和 Surprise 六类；维度情绪标注为 Valence 连续分数，表示情绪从消极到积极的程度，并非完整的 Valence-Arousal-Dominance（VAD）三维标注。</p>
-          <ul>
-            <li><b>MER-MULTI：</b>联合预测离散情绪类别与连续 Valence，考察多标签学习及两类情绪标注之间的关联。</li>
-            <li><b>MER-NOISE：</b>在视频模糊、背景噪声等干扰下评估模型的模态鲁棒性。</li>
-            <li><b>MER-SEMI：</b>利用 73,148 个未标注视频样本，通过半监督学习提升情绪识别性能。</li>
-          </ul>
-          <p><b>评测指标：</b>F1w（Weighted F1）是按各情绪类别的样本数加权平均各类 F1 分数。MER-MULTI 和 MER-NOISE 使用 Combined Score：F1w − 0.25 × MSE<sub>valence</sub>，综合衡量离散情绪分类与连续效价预测；MER-SEMI 仅评估离散情绪识别，采用 Weighted Average F-score。数据规模和视频时长依据论文 Table 1，情绪类别与标注形式依据论文第 2 页。</p>
         </td>
       </tr>
       <tr class="benchmark-data-row">
