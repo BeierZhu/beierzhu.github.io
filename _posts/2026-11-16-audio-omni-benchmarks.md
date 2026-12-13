@@ -609,9 +609,14 @@ Emotion Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mer2023-citation" title="展开或收起引用">MER 2023 (2023)</button></td>
         <td>多模态情绪识别</td>
-        <td>包含三个评测赛道：MER-MULTI 联合预测离散情绪类别与连续情绪效价；MER-NOISE 评估噪声干扰下的模态鲁棒性；MER-SEMI 利用未标注视频进行半监督情绪识别。</td>
-        <td title="视频片段：78.2K；平均时长：3.3 秒">78.2K</td>
-        <td>Weighted F1 / Combined Score</td>
+        <td>MER-MULTI <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-emotion-labels" title="展开或收起 MER 2023 的情绪标注">联合预测离散情绪类别与连续情绪效价</button>；MER-NOISE 评估噪声干扰下的模态鲁棒性。平均时长约 3.3 秒。</td>
+        <td title="视频片段：78.2K；平均时长：3.3 秒">411 <br> 412 </td>
+        <td>Weighted F1</td>
+      </tr>
+      <tr id="mer2023-emotion-labels" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          <p><b>离散情绪类别：</b>Neutral、Anger、Happiness、Sadness、Worry 和 Surprise 六类。<b>维度情绪：</b>Valence 连续分数，表示情绪从消极到积极的程度。</p>
+        </td>
       </tr>
       <tr id="mer2023-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
