@@ -611,7 +611,12 @@ Emotion Understanding
         <td>多模态情绪识别</td>
         <td>MER-MULTI <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-emotion-labels" title="展开或收起 MER 2023 的情绪标注">联合预测离散情绪类别与连续情绪效价</button>；MER-NOISE 评估噪声干扰下的模态鲁棒性。平均时长约 3.3 秒。</td>
         <td title="视频片段：78.2K；平均时长：3.3 秒"><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-multi-size" title="展开或收起 MER-MULTI（411）说明">411</button><br><button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mer2023-noise-size" title="展开或收起 MER-NOISE（412）说明">412</button></td>
-        <td>Weighted F1</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mer2023-performance" title="展开或收起 Qwen2.5-Omni-7B 的 MER 2023 F1w 结果">F1w</button></td>
+      </tr>
+      <tr id="mer2023-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/mer2023-qwen.liquid %}
+        </td>
       </tr>
       <tr id="mer2023-multi-size" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -735,6 +740,9 @@ Emotion Understanding
   );
   window.buildVideoMmeOmniOption = (
     {% include charts/video-mme-omni.chart.js %}
+  );
+  window.buildMER2023QwenOption = (
+    {% include charts/mer2023-qwen.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>
