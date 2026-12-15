@@ -638,9 +638,17 @@ Emotion Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mer2024-citation" title="展开或收起引用">MER 2024 (2024)</button></td>
         <td>开放词汇情绪识别</td>
-        <td>包含三个评测赛道：MER-SEMI 利用大规模未标注视频进行半监督情绪识别；MER-NOISE 评估音频噪声和图像模糊干扰下的情绪识别鲁棒性；MER-OV 引入开放词汇情绪识别，允许模型自由生成情绪标签。</td>
+        <td>MER-NOISE 评估音频噪声和图像模糊干扰下的情绪识别鲁棒性；MER-OV 引入开放词汇情绪识别。</td>
         <td title="视频片段：120.6K；MER-OV：332；时长：2–16 秒">120.6K</td>
-        <td>WAF / Set-level Accuracy </td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mer2024-performance" title="展开或收起 Qwen2.5-Omni-7B 的 MER 2024 MER-NOISE 结果">Acc / WAF</button></td>
+      </tr>
+      <tr id="mer2024-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          <div class="benchmark-performance-panel">
+            <p><b>Qwen2.5-Omni-7B · MER-NOISE</b></p>
+            <p>Accuracy（Acc）：61.97；Weighted Average F1-score（WAF）：64.36。</p>
+          </div>
+        </td>
       </tr>
       <tr id="mer2024-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
