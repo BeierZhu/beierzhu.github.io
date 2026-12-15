@@ -1,0 +1,3 @@
+[
+  { "model": "Qwen2.5-Omni-7B", "accuracy": 61.97, "waf": 64.36 }
+]
