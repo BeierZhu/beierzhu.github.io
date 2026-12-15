@@ -525,6 +525,32 @@ _styles: |
     </thead>
     <tbody>
       <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="pope-citation" title="展开或收起引用与详细信息">POPE</button></td>
+        <td>2023</td>
+        <td>物体幻觉（Object Hallucination）评测基准，将开放式图像描述中的幻觉转化为 Yes/No 物体存在性判断；通过随机、高频及共现负样本，评估模型是否受数据分布与物体共现先验影响，产生与视觉证据不一致的回答。</td>
+        <td class="benchmark-count-cell">图像：500<br>问题：9K（每种设置 3K）</td>
+        <td class="benchmark-metric-cell">F1 / Accuracy</td>
+      </tr>
+      <tr id="pope-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          Li et al. <em>Evaluating Object Hallucination in Large Vision-Language Models.</em> EMNLP, 2023. arXiv:2305.10355. <a href="https://arxiv.org/abs/2305.10355">论文链接</a> · <a href="https://github.com/RUCAIBox/POPE">官方仓库</a>。
+          <p><b>三种负样本采样策略：</b></p>
+          <table class="benchmark-subtask-table" aria-label="POPE 三种负样本采样策略">
+            <thead>
+              <tr><th scope="col">采样策略</th><th scope="col">中文名称</th><th scope="col">构建方式</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Random</td><td>随机采样</td><td>随机选取当前图像中不存在的物体</td></tr>
+              <tr><td>Popular</td><td>高频采样</td><td>选取在整个数据集中频繁出现、但当前图像中不存在的物体</td></tr>
+              <tr><td>Adversarial</td><td>对抗采样</td><td>选取与图像中真实物体频繁共现、但当前图像中不存在的物体</td></tr>
+            </tbody>
+          </table>
+          <p><b>数据构建：</b>从 MSCOCO 验证集中选取 500 张包含超过 3 个真实物体的图像。每种采样设置下，每张图像构造 6 道 Yes/No 问题，包括 3 道正样本和 3 道负样本；每种设置共 3,000 道问题，三种设置合计 9,000 道。还可借助 SEEM 等自动分割模型，将 POPE 扩展到缺少人工物体标注的数据集。</p>
+          <p><b>评测方法：</b>将物体存在性判断视为二分类任务，采用 Accuracy、Precision、Recall 和 F1 Score 评价，其中 F1 Score 为主要指标；另统计 Yes Ratio（回答 Yes 的比例），用于分析模型的肯定回答偏置。</p>
+          <p><b>主要发现与局限：</b>多模态大模型更容易幻觉出训练数据中的高频物体，以及与图像中真实物体频繁共现的物体。相比基于开放式图像描述的 CHAIR 指标，POPE 对提示词和回答长度的变化更加稳健；但它主要衡量物体存在性判断的忠实性，不涉及物体属性、数量及空间关系等细粒度幻觉，且抗幻觉能力与通用视觉问答能力并不完全一致。</p>
+        </td>
+      </tr>
+      <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hallusionbench-citation" title="展开或收起引用与详细信息">Hallusion<wbr>Bench</button></td>
         <td>2023</td>
         <td>视觉幻觉诊断基准，包含 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务及9个子类别">2 类任务、9 个子类别</button>。通过对比原始图像、人工修改图像及无图像输入，分析模型是否依赖语言先验、忽略视觉证据。问题为 Yes/No 二分类。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
