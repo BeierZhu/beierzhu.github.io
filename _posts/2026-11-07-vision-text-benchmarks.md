@@ -578,6 +578,31 @@ Hallucination & Reliability
     </thead>
     <tbody>
       <tr class="benchmark-data-row">
+        <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="chair-citation" title="展开或收起引用与详细信息">CHAIR (2018)</button></td>
+        <td>图像描述物体幻觉</td>
+        <td>面向开放式图像描述生成的物体幻觉评测指标。结合 MS COCO 实例分割标注与人工参考描述，判断模型是否提及图像中不存在的物体，分别从描述级和物体级衡量幻觉程度。</td>
+        <td class="benchmark-count-cell">图像：500（常用设置）</td>
+        <td class="benchmark-metric-cell">CHAIR<sub>s</sub> ↓<br>CHAIR<sub>i</sub> ↓</td>
+      </tr>
+      <tr id="chair-citation" class="benchmark-citation-row" hidden>
+        <td colspan="5">
+          Rohrbach et al. <em>Object Hallucination in Image Captioning.</em> EMNLP, 2018. <a href="https://aclanthology.org/D18-1437/">论文链接</a> · <a href="https://github.com/LisaAnne/Hallucination">官方仓库</a>。
+          <p><b>数据构建：</b>基于 MS COCO 的 80 个物体类别，将实例分割标注中的物体与人工参考描述中提及的物体取并集，作为图像的真实物体集合。对生成描述进行分词、单复数转换、同义词映射及复合词识别，再将提及的物体映射至对应类别；若该类别不在真实物体集合中，则判定为物体幻觉。</p>
+          <p><b>评测设置：</b>原论文采用 MS COCO Karpathy Test（5,000 张图像）等划分进行评测。多模态大模型评测中常从 MS COCO 2014 验证集随机抽取 500 张图像，并使用提示词 “Please describe this image in detail.” 生成描述。</p>
+          <p><b>评测指标：</b>CHAIR（Caption Hallucination Assessment with Image Relevance）包含两个指标，均为越低越好。CHAIR<sub>s</sub>（Sentence-level）为包含至少一个幻觉物体的描述数占生成描述总数的比例；多句描述仍按一条完整描述统计。CHAIR<sub>i</sub>（Instance-level）为幻觉物体提及次数占全部物体提及次数的比例。</p>
+
+          $$
+          \mathrm{CHAIR}_s=\frac{\text{包含幻觉物体的描述数}}{\text{生成描述总数}}
+          $$
+
+          $$
+          \mathrm{CHAIR}_i=\frac{\text{幻觉物体提及次数}}{\text{全部物体提及次数}}
+          $$
+
+          <p><b>局限性：</b>评测范围受限于 MS COCO 的 80 个物体类别及预定义同义词表，无法直接评估属性、数量和空间关系等其他类型的幻觉。此外，生成长度可能影响幻觉率，跨模型比较时需注意控制生成长度。</p>
+        </td>
+      </tr>
+      <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="pope-citation" title="展开或收起引用与详细信息">POPE (2023)</button></td>
         <td>物体幻觉</td>
         <td>物体幻觉（Object Hallucination）评测基准，将开放式图像描述中的幻觉转化为 Yes/No 物体存在性判断；通过随机、高频及共现负样本，评估模型是否受数据分布与物体共现先验影响，产生与视觉证据不一致的回答。</td>
