@@ -16,11 +16,12 @@ document.querySelectorAll(".benchmark-citation-toggle").forEach((button) => {
 // and explanatory text, rather than exposing a second disclosure control.
 document.querySelectorAll(".benchmark-examples-toggle").forEach((button) => {
   const benchmarkRow = button.closest("tr");
-  const nameButton = benchmarkRow?.querySelector(".benchmark-citation-toggle");
+  // The production minifier does not accept the ?. operator.
+  const nameButton = benchmarkRow && benchmarkRow.querySelector(".benchmark-citation-toggle");
   const citationRow = nameButton && document.getElementById(nameButton.getAttribute("aria-controls"));
   const exampleRow = document.getElementById(button.getAttribute("aria-controls"));
-  const detailCell = citationRow?.querySelector("td");
-  const exampleCell = exampleRow?.querySelector("td");
+  const detailCell = citationRow && citationRow.querySelector("td");
+  const exampleCell = exampleRow && exampleRow.querySelector("td");
   if (!detailCell || !exampleCell) return;
 
   const examples = document.createElement("section");

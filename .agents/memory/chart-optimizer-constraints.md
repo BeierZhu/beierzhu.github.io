@@ -25,7 +25,7 @@ Single-series bar output from the optimizer differs from grouped output: it sets
 
 **Why:** The user noticed that vision and audio charts with the same orange as the text-only post had different bar widths and square tops; the cause was the rendering path, not the builders.
 
-**How to apply:** For a new single-color comparison chart, use the native layout and the text-only builders' `28%` width, `[3, 3, 0, 0]` radius and two-line `Qwen\n…` model labels. Only grouped multi-model charts remain on `Atta.render`.
+**How to apply:** For a new single-color comparison chart, use the native layout and the text-only builders' `28%` width, `[3, 3, 0, 0]` radius and two-line `Qwen\n…` model labels. Grouped multi-color charts stay on `Atta.render` (the native adapter would lose its automatic layout and font); they get rounded tops from `data-chart-bar-radius`, which redraws the bar paths and keeps doing so after redraws.
 
 `Atta.render` also registers Atta's own font for the whole page. Native-layout charts request that font but otherwise fall back to the browser default, so their typeface can change after any `Atta.render` chart is opened.
 

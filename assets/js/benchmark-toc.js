@@ -29,7 +29,9 @@
     if (!citationId) return;
     button.id = button.id || citationId.replace(/-citation$/, "") + "-benchmark";
     const name = button.cloneNode(true);
-    name.querySelector(".benchmark-publication-year")?.remove();
+    // The production minifier does not accept the ?. operator.
+    const year = name.querySelector(".benchmark-publication-year");
+    if (year) year.remove();
     const entry = { id: button.id, name: name.textContent.trim() };
     if (!sections.has(heading.id)) sections.set(heading.id, []);
     sections.get(heading.id).push(entry);
@@ -37,10 +39,11 @@
 
   toc.querySelectorAll('a[href^="#"]').forEach((link) => {
     const entries = sections.get(decodeURIComponent(link.hash.slice(1)));
-    if (!entries?.length) {
+    if (!entries || !entries.length) {
       // A parent section (its sub-sections hold the benchmarks): number only.
       const parent = link.textContent.trim().match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/);
-      if (parent && link.closest("li")?.querySelector("ul")) {
+      const item = link.closest("li");
+      if (parent && item && item.querySelector("ul")) {
         const number = document.createElement("span");
         number.className = "benchmark-toc-num";
         number.textContent = parent[1];

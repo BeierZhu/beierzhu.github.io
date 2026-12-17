@@ -59,6 +59,31 @@
 
   let chartRequested = false;
 
+  // Atta.render forces square bar tops. For a chart that sets
+  // data-chart-bar-radius, redraw each bar's path with rounded top corners,
+  // including after the chart redraws for a resize, theme change or animation.
+  const plainBar = /^M([-\d.e]+)[ ,]([-\d.e]+)l([\d.e]+)[ ,]0l0[ ,]-([\d.e]+)l-[\d.e]+[ ,]0Z$/;
+
+  function roundBarTops(container, radius) {
+    const apply = () => {
+      container.querySelectorAll("svg path").forEach((path) => {
+        const match = plainBar.exec(path.getAttribute("d") || "");
+        if (!match) return;
+        const width = Number(match[3]);
+        const height = Number(match[4]);
+        // Skip the 12 px legend markers and anything too small to be a bar.
+        if (width < 16 || height < 2) return;
+        const r = Math.min(radius, height, width / 2);
+        path.setAttribute("d", "M" + match[1] + " " + match[2] + "l" + width + " 0l0 -" + (height - r) +
+          "a" + r + " " + r + " 0 0 0 -" + r + " -" + r + "l-" + (width - 2 * r) + " 0a" + r + " " + r + " 0 0 0 -" + r + " " + r + "Z");
+      });
+    };
+    new MutationObserver(apply).observe(container, {
+      subtree: true, childList: true, attributes: true, attributeFilter: ["d"],
+    });
+    apply();
+  }
+
   // The browser's first chart drawing is several times slower than later ones.
   // Draw one chart off-screen and discard it, so the first chart a reader opens
   // draws as quickly as the rest. Atta.render is not rehearsed: it would also
@@ -169,6 +194,7 @@
           runtime,
           engine,
         });
+        if (container.dataset.chartBarRadius) roundBarTops(container, Number(container.dataset.chartBarRadius));
         handle.setTheme(chartTheme());
         status.hidden = true;
       })().catch((error) => {
