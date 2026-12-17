@@ -20,3 +20,15 @@ Single-series bar output from the optimizer differs from grouped output: it sets
 **Why:** The C-Eval chart (single series) shipped with model names sitting inside the bars while the grouped BBH/TriviaQA charts looked fine; a passing geometry check plus an unexamined screenshot let it through.
 
 **How to apply:** Force `onZero: false, inside: false` on x-axis labels/ticks in the native adapter, and verify every category label's top is below the zero-line pixel for each chart form, not only bar geometry.
+
+`Atta.render` replaces a single-series bar chart's geometry and some label settings: bars become 60% wide capped at 48 px with square tops, and a builder's label rotation is dropped. Single-color charts that must look like the text-only post's charts therefore have to opt into the native layout (`data-chart-layout="overlap"`); editing the builder alone has no effect.
+
+**Why:** The user noticed that vision and audio charts with the same orange as the text-only post had different bar widths and square tops; the cause was the rendering path, not the builders.
+
+**How to apply:** For a new single-color comparison chart, use the native layout and the text-only builders' `28%` width, `[3, 3, 0, 0]` radius and two-line `Qwen\n…` model labels. Only grouped multi-model charts remain on `Atta.render`.
+
+`Atta.render` also registers Atta's own font for the whole page. Native-layout charts request that font but otherwise fall back to the browser default, so their typeface can change after any `Atta.render` chart is opened.
+
+**Why:** The native path never loads the font; only `Atta.render` does.
+
+**How to apply:** Never call `Atta.render` in background warm-up or other hidden work, or every native chart on the page changes typeface.

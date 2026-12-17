@@ -7,17 +7,14 @@ function buildOption(data) {
   return {
     title: [
       { text: "MME · 五个模型的 Score 对比", subtext: "汇总分数，按原始精度显示" },
-      { text: "模型顺序及分数按用户提供的数据排列" }
+      { text: "" }
     ],
     xAxis: {
       type: "category",
       data: data.map(function (row) { return row.model; }),
       axisLabel: {
-        onZero: false,
-        inside: false,
-        rotate: 20
-      },
-      axisTick: { onZero: false, inside: false }
+        formatter: function (name) { return name.replace(/^Qwen-?/, "Qwen\n"); }
+      }
     },
     yAxis: {
       type: "value",
@@ -38,7 +35,7 @@ function buildOption(data) {
       {
         name: "Score",
         type: "bar",
-        barWidth: "32%",
+        barWidth: "28%",
         data: data.map(function (row) { return row.score; }),
         itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
         label: {

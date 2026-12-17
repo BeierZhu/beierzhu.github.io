@@ -1,38 +1,8 @@
 // Keep Atta's theme, but restore the intentional same-position bar overlay.
 // This path is opt-in; existing benchmark charts continue using Atta.render.
+// benchmark-performance.js loads the chart engine and passes it in.
 (() => {
-  let enginePromise;
-
-  function loadEngine(container) {
-    if (window.echarts) return Promise.resolve(window.echarts);
-    if (enginePromise) return enginePromise;
-    enginePromise = new Promise((resolve, reject) => {
-      const script = document.createElement("script");
-      script.src = container.dataset.chartEngineUrl;
-      script.integrity = container.dataset.chartEngineIntegrity;
-      script.crossOrigin = "anonymous";
-      const timer = setTimeout(() => fail("Chart engine load timed out"), 15000);
-      function fail(message) {
-        clearTimeout(timer);
-        script.remove();
-        reject(new Error(message));
-      }
-      script.onload = () => {
-        clearTimeout(timer);
-        if (window.echarts) resolve(window.echarts);
-        else fail("Chart engine did not initialize");
-      };
-      script.onerror = () => fail("Chart engine failed to load");
-      document.head.append(script);
-    }).catch((error) => {
-      enginePromise = null;
-      throw error;
-    });
-    return enginePromise;
-  }
-
-  window.renderBenchmarkOverlapChart = async ({ el, data, builder, theme, runtime }) => {
-    const engine = await loadEngine(el);
+  window.renderBenchmarkOverlapChart = async ({ el, data, builder, theme, runtime, engine }) => {
     const chart = engine.init(el, null, { renderer: "svg" });
     let currentData = data;
     let currentTheme = theme;

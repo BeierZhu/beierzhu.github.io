@@ -1,41 +1,128 @@
 (() => {
-  let runtimePromise;
+  const charts = [...document.querySelectorAll(".benchmark-performance-row [data-benchmark-chart]")];
+  if (!charts.length) return;
 
-  function loadRuntime(container) {
-    if (window.AttaChartPreview) return Promise.resolve(window.AttaChartPreview);
-    if (runtimePromise) return runtimePromise;
+  const scriptLoads = new Map();
 
-    runtimePromise = new Promise((resolve, reject) => {
-      const script = document.createElement("script");
-      script.src = container.dataset.runtimeUrl;
-      script.integrity = container.dataset.runtimeIntegrity;
-      script.crossOrigin = "anonymous";
-      const timer = setTimeout(() => {
-        script.remove();
-        reject(new Error("Chart runtime load timed out"));
-      }, 15000);
-      script.onload = () => {
-        clearTimeout(timer);
-        if (window.AttaChartPreview) resolve(window.AttaChartPreview);
-        else reject(new Error("Chart runtime did not initialize"));
-      };
-      script.onerror = () => {
-        clearTimeout(timer);
-        script.remove();
-        reject(new Error("Chart runtime failed to load"));
-      };
-      document.head.append(script);
-    }).catch((error) => {
-      runtimePromise = null;
-      throw error;
+  // Load each script once per page. A later request reuses the in-flight or
+  // finished load; a failed load is forgotten so the next attempt retries.
+  function loadScript(url, integrity, globalName) {
+    if (window[globalName]) return Promise.resolve(window[globalName]);
+    if (!scriptLoads.has(url)) {
+      const load = new Promise((resolve, reject) => {
+        const script = document.createElement("script");
+        script.src = url;
+        script.integrity = integrity;
+        script.crossOrigin = "anonymous";
+        script.onload = () => {
+          if (window[globalName]) resolve(window[globalName]);
+          else reject(new Error(globalName + " did not initialize"));
+        };
+        script.onerror = () => {
+          script.remove();
+          reject(new Error("Failed to load " + url));
+        };
+        document.head.append(script);
+      });
+      load.catch(() => scriptLoads.delete(url));
+      scriptLoads.set(url, load);
+    }
+    return scriptLoads.get(url);
+  }
+
+  // The Atta runtime styles every chart; native-layout charts also draw with
+  // the chart engine. Download both in parallel rather than one after the other.
+  function loadLibraries(container) {
+    const runtime = loadScript(container.dataset.runtimeUrl, container.dataset.runtimeIntegrity, "AttaChartPreview");
+    const engine = container.dataset.chartLayout === "overlap" ?
+      loadScript(container.dataset.chartEngineUrl, container.dataset.chartEngineIntegrity, "echarts") :
+      null;
+    return Promise.all([runtime, engine]);
+  }
+
+  function withTimeout(promise, ms, message) {
+    let timer;
+    const timeout = new Promise((_, reject) => {
+      timer = setTimeout(() => reject(new Error(message)), ms);
     });
+    return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
+  }
 
-    return runtimePromise;
+  function whenIdle(callback) {
+    if ("requestIdleCallback" in window) requestIdleCallback(callback, { timeout: 2000 });
+    else setTimeout(callback, 200);
   }
 
   function chartTheme() {
     return document.documentElement.dataset.theme === "dark" ? "AttaDark" : "AttaLight";
   }
+
+  let chartRequested = false;
+
+  // The browser's first chart drawing is several times slower than later ones.
+  // Draw one chart off-screen and discard it, so the first chart a reader opens
+  // draws as quickly as the rest. Atta.render is not rehearsed: it would also
+  // install Atta's own font for every chart on the page.
+  async function rehearse(container, runtime, engine) {
+    if (chartRequested || !engine || !window.renderBenchmarkOverlapChart) return;
+    const stage = document.createElement("div");
+    stage.setAttribute("aria-hidden", "true");
+    stage.style.cssText = "position:fixed;left:-10000px;top:0;width:640px;height:430px;visibility:hidden;pointer-events:none;";
+    document.body.append(stage);
+    try {
+      const handle = await window.renderBenchmarkOverlapChart({
+        el: stage,
+        data: JSON.parse(document.getElementById(container.dataset.chartData).textContent),
+        builder: window[container.dataset.chartBuilder],
+        theme: chartTheme(),
+        runtime,
+        engine,
+      });
+      handle.dispose();
+    } finally {
+      stage.remove();
+    }
+  }
+
+  // Fetch and initialize the chart libraries in the background so that opening
+  // a chart only has to draw it.
+  let warmedUp = false;
+  function warmUp() {
+    if (warmedUp) return;
+    warmedUp = true;
+    const container = charts.find((chart) => chart.dataset.chartLayout === "overlap") || charts[0];
+    loadLibraries(container)
+      .then(([runtime, engine]) => whenIdle(() => rehearse(container, runtime, engine).catch(() => {})))
+      .catch(() => {
+        // Opening a chart retries the download and reports any failure.
+      });
+  }
+
+  function scheduleWarmUp() {
+    const connection = navigator.connection;
+    if (connection && (connection.saveData || /2g$/.test(connection.effectiveType || ""))) return;
+    let scheduled = false;
+    const schedule = () => {
+      if (scheduled) return;
+      scheduled = true;
+      whenIdle(warmUp);
+    };
+    // Let the page's own content finish first, so the chart libraries neither
+    // compete with it for bandwidth nor hold back the load event.
+    if (document.readyState === "complete") schedule();
+    else {
+      window.addEventListener("load", schedule, { once: true });
+      // Do not wait indefinitely for a stalled third-party resource.
+      setTimeout(schedule, 10000);
+    }
+  }
+
+  document.querySelectorAll(".benchmark-performance-toggle").forEach((button) => {
+    // Pointing at or focusing a chart button starts the download immediately.
+    button.addEventListener("pointerenter", warmUp, { once: true });
+    button.addEventListener("focus", warmUp, { once: true });
+  });
+  scheduleWarmUp();
 
   document.querySelectorAll(".benchmark-performance-row").forEach((row) => {
     row.querySelectorAll("[data-benchmark-chart]").forEach((container) => {
@@ -44,7 +131,8 @@
     const data = JSON.parse(document.getElementById(container.dataset.chartData).textContent);
     const valueKey = container.dataset.chartValueKey || "em";
     const metric = container.dataset.chartMetric || "EM";
-    const valueSuffix = container.dataset.chartValueSuffix ?? "%";
+    // The production minifier does not accept the ?? operator.
+    const valueSuffix = container.dataset.chartValueSuffix !== undefined ? container.dataset.chartValueSuffix : "%";
     const displayKey = container.dataset.chartDisplayKey;
     const decimals = container.dataset.chartDecimals;
     let handle;
@@ -61,11 +149,14 @@
         return;
       }
       if (pending) return;
+      chartRequested = true;
       status.hidden = false;
       status.textContent = "正在加载图表…";
 
       pending = (async () => {
-        const runtime = await loadRuntime(container);
+        // The timeout limits this attempt only; the download keeps going, and
+        // reopening the chart reuses it.
+        const [runtime, engine] = await withTimeout(loadLibraries(container), 15000, "Chart libraries load timed out");
         await new Promise(requestAnimationFrame);
         if (row.hidden) return;
         const renderChart = container.dataset.chartLayout === "overlap" ?
@@ -76,6 +167,7 @@
           builder: window[container.dataset.chartBuilder],
           theme: chartTheme(),
           runtime,
+          engine,
         });
         handle.setTheme(chartTheme());
         status.hidden = true;

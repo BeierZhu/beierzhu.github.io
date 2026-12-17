@@ -293,8 +293,9 @@ jekyll-minifier:
   exclude:
     - "robots.txt"
     - "assets/js/search/*.js"
-    # Preserve the chart runtime's bytes for the browser's integrity check.
+    # Preserve the chart runtime's and engine's bytes for the browser's integrity check.
     - "assets/js/atta-chart-preview.c6b800258f92.js"
+    - "assets/js/echarts-5.5.0.min.js"
   uglifier_args:
     harmony: true
 

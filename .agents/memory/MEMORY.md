@@ -5,3 +5,5 @@
 - [Benchmark blog style](benchmark-blog-style.md) — 用户认可简洁对比表格及按需展开补充信息的呈现方式，后续条目沿用此风格。
 - [Chart optimizer constraints](chart-optimizer-constraints.md) — Atta can overwrite overlap geometry and return frozen nested arrays; verify actual bars, not only builder options.
 - [Kramdown display math](kramdown-math-blocks.md) — multi-line $$ blocks need blank lines around them or they render as small inline math.
+- [Chart loading](chart-loading.md) — chart libraries are self-hosted and warmed up after page load for readers in China; the dev preview serves them uncompressed.
+- [Production build JS syntax](production-build-js.md) — the production minifier rejects ?? and ?. and aborts the whole build; the dev preview hides this.

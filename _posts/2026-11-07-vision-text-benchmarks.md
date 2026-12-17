@@ -1785,4 +1785,5 @@ Video Understanding
     {% include charts/mme-qwen-score.chart.js %}
   );
 </script>
+<script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/benchmark-performance.js' | relative_url }}" defer></script>
