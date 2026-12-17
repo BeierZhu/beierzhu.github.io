@@ -1,0 +1,23 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="mme-qwen-score-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="MME Score：Qwen-VL-Chat 1884.55，Qwen2-VL-7B 2329.91，Qwen2.5-VL-7B 2254，Qwen3-VL-8B 2363.84，Qwen3.5-9B 2336.89。"
+    data-benchmark-chart
+    data-chart-builder="buildMMEQwenScoreOption"
+    data-chart-data="mme-qwen-score-data"
+    data-chart-value-key="score"
+    data-chart-display-key="scoreDisplay"
+    data-chart-metric="MME Score"
+    data-chart-value-suffix=""
+    data-chart-engine-url="{{ site.third_party_libraries.echarts.url.js.library }}"
+    data-chart-engine-integrity="{{ site.third_party_libraries.echarts.integrity.js.library }}"
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="mme-qwen-score-data">
+    {% include charts/mme-qwen-score.chart.json %}
+  </script>
+</div>

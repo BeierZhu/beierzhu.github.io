@@ -45,6 +45,7 @@
     const valueKey = container.dataset.chartValueKey || "em";
     const metric = container.dataset.chartMetric || "EM";
     const valueSuffix = container.dataset.chartValueSuffix ?? "%";
+    const displayKey = container.dataset.chartDisplayKey;
     const decimals = container.dataset.chartDecimals;
     let handle;
     let pending;
@@ -83,8 +84,9 @@
         status.hidden = false;
         status.textContent = "图表加载失败，请收起后重试。模型 " + metric + "：" +
           data.map((item) => item.model + " " +
-            (decimals !== undefined ? Number(item[valueKey]).toFixed(Number(decimals)) :
-              (Number.isInteger(item[valueKey]) ? item[valueKey].toFixed(1) : String(item[valueKey]))) + valueSuffix).join("；");
+            (displayKey && item[displayKey] != null ? item[displayKey] :
+              (decimals !== undefined ? Number(item[valueKey]).toFixed(Number(decimals)) :
+                (Number.isInteger(item[valueKey]) ? item[valueKey].toFixed(1) : String(item[valueKey])))) + valueSuffix).join("；");
       }).finally(() => {
         pending = null;
       });

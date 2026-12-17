@@ -142,9 +142,25 @@ General Visual Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mme-citation" title="展开或收起引用">MME (2023)</button></td>
         <td>感知与认知</td>
-        <td>包含<b>感知和认知</b>两大维度、共 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mme-subtasks" title="展开或收起14项子任务">14 项子任务</button>。所有题目均采用 <b>Yes/No 二分类</b>形式，每张图像对应一正一负两道问题，最终以汇总分数 <b>Score</b> 衡量模型表现。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mme-examples" title="展开或收起MME文字样例">[样例]</button></td>
+        <td>包含<b>感知和认知</b>两大维度、共 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mme-subtasks" title="展开或收起14项子任务">14 项任务</button>。每张图像对应正负两道问题（Yes or No），以汇总分数测评。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mme-examples" title="展开或收起MME文字样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：1.2K<br>问题：2.4K</td>
-        <td class="benchmark-metric-cell">Score</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mme-score-details" title="展开或收起 MME Score 说明、模型结果图和最高分表">Score</button></td>
+      </tr>
+      <tr id="mme-score-details" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          <p>最终得分为 Accuracy 与 Accuracy+ 的总和（Score = Accuracy + Accuracy+，Sum）；Accuracy 是单题准确率，Accuracy+ 是同一图像对应两题均答对的比例。</p>
+          {% include charts/mme-qwen-score.liquid %}
+          <table class="benchmark-subtask-table" aria-label="MME 各评测维度的最高分">
+            <thead>
+              <tr><th scope="col">评测维度</th><th scope="col">子任务数量</th><th scope="col">最高分</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Perception（感知）</td><td>10</td><td>2,000</td></tr>
+              <tr><td>Cognition（认知）</td><td>4</td><td>800</td></tr>
+              <tr><td>Overall（合计）</td><td>14</td><td>2,800</td></tr>
+            </tbody>
+          </table>
+        </td>
       </tr>
       <tr id="mme-subtasks" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -189,17 +205,6 @@ General Visual Understanding
       <tr id="mme-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
           Fu et al. <em>MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models.</em> arXiv:2306.13394, 2023。<a href="https://arxiv.org/abs/2306.13394">论文链接</a>。
-          <p>最终得分为 Accuracy 与 Accuracy+ 的总和（Score = Accuracy + Accuracy+，Sum）；Accuracy 是单题准确率，Accuracy+ 是同一图像对应两题均答对的比例。</p>
-          <table class="benchmark-subtask-table" aria-label="MME 各评测维度的最高分">
-            <thead>
-              <tr><th scope="col">评测维度</th><th scope="col">子任务数量</th><th scope="col">最高分</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Perception（感知）</td><td>10</td><td>2,000</td></tr>
-              <tr><td>Cognition（认知）</td><td>4</td><td>800</td></tr>
-              <tr><td>Overall（合计）</td><td>14</td><td>2,800</td></tr>
-            </tbody>
-          </table>
         </td>
       </tr>
       <tr id="mme-examples" class="benchmark-examples-row" hidden>
@@ -1775,4 +1780,9 @@ Video Understanding
 
 <script src="{{ '/assets/js/benchmark-citations.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/benchmark-toc.js' | relative_url }}" defer></script>
+<script>
+  window.buildMMEQwenScoreOption = (
+    {% include charts/mme-qwen-score.chart.js %}
+  );
+</script>
 <script src="{{ '/assets/js/benchmark-performance.js' | relative_url }}" defer></script>

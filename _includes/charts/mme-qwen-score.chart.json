@@ -1,0 +1,7 @@
+[
+  { "model": "Qwen-VL-Chat", "score": 1884.55, "scoreDisplay": "1884.55" },
+  { "model": "Qwen2-VL-7B", "score": 2329.91, "scoreDisplay": "2329.91" },
+  { "model": "Qwen2.5-VL-7B", "score": 2254, "scoreDisplay": "2254" },
+  { "model": "Qwen3-VL-8B", "score": 2363.84, "scoreDisplay": "2363.84" },
+  { "model": "Qwen3.5-9B", "score": 2336.89, "scoreDisplay": "2336.89" }
+]
