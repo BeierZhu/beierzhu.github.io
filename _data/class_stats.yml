@@ -18,12 +18,12 @@
   - name: Token Pruning
     count: 1
 - supclass: Diffusion Models
-  total: 11
+  total: 13
   classes:
   - name: Diffusion Theory
     count: 4
   - name: Image Generation
-    count: 5
+    count: 7
   - name: Video Generation
     count: 2
 - supclass: Learning Foundations

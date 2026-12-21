@@ -1,3 +1,29 @@
+@inproceedings{tan2027routerepa,
+  title         = {RouteREPA: Routed Representation Alignment for Just Image Transformers},
+  author        = {Yi Tan and Beier Zhu and Sirui Chen and Cheng Chen and Xingyu Zhu and Yuan Zhou and Zhenshan Tan and Tianrun Chen and Hanwang Zhang},
+  booktitle     = {International Conference on Learning Representations},
+  abbr          = {ICLR},
+  year          = {2027},
+  arxiv         = {2611.02941},
+  class         = {Image Generation},
+  supclass      = {Diffusion Models},
+  bibtex_show   = {true},
+  abstract      = {Representation alignment (REPA) is widely used to accelerate the training of latent-space diffusion transformers (DiTs). However, applying it to pixel-space models such as Just Image Transformers (JiT) is challenging. Our analysis reveals a pronounced representation conflict between discriminative alignment and pixel-space generation. Compared with its latent counterpart, JiT learns representations that are substantially less aligned with DINOv2. Applying REPA to JiT consistently reduces the reconstructability of its intermediate representations, whereas this effect is not observed in Latent JiT. We attribute this conflict to JiT directly reconstructing pixels, which requires its representations to hierarchically encode discriminative semantics and reconstruction-relevant visual information across network depths. To address these challenges, we propose Routed Representation Alignment (RouteREPA), which uses lightweight, representation-dependent routers to adaptively route task-oriented representations for alignment and generation. We further apply routing across multiple network depths to accommodate their depth-dependent representation requirements. Extensive experiments on ImageNet-1K at 256x256 resolution show that RouteREPA consistently improves JiT across model scales and training budgets, outperforming standard REPA. On JiT-H/16, RouteREPA further surpasses PixelREPA using only one-third of its training epochs without classifier-free guidance.}
+}
+
+@inproceedings{tan2027unlocking,
+  title         = {Unlocking the Potential of Contrastive Regularization for Diffusion Transformer Training},
+  author        = {Yi Tan and Beier Zhu and Sirui Chen and Yunzhe Lin and Yuan Zhou and Cheng Chen and Xingyu Zhu and Tianrun Chen and Yanbin Hao and Hanwang Zhang},
+  booktitle     = {International Conference on Learning Representations},
+  abbr          = {ICLR},
+  year          = {2027},
+  arxiv         = {2611.02921},
+  class         = {Image Generation},
+  supclass      = {Diffusion Models},
+  bibtex_show   = {true},
+  abstract      = {Representation regularization has emerged as an effective way to improve diffusion transformer training. Yet one of the most canonical regularizers--InfoNCE-style contrastive learning--remains largely underexplored in this setting. We naturally ask a question: can standard contrastive learning serve as an effective regularizer for diffusion transformers? Surprisingly, we find that naive InfoNCE regularization brings only marginal gains. Our analysis reveals that the objective is easily dominated by a shortcut: near-orthogonal noise components in diffusion inputs provide a bypass for enlarging negative-pair distances while weakening positive-pair alignment, especially at high noise levels. To unlock the benefit of contrastive regularization, we propose Clean Representation-ANchored Contrastive (CRAN) regularization. Specifically, CRAN anchors contrastive dispersion with clean-sample representation distances, transferring clean relational semantic structure to noisy diffusion representations to suppress the noise shortcut. Extensive experiments on ImageNet show that CRAN consistently improves diffusion transformer training across model scales and training budgets, outperforming internal feature-alignment and dispersive regularization baselines while matching external DINO-guided REPA. These results re-establish InfoNCE-based contrastive learning as an effective regularizer for diffusion training, once its noise-driven over-dispersion is properly constrained.}
+}
+
 @inproceedings{han2027mer,
   title         = {MER-R1: Multimodal Emotion Reasoning via Slow-Fast Thinking Synergy},
   author        = {Zhiyuan Han and Beier Zhu and Wenwen Tong and Chengwei Qin and Hewei Guo and Lewei Lu and Zheng Lian and Xun Yang},
