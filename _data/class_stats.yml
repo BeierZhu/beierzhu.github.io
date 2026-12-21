@@ -1,8 +1,8 @@
 - supclass: LLMs & VLMs
-  total: 22
+  total: 24
   classes:
   - name: Affective Intelligence
-    count: 4
+    count: 5
   - name: Agent
     count: 3
   - name: Hallucination Mitigation
@@ -15,6 +15,8 @@
     count: 6
   - name: Safety
     count: 2
+  - name: Token Pruning
+    count: 1
 - supclass: Diffusion Models
   total: 11
   classes:
@@ -25,12 +27,14 @@
   - name: Video Generation
     count: 2
 - supclass: Learning Foundations
-  total: 11
+  total: 12
   classes:
   - name: Generalization & Robustness
     count: 4
   - name: Imbalanced & Fair Learning
     count: 7
+  - name: Knowledge Distillation
+    count: 1
 - supclass: Others
   total: 9
   classes:
