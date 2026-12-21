@@ -219,11 +219,11 @@ General Visual Understanding
         <td>感知与推理</td>
         <td>包含<b>感知和推理</b>两大维度，<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmbench-dimensions" title="展开或收起20个评测维度">20 个评测维度</button>，提供中英文两个版本。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmbench-examples" title="展开或收起MMBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：3.2K<br>问题：3.2K</td>
-        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmbench-chart-details" title="展开或收起 MMBench 普通 Accuracy 与 CircularEval Accuracy 对比图">Accuracy</button></td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmbench-chart-details" title="展开或收起 MMBench 英文版与中文版 CircularEval Accuracy 对比图">CircularEval Accuracy</button></td>
       </tr>
       <tr id="mmbench-chart-details" class="benchmark-performance-row" hidden>
         <td colspan="5">
-          <p>每个模型依次显示普通 Accuracy 和 CircularEval Accuracy。</p>
+          <p>每个模型依次显示英文版和中文版的 CircularEval Accuracy</p>
           <p><b>评测方法：</b>CircularEval 将一道含 N 个选项的问题循环移位为 N 种顺序；模型须在所有轮次都答对，该题才计为正确。自由文本回答无法直接提取选项时，使用 GPT-4 匹配对应选项，以减少严格字符串匹配造成的误判。</p>
           {% include charts/mmbench-qwen.liquid %}
         </td>
