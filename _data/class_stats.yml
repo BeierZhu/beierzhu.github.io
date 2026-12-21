@@ -16,14 +16,12 @@
   - name: Safety
     count: 2
 - supclass: Diffusion Models
-  total: 12
+  total: 11
   classes:
   - name: Diffusion Theory
     count: 4
   - name: Image Generation
     count: 5
-  - name: Motion Generation
-    count: 1
   - name: Video Generation
     count: 2
 - supclass: Learning Foundations
@@ -34,11 +32,13 @@
   - name: Imbalanced & Fair Learning
     count: 7
 - supclass: Others
-  total: 8
+  total: 9
   classes:
   - name: Face Alignment
     count: 1
   - name: Image Clustering
+    count: 1
+  - name: Motion Generation
     count: 1
   - name: Point Cloud
     count: 1
