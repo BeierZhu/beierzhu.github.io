@@ -1,0 +1,37 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="scienceqa-qwen-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="ScienceQA Accuracy：Qwen-VL-Chat 63.38，Qwen2-VL-7B 85.85，Qwen2.5-VL-7B 88.59，Qwen3-VL-8B 92.78，Qwen3.5-9B 94.06。"
+    data-benchmark-chart
+    data-chart-builder="buildScienceQAOption"
+    data-chart-data="scienceqa-qwen-data"
+    data-chart-value-key="accuracy"
+    data-chart-metric="Accuracy"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-engine-url="{{ '/assets/js/echarts-5.5.0.min.js' | relative_url }}"
+    data-chart-engine-integrity="sha256-QvgynZibb2U53SsVu98NggJXYqwRL7tg3FeyfXvPOUY="
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="scienceqa-qwen-data">
+    {% include charts/scienceqa-qwen.chart.json %}
+  </script>
+  <table class="benchmark-subtask-table" aria-label="ScienceQA 各模型 Accuracy">
+    <caption>ScienceQA Accuracy</caption>
+    <thead>
+      <tr><th scope="col">模型</th><th scope="col">Accuracy</th></tr>
+    </thead>
+    <tbody>
+      {% assign scienceqa_models = "Qwen-VL-Chat|Qwen2-VL-7B|Qwen2.5-VL-7B|Qwen3-VL-8B|Qwen3.5-9B" | split: "|" %}
+      {% assign scienceqa_accuracy = "63.38|85.85|88.59|92.78|94.06" | split: "|" %}
+      {% for model in scienceqa_models %}
+      {% assign index = forloop.index0 %}
+      <tr><th scope="row">{{ model }}</th><td>{{ scienceqa_accuracy[index] }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
