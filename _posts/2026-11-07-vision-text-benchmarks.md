@@ -388,9 +388,14 @@ General Visual Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmstar-citation" title="展开或收起引用">MMStar (2024)</button></td>
         <td>依赖视觉的综合能力</td>
-        <td>从现有多模态基准收集候选样本，减少无需图像即可作答的问题及训练数据泄漏。包含<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmstar-dimensions" title="展开或收起6大核心能力与18个细分维度">6 大核心能力与 18 个细分维度</button>。</td>
+        <td>从现有多模态基准收集候选样本，减少无需图像即可作答的问题数据泄漏。包含<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmstar-dimensions" title="展开或收起6大核心能力与18个细分维度">6 大核心能力与 18 个细分维度</button>。</td>
         <td class="benchmark-count-cell">样本：1.5K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmstar-chart-details" title="展开或收起 MMStar Accuracy 图表">Accuracy</button></td>
+      </tr>
+      <tr id="mmstar-chart-details" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/mmstar-qwen.liquid %}
+        </td>
       </tr>
       <tr id="mmstar-dimensions" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -413,9 +418,6 @@ General Visual Understanding
       <tr id="mmstar-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
           Chen et al. <em>Are We on the Right Way for Evaluating Large Vision-Language Models?</em> arXiv:2403.20330, 2024. <a href="https://arxiv.org/abs/2403.20330">论文链接</a>。
-          <p><b>数据构建：</b>从 MMBench、SEED-Bench、MMMU、ScienceQA、AI2D 和 MathVista 收集 22,401 条候选样本，经 8 个 LLM 检查器过滤后保留 11,607 条，再结合 16 个 LVLM 的答题表现划分难度，并由 3 位专家审核，最终选出 1,500 条样本。六大核心能力各含 250 条，并尽可能均衡覆盖 18 个细分维度。构建原则包括视觉依赖性、最小化数据泄漏和高级多模态能力。</p>
-          <p><b>评测指标：</b>Accuracy 用于衡量整体及各维度表现。辅助指标包括 Multi-modal Gain（MG = Sᵥ − S₍wv₎，衡量有图像与无图像输入的准确率差异）和 Multi-modal Leakage（ML = max(0, S₍wv₎ − Sₜ)，估计多模态训练可能引入的数据泄漏；Sₜ 为对应原始语言模型准确率）。</p>
-          <p><b>评测设置：</b>纯 LLM 使用 2-shot，LVLM 使用 0-shot。论文实验中，纯 LLM 平均准确率为 24.6%，GPT-4V（High）最高为 57.1%；MMStar 平均 ML 为 1.9。</p>
         </td>
       </tr>
       <tr class="benchmark-data-row">
@@ -1805,6 +1807,9 @@ Video Understanding
   );
   window.buildScienceQAOption = (
     {% include charts/scienceqa-qwen.chart.js %}
+  );
+  window.buildMMStarOption = (
+    {% include charts/mmstar-qwen.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>

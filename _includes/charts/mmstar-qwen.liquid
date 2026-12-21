@@ -1,0 +1,37 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="mmstar-qwen-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="MMStar Accuracy：Qwen-VL-Chat 36.73，Qwen2-VL-7B 56.33，Qwen2.5-VL-7B 61.4，Qwen3-VL-8B 60.27，Qwen3.5-9B 65.2。"
+    data-benchmark-chart
+    data-chart-builder="buildMMStarOption"
+    data-chart-data="mmstar-qwen-data"
+    data-chart-value-key="accuracy"
+    data-chart-metric="Accuracy"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-engine-url="{{ '/assets/js/echarts-5.5.0.min.js' | relative_url }}"
+    data-chart-engine-integrity="sha256-QvgynZibb2U53SsVu98NggJXYqwRL7tg3FeyfXvPOUY="
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="mmstar-qwen-data">
+    {% include charts/mmstar-qwen.chart.json %}
+  </script>
+  <table class="benchmark-subtask-table" aria-label="MMStar 各模型 Accuracy">
+    <caption>MMStar Accuracy</caption>
+    <thead>
+      <tr><th scope="col">模型</th><th scope="col">Accuracy</th></tr>
+    </thead>
+    <tbody>
+      {% assign mmstar_models = "Qwen-VL-Chat|Qwen2-VL-7B|Qwen2.5-VL-7B|Qwen3-VL-8B|Qwen3.5-9B" | split: "|" %}
+      {% assign mmstar_accuracy = "36.73|56.33|61.4|60.27|65.2" | split: "|" %}
+      {% for model in mmstar_models %}
+      {% assign index = forloop.index0 %}
+      <tr><th scope="row">{{ model }}</th><td>{{ mmstar_accuracy[index] }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
