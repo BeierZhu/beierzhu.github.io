@@ -1,0 +1,39 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="mmbench-qwen-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="MMBench 两项 Accuracy（普通 Accuracy / CircularEval Accuracy）：Qwen-VL-Chat 60.40 / 51.63，Qwen2-VL-7B 79.55 / 77.84，Qwen2.5-VL-7B 82.82 / 81.19，Qwen3-VL-8B 85.05 / 83.25，Qwen3.5-9B 85.22 / 84.19。"
+    data-benchmark-chart
+    data-chart-builder="buildMMBenchQwenOption"
+    data-chart-data="mmbench-qwen-data"
+    data-chart-value-key="accuracy"
+    data-chart-display-key="combinedDisplay"
+    data-chart-metric="MMBench Accuracy / CircularEval Accuracy"
+    data-chart-value-suffix=""
+    data-chart-bar-radius="3"
+    data-chart-engine-url="{{ '/assets/js/echarts-5.5.0.min.js' | relative_url }}"
+    data-chart-engine-integrity="sha256-QvgynZibb2U53SsVu98NggJXYqwRL7tg3FeyfXvPOUY="
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="mmbench-qwen-data">
+    {% include charts/mmbench-qwen.chart.json %}
+  </script>
+  <table class="benchmark-subtask-table" aria-label="MMBench 各模型的 Accuracy 与 CircularEval Accuracy">
+    <caption>MMBench 结果（普通 Accuracy / CircularEval Accuracy）</caption>
+    <thead>
+      <tr><th scope="col">模型</th><th scope="col">Accuracy</th><th scope="col">CircularEval Accuracy</th></tr>
+    </thead>
+    <tbody>
+      {% assign mmbench_models = "Qwen-VL-Chat|Qwen2-VL-7B|Qwen2.5-VL-7B|Qwen3-VL-8B|Qwen3.5-9B" | split: "|" %}
+      {% assign mmbench_accuracy = "60.40|79.55|82.82|85.05|85.22" | split: "|" %}
+      {% assign mmbench_circular_eval = "51.63|77.84|81.19|83.25|84.19" | split: "|" %}
+      {% for model in mmbench_models %}
+      {% assign index = forloop.index0 %}
+      <tr><th scope="row">{{ model }}</th><td>{{ mmbench_accuracy[index] }}</td><td>{{ mmbench_circular_eval[index] }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

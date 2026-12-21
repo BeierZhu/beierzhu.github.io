@@ -217,9 +217,16 @@ General Visual Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmbench-citation" title="展开或收起引用">MMBench (2023)</button></td>
         <td>感知与推理</td>
-        <td>包含<b>感知和推理</b>两大维度，<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmbench-dimensions" title="展开或收起20个评测维度">20 个评测维度</button>，涵盖图像场景理解、物体定位、属性识别、空间关系与逻辑推理。采用人工构建的多项选择题，提供中英文两个版本。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmbench-examples" title="展开或收起MMBench样例">[样例]</button></td>
+        <td>包含<b>感知和推理</b>两大维度，<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmbench-dimensions" title="展开或收起20个评测维度">20 个评测维度</button>，提供中英文两个版本。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmbench-examples" title="展开或收起MMBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：3.2K<br>问题：3.2K</td>
-        <td class="benchmark-metric-cell">CircularEval Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmbench-chart-details" title="展开或收起 MMBench 普通 Accuracy 与 CircularEval Accuracy 对比图">Accuracy</button></td>
+      </tr>
+      <tr id="mmbench-chart-details" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          <p>每个模型依次显示普通 Accuracy 和 CircularEval Accuracy。</p>
+          <p><b>评测方法：</b>CircularEval 将一道含 N 个选项的问题循环移位为 N 种顺序；模型须在所有轮次都答对，该题才计为正确。自由文本回答无法直接提取选项时，使用 GPT-4 匹配对应选项，以减少严格字符串匹配造成的误判。</p>
+          {% include charts/mmbench-qwen.liquid %}
+        </td>
       </tr>
       <tr id="mmbench-dimensions" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -263,7 +270,6 @@ General Visual Understanding
         <td colspan="5">
           Liu et al. <em>MMBench: Is Your Multi-modal Model an All-around Player?</em> arXiv:2307.06281, 2023。
           <a href="https://arxiv.org/abs/2307.06281">论文链接</a>。
-          <p><b>评测方法：</b>CircularEval 将一道含 N 个选项的问题循环移位为 N 种顺序；模型须在所有轮次都答对，该题才计为正确。自由文本回答无法直接提取选项时，使用 GPT-4 匹配对应选项，以减少严格字符串匹配造成的误判。</p>
         </td>
       </tr>
       <tr id="mmbench-examples" class="benchmark-examples-row" hidden>
@@ -1783,6 +1789,9 @@ Video Understanding
 <script>
   window.buildMMEQwenScoreOption = (
     {% include charts/mme-qwen-score.chart.js %}
+  );
+  window.buildMMBenchQwenOption = (
+    {% include charts/mmbench-qwen.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>
