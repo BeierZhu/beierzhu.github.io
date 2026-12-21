@@ -1,3 +1,41 @@
+@inproceedings{zhou2027dmf,
+  title         = {DMF: Dual-Dynamics Modeling for Online 3D Human Reaction Generation},
+  author        = {Yuan Zhou and Luanyuan Dai and Jinxing Zhou and Qingshan Xu and Yanrong Guo and Shijie Hao and Beier Zhu and Richang Hong and Hanwang Zhang},
+  booktitle     = {AAAI Conference on Artificial Intelligence},
+  abbr          = {AAAI},
+  year          = {2027},
+  arxiv         = {2612.21138},
+  code          = {https://github.com/zhouyuan888888/DMF},
+  class         = {Motion Generation},
+  supclass      = {Diffusion Models},
+  bibtex_show   = {true},
+  abstract      = {Online 3D human reaction generation aims to synthesize a person's reaction to a partner on the fly, where efficiency is as critical as quality. Existing methods usually cast it as a plain conditional generation problem, predicting the reactor's next pose from the combined past motions of the actor and the reactor. We argue, however, that these two motions play distinct roles in shaping the reaction: i) intrinsic dynamics -- the reactor's own motion carries strong temporal dependencies, in that each pose is correlated with its recent history; and ii) extrinsic dynamics -- the actor's motion acts as an external stimulus that determines how the reactor responds and may alter the motion of the reactor. We observe that collapsing them into an entangled conditioning signal prevents full exploitation of either and worsens the quality-efficiency trade-off. Thus, we propose reformulating the task as dual-dynamics modeling and introduce Dual-dynamics MeanFlow (DMF). It decomposes reaction generation into two simpler sub-problems, each solved by a dedicated flow: i) a self-driven flow generates a base motion from the reactor's own history, thereby capturing the intrinsic dynamics; and ii) a partner-driven flow aims to model the extrinsic dynamics and refine the base into the final reaction. This divide-and-conquer design allows DMF to reduce computation without sacrificing quality, e.g., achieving competitive FID against the recent ARMFlow on InterHuman and InterX with more than 3x FLOPs reduction and 2x speedup.}
+}
+
+@inproceedings{chen2027training,
+  title         = {Training LLM Agents to Recover from Tool-Response Interruptions},
+  author        = {Sirui Chen and Yutian Chen and Yuting Luo and Yu Wang and Beier Zhu and Hanwang Zhang and Shengjie Zhao and Chaochao Lu},
+  booktitle     = {AAAI Conference on Artificial Intelligence},
+  abbr          = {AAAI},
+  year          = {2027},
+  arxiv         = {2612.23508},
+  class         = {Agent},
+  supclass      = {LLMs & VLMs},
+  bibtex_show   = {true},
+  abstract      = {Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-use training methods primarily improve general tool-use capabilities under reliable responses, leaving recovery from such interruptions underexplored. To address this gap, we introduce an operational taxonomy of tool-response interruptions comprising runtime execution, response integrity, and content consistency. Building on this taxonomy, we propose TRIAL, an interruption-aware reinforcement learning (RL) framework that jointly learns recovery from controlled tool-response interruptions and tool use from clean trajectories. Experiments across three model scales on five benchmarks spanning general tool use and recovery from tool-side perturbations show that TRIAL achieves higher average performance than the corresponding base and GRPO baselines. In the recovery-focused evaluation, TRIAL also recovers more often from perturbations and incurs lower additional interaction costs than both baselines. Across seven out-of-domain benchmarks, the TRIAL-trained models also retain general-task performance.}
+}
+
+@inproceedings{lv2027temporal,
+  title         = {Temporal Anomaly-Aware Representation Allocation for Weakly Supervised Video Anomaly Detection},
+  author        = {Hui Lv and Zihao Chen and Beier Zhu and Rui Xu and Jianjun Qian},
+  booktitle     = {AAAI Conference on Artificial Intelligence},
+  abbr          = {AAAI},
+  year          = {2027},
+  class         = {Video Anomaly Detection},
+  supclass      = {others},
+  bibtex_show   = {true}
+}
+
 @misc{huang2026evolving,
   title         = {Evolving Support Priorities in Empathetic Reinforcement Learning},
   author        = {Huang, Pengyu and Han, Zhiyuan and Tong, Wenwen and Guo, Hewei and Chen, Jiangnan and Chen, Sirui and Lu, Lewei and Zhu^, Beier and Yang, Xun},

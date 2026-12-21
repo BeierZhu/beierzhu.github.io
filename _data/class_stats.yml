@@ -1,10 +1,10 @@
 - supclass: LLMs & VLMs
-  total: 21
+  total: 22
   classes:
   - name: Affective Intelligence
     count: 4
   - name: Agent
-    count: 2
+    count: 3
   - name: Hallucination Mitigation
     count: 3
   - name: Model Merging
@@ -16,12 +16,14 @@
   - name: Safety
     count: 2
 - supclass: Diffusion Models
-  total: 11
+  total: 12
   classes:
   - name: Diffusion Theory
     count: 4
   - name: Image Generation
     count: 5
+  - name: Motion Generation
+    count: 1
   - name: Video Generation
     count: 2
 - supclass: Learning Foundations
@@ -32,7 +34,7 @@
   - name: Imbalanced & Fair Learning
     count: 7
 - supclass: Others
-  total: 7
+  total: 8
   classes:
   - name: Face Alignment
     count: 1
@@ -43,6 +45,8 @@
   - name: Power System
     count: 2
   - name: Speech Recognition
+    count: 1
+  - name: Video Anomaly Detection
     count: 1
   - name: others
     count: 1
