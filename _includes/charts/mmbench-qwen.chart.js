@@ -1,12 +1,12 @@
 function buildOption(data) {
   return {
     title: [
-      { text: "MMBench · 五个模型", subtext: "CircularEval Accuracy (%) ↑" },
+      { text: "MMBench · 五个模型", subtext: "Accuracy (%) ↑" },
       { text: "" }
     ],
     legend: {
       show: true,
-      data: ["英文版 CircularEval Accuracy", "中文版 CircularEval Accuracy"]
+      data: ["英文版 Accuracy", "中文版 Accuracy"]
     },
     xAxis: {
       type: "category",
@@ -32,7 +32,7 @@ function buildOption(data) {
     },
     series: [
       {
-        name: "英文版 CircularEval Accuracy",
+        name: "英文版 Accuracy",
         type: "bar",
         data: data.map(function (row) { return row.englishVersion; }),
         itemStyle: { color: "#FFCBA4", borderRadius: [3, 3, 0, 0] },
@@ -43,7 +43,7 @@ function buildOption(data) {
         }
       },
       {
-        name: "中文版 CircularEval Accuracy",
+        name: "中文版 Accuracy",
         type: "bar",
         data: data.map(function (row) { return row.chineseVersion; }),
         itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },

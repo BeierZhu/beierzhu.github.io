@@ -1,0 +1,7 @@
+[
+  { "model": "Qwen-VL-Chat", "accuracy": 52.81 },
+  { "model": "Qwen2-VL-7B", "accuracy": 66.8 },
+  { "model": "Qwen2.5-VL-7B", "accuracy": 69.15 },
+  { "model": "Qwen3-VL-8B", "accuracy": 69.67 },
+  { "model": "Qwen3.5-9B", "accuracy": 75.42 }
+]

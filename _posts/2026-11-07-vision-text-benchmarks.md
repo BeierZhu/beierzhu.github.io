@@ -219,11 +219,11 @@ General Visual Understanding
         <td>感知与推理</td>
         <td>包含<b>感知和推理</b>两大维度，<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmbench-dimensions" title="展开或收起20个评测维度">20 个评测维度</button>，提供中英文两个版本。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmbench-examples" title="展开或收起MMBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：3.2K<br>问题：3.2K</td>
-        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmbench-chart-details" title="展开或收起 MMBench 英文版与中文版 CircularEval Accuracy 对比图">CircularEval Accuracy</button></td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmbench-chart-details" title="展开或收起 MMBench 英文版与中文版 Accuracy 对比图">Accuracy</button></td>
       </tr>
       <tr id="mmbench-chart-details" class="benchmark-performance-row" hidden>
         <td colspan="5">
-          <p>每个模型依次显示英文版和中文版的 CircularEval Accuracy</p>
+          <p>每个模型依次显示英文版和中文版的 Accuracy</p>
           <p><b>评测方法：</b>CircularEval 将一道含 N 个选项的问题循环移位为 N 种顺序；模型须在所有轮次都答对，该题才计为正确。自由文本回答无法直接提取选项时，使用 GPT-4 匹配对应选项，以减少严格字符串匹配造成的误判。</p>
           {% include charts/mmbench-qwen.liquid %}
         </td>
@@ -297,9 +297,14 @@ General Visual Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="realworldqa-citation" title="展开或收起引用">RealWorldQA (2024)</button></td>
         <td>真实场景空间理解</td>
-        <td>评估对真实物理环境的<b>空间理解能力</b>，涵盖物体相对位置、距离判断、方向识别、物体大小比较及道路场景理解等。数据包含<b>车辆拍摄</b>的匿名化图像及其他真实场景图像。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="realworldqa-examples" title="展开或收起RealWorldQA样例">[样例]</button></td>
+        <td>涵盖物体相对位置、距离判断、方向识别、物体大小比较及道路场景理解等。数据包含<b>车辆拍摄</b>的图像。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="realworldqa-examples" title="展开或收起RealWorldQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：0.8K<br>问题：0.8K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="realworldqa-chart-details" title="展开或收起 RealWorldQA Accuracy 图表">Accuracy</button></td>
+      </tr>
+      <tr id="realworldqa-chart-details" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/realworldqa-qwen.liquid %}
+        </td>
       </tr>
       <tr id="realworldqa-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -316,7 +321,7 @@ General Visual Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="seed-bench-citation" title="展开或收起引用">SEED-Bench (2023)</button></td>
         <td>感知、空间与时序理解</td>
-        <td> 包含<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="seed-bench-dimensions" title="展开或收起12个评测维度">12 个评测维度</button>。采用人工验证的<b>四选一选择题</b>，评估模型的视觉感知、空间推理与时序理解能力。相比MME，SEED-Bench 样本数量更多，覆盖范围更广。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="seed-bench-examples" title="展开或收起SEED-Bench样例">[样例]</button></td>
+        <td> 包含<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="seed-bench-dimensions" title="展开或收起12个评测维度">12 个评测维度</button>的<b>四选一选择题</b>。相比MME，样本数量更多，覆盖范围更广。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="seed-bench-examples" title="展开或收起SEED-Bench样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：19K</td>
         <td class="benchmark-metric-cell">Accuracy</td>
       </tr>
@@ -1792,6 +1797,9 @@ Video Understanding
   );
   window.buildMMBenchQwenOption = (
     {% include charts/mmbench-qwen.chart.js %}
+  );
+  window.buildRealWorldQAOption = (
+    {% include charts/realworldqa-qwen.chart.js %}
   );
 </script>
 <script src="{{ '/assets/js/benchmark-overlap-chart.js' | relative_url }}" defer></script>
