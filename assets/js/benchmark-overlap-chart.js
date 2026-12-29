@@ -73,7 +73,15 @@
       // category names inside the plot. Keep them below the x axis.
       option.xAxis = {
         ...option.xAxis,
-        axisLabel: { ...option.xAxis.axisLabel, onZero: false, inside: false },
+        // data-chart-narrow-rotate="<degrees>": on a narrow chart, tilt the
+        // category labels and keep all of them instead of hiding overlapping ones.
+        axisLabel: {
+          ...option.xAxis.axisLabel,
+          onZero: false,
+          inside: false,
+          ...(el.dataset.chartNarrowRotate && el.clientWidth < 520 ?
+            { rotate: Number(el.dataset.chartNarrowRotate), hideOverlap: false, interval: 0 } : {}),
+        },
         axisTick: { ...option.xAxis.axisTick, onZero: false, inside: false },
       };
       option.yAxis.axisLabel = {

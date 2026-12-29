@@ -32,3 +32,9 @@ Single-series bar output from the optimizer differs from grouped output: it sets
 **Why:** The native path never loads the font; only `Atta.render` does.
 
 **How to apply:** Never call `Atta.render` in background warm-up or other hidden work, or every native chart on the page changes typeface.
+
+The optimizer hides category labels that overlap, so a chart with many long category names loses labels on a phone (a builder's `rotate`, newline splitting and staggering do not fix it in the native layout).
+
+**Why:** Nine Daily-Omni categories lost two or three names at 360 px wide, and shortening the names only moved which ones disappeared.
+
+**How to apply:** Add `data-chart-narrow-rotate="40"` to the chart container; the overlap adapter then tilts the labels and keeps all of them below 520 px width. Check the phone width, not only desktop.

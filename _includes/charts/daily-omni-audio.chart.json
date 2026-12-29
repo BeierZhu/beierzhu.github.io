@@ -1,0 +1,3 @@
+[
+  { "model": "Qwen2.5-Omni-7B", "avAlign": 46.22, "comparative": 66.41, "context": 56.48, "eventSeq": 59.15, "inference": 74.68, "reasoning": 74.86, "s30": 61.82, "s60": 60.55, "overall": 61.24 }
+]

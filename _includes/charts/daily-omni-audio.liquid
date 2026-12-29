@@ -1,0 +1,34 @@
+<div class="benchmark-performance-panel">
+  <p><b>评测任务：</b>包含六类跨模态理解与推理任务：</p>
+  <ul>
+    <li><b>AV Event Alignment（音视频事件对齐）：</b>判断哪些视觉事件与特定音频事件同时发生。</li>
+    <li><b>Event Sequence（事件时序理解）：</b>判断视频中视觉事件和音频事件的先后顺序。</li>
+    <li><b>Reasoning（因果推理）：</b>分析视频中某个视觉或音频事件发生的原因。</li>
+    <li><b>Inference（信息推断）：</b>根据已有音视频线索推测视频中未明确呈现的信息。</li>
+    <li><b>Comparative（跨事件比较）：</b>比较视频中不同事件的音频或视觉信息之间的相似性与差异。</li>
+    <li><b>Context Understanding（上下文理解）：</b>理解特定事件发生时的周围环境及上下文信息。</li>
+  </ul>
+  <div
+    id="daily-omni-audio-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="Daily-Omni Accuracy（%），Qwen2.5-Omni-7B：AV Align 46.22，Comparative 66.41，Context Und. 56.48，Event Seq 59.15，Inference 74.68，Reasoning 74.86，30s 61.82，60s 60.55，Overall 61.24。"
+    data-benchmark-chart
+    data-chart-builder="buildDailyOmniAudioOption"
+    data-chart-data="daily-omni-audio-data"
+    data-chart-value-key="overall"
+    data-chart-metric="Daily-Omni Overall Accuracy"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-narrow-rotate="40"
+    data-random-baseline="25"
+    data-chart-engine-url="{{ '/assets/js/echarts-5.5.0.min.js' | relative_url }}"
+    data-chart-engine-integrity="sha256-QvgynZibb2U53SsVu98NggJXYqwRL7tg3FeyfXvPOUY="
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="daily-omni-audio-data">
+    {% include charts/daily-omni-audio.chart.json %}
+  </script>
+</div>

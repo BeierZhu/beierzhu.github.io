@@ -509,9 +509,14 @@ General Omni-modal Understanding and Reasoning
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="daily-omni-citation" title="展开或收起引用与详细信息">Daily-Omni (2025)</button></td>
         <td>音视频时序推理</td>
-        <td>面向真实日常场景的音视频时序对齐推理基准，采用 30/60 秒真实视频，重点评估<b>音频事件与视觉事件的时间同步</b>、事件顺序及跨模态因果推理、比较和上下文理解能力。通过显式音视频事件对齐标注与文本泄漏过滤，确保问题需要综合理解音视频信息。</td>
+        <td>采用 30/60 秒真实视频，重点评估<b>音频事件与视觉事件的时间同步</b>、事件顺序及跨模态因果推理、比较和上下文理解。</td>
         <td title="视频：684 段；问答：1,197 道；时长：30/60 秒；任务：6 类">1,197</td>
-        <td>Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="daily-omni-performance" title="展开或收起 Qwen2.5-Omni-7B 的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="daily-omni-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/daily-omni-audio.liquid %}
+        </td>
       </tr>
       <tr id="daily-omni-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -746,6 +751,9 @@ Emotion Understanding
   );
   window.buildAVOdysseyAudioOption = (
     {% include charts/av-odyssey-audio.chart.js %}
+  );
+  window.buildDailyOmniAudioOption = (
+    {% include charts/daily-omni-audio.chart.js %}
   );
   window.buildVideoMmeOmniOption = (
     {% include charts/video-mme-omni.chart.js %}
