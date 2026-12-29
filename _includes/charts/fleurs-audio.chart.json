@@ -1,0 +1,5 @@
+[
+  { "model": "Qwen-Audio-Chat", "zh": 7.78, "en": 4.12 },
+  { "model": "Qwen2-Audio-7B", "zh": 10.59, "en": 3.17 },
+  { "model": "Qwen2.5-Omni-7B", "zh": 6.42, "en": 1.64 }
+]
