@@ -227,9 +227,9 @@ Automatic Speech Recognition
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="fleurs-citation" title="展开或收起引用与详细信息">FLEURS (2022)</button></td>
         <td>多语言语音识别</td>
-        <td>大规模多语言语音评测基准，基于 FLoRes-101 构建 <b>102 种语言在句子级别相互对齐的语音与文本数据</b>，支持语音识别、语言识别、语音翻译及跨模态检索，重点评估低资源语言下的语音表征学习与跨语言泛化能力。</td>
+        <td>基于 FLoRes-101 构建 <b>102 种语言在句子级别相互对齐的语音与文本数据</b>，支持语音识别、语言识别、语音翻译。</td>
         <td title="语音：约 1.4K 小时；语言：102 种">1.4K h</td>
-        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="fleurs-performance" title="展开或收起三种 Qwen 音频模型在 FLEURS 中文和英文上的 CER">CER</button>、Accuracy、P@1</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="fleurs-performance" title="展开或收起三种 Qwen 音频模型在 FLEURS 中文和英文上的 CER">CER</button></td>
       </tr>
       <tr id="fleurs-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
