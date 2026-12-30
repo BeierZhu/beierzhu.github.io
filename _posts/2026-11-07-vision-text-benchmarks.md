@@ -485,9 +485,14 @@ General Visual Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="blink-citation" title="展开或收起引用">BLINK (2024)</button></td>
         <td>基础视觉感知</td>
-        <td>基础视觉感知评测基准，聚焦无需人类专业知识、仅需“瞟一眼”（blink）便能完成的任务。涵盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="blink-tasks" title="展开或收起14项视觉感知任务">14 项视觉感知任务</button>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="blink-examples" title="展开或收起BLINK样例">[样例]</button></td>
+        <td>聚焦无需人类专业知识、仅需“瞟一眼”（blink）便能完成的任务。涵盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="blink-tasks" title="展开或收起14项视觉感知任务">14 项视觉感知任务</button>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="blink-examples" title="展开或收起BLINK样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：7.4K<br>问题：3.8K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="blink-performance" title="展开或收起五种 Qwen 模型在 BLINK 上的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="blink-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/blink-qwen.liquid %}
+        </td>
       </tr>
       <tr id="blink-tasks" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -534,7 +539,12 @@ General Visual Understanding
         <td>视觉事实性</td>
         <td>视觉事实性评测基准，涵盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="simplevqa-tasks" title="展开或收起9类任务">9 类任务</button>和 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="simplevqa-domains" title="展开或收起9个知识领域">9 个知识领域</button>。采用开放式<b>简短问答</b>，要求模型结合视觉识别与内化知识回答客观事实问题。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="simplevqa-examples" title="展开或收起SimpleVQA样例">[样例]</button></td>
         <td class="benchmark-count-cell">问答：2,025<br>中文：1,012<br>英文：1,013</td>
-        <td class="benchmark-metric-cell">Correct / F-score</td>
+        <td class="benchmark-metric-cell">Correct / F-score · <button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="simplevqa-performance" title="展开或收起五种 Qwen 模型在 SimpleVQA 上的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="simplevqa-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/simplevqa-qwen.liquid %}
+        </td>
       </tr>
       <tr id="simplevqa-tasks" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -1822,6 +1832,12 @@ Video Understanding
   );
   window.buildMuirBenchQwenOption = (
     {% include charts/muirbench-qwen.chart.js %}
+  );
+  window.buildBlinkQwenOption = (
+    {% include charts/blink-qwen.chart.js %}
+  );
+  window.buildSimpleVQAQwenOption = (
+    {% include charts/simplevqa-qwen.chart.js %}
   );
   window.buildRealWorldQAOption = (
     {% include charts/realworldqa-qwen.chart.js %}
