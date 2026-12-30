@@ -36,7 +36,7 @@ _styles: |
   .benchmark-data-row td { white-space: normal; overflow-wrap: anywhere; }
   .benchmark-data-row td:nth-child(4):not(.benchmark-count-cell) { white-space: nowrap; overflow-wrap: normal; }
   .benchmark-data-row td.benchmark-count-cell, .benchmark-data-row td.benchmark-metric-cell { white-space: normal; overflow-wrap: anywhere; }
-  .benchmark-preview-table .benchmark-data-row td.benchmark-metric-cell { text-align: left; }
+  .benchmark-preview-table .benchmark-data-row td.benchmark-metric-cell, .benchmark-preview-table .benchmark-data-row td.benchmark-metric-cell .benchmark-performance-toggle { text-align: left; }
   .benchmark-citation-toggle, .benchmark-datasets-toggle, .benchmark-performance-toggle, .benchmark-examples-toggle { padding: 0; border: 0; background: none; color: var(--global-theme-color); font: inherit; font-weight: normal; text-decoration: none; cursor: pointer; }
   .benchmark-citation-toggle { max-width: 100%; white-space: normal; text-align: left; }
   .benchmark-citation-toggle { color: var(--global-text-color); font-weight: 500; }
