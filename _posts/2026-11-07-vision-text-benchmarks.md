@@ -797,13 +797,15 @@ Multidisciplinary Knowledge
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmmu-pro-citation" title="展开或收起引用">MMMU-Pro (2025)</button></td>
         <td>专家级多学科推理</td>
-        <td>在 MMMU 基础上<b>过滤可仅凭文本解答的问题</b>，将<b>选项从 4 个扩充至 10 个</b>，并引入 <b>Vision-only</b> 输入。</td>
+        <td>在 MMMU 基础上<b>过滤可仅凭文本解答的问题</b>，将<b>选项从 4 个扩充至 10 个</b>，并引入 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmmu-pro-vision-only" title="展开或收起 Vision-only 设置">Vision-only 设置</button>。</td>
         <td class="benchmark-count-cell">图像：1.73K<br>问题：1.73K</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmmu-pro-performance" title="展开或收起五种 Qwen 模型在 MMMU-Pro 上的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
+      <tr id="mmmu-pro-vision-only" class="benchmark-datasets-row" hidden>
+        <td colspan="5"><b>Vision-only：</b>将问题与选项嵌入截图或照片，以纯视觉形式输入。</td>
+      </tr>
       <tr id="mmmu-pro-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
-          <p><b>评测设置：</b>Standard 将选择题扩充至 10 个选项；Vision-only 将问题与选项嵌入截图或照片，以纯视觉形式输入。</p>
           <p><b>综合成绩：</b>Standard 与 Vision-only 两种设置的 Accuracy 平均值。</p>
           {% include charts/mmmu-qwen.liquid id="mmmu-pro-qwen-chart" builder="buildMMMUProQwenOption" value_key="mmmu_pro" metric="MMMU-Pro Accuracy" aria_label="MMMU-Pro Accuracy（%）：Qwen-VL-Chat 15.64，Qwen2-VL-7B 30.61，Qwen2.5-VL-7B 35.4，Qwen3-VL-8B 41.39，Qwen3.5-9B 49.31。" %}
         </td>
