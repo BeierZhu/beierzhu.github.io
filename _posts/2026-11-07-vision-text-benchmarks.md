@@ -684,7 +684,7 @@ Hallucination & Reliability
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hallusionbench-citation" title="展开或收起引用与详细信息">Hallusion<wbr>Bench (2023)</button></td>
         <td>视觉幻觉与语言先验</td>
-        <td>包含 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务及9个子类别">2 类任务、9 个子类别</button>。通过对比原始图像、人工修改图像及无图像输入，分析模型是否依赖语言先验、忽略视觉证据。问题为 Yes/No 二分类。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
+        <td>覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务及9个子类别">2 类任务、9 个子类别</button>，并通过对比原始图像、人工修改图像及无图像输入，分析模型是否依赖语言先验或忽略视觉证据。问题采用 Yes/No 二分类。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：346<br>问题：1,129</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="hallusionbench-performance" title="展开或收起五种 Qwen 模型在 HallusionBench 上的 aAcc、fAcc 与 qAcc 柱状图">aAcc / fAcc / qAcc</button></td>
       </tr>
