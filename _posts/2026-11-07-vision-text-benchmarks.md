@@ -951,7 +951,7 @@ Mathematical Ability
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mathverse-citation" title="展开或收起引用">MathVerse (2024)</button></td>
         <td>依赖视觉的数学推理</td>
-        <td>与 MATH-Vision 的竞赛题不同，MathVerse 聚焦高中数学的<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mathverse-subjects" title="展开或收起三大数学领域及12个子领域">三大领域</button>，排除微积分、图论等大学知识。其特点是为每道题构建<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mathverse-versions" title="展开或收起六种不同的配置">六种问题</button>，通过逐步减少文本冗余、增加图像信息，考察模型是否真正理解数学图形，而非依赖文本完成推理。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mathverse-examples" title="展开或收起MathVerse样例">[样例]</button></td>
+        <td>聚焦高中数学的<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mathverse-subjects" title="展开或收起三大数学领域及12个子领域">三大领域</button>，排除大学数学知识。每道题构建<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mathverse-versions" title="展开或收起六种不同的配置">六种问题</button>，考察模型是否真正理解数学图形而非文字。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mathverse-examples" title="展开或收起MathVerse样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：2.4K<br>问题：15.7K</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mathverse-performance" title="展开或收起五种 Qwen 模型在 MathVerse 上的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -1019,10 +1019,6 @@ Mathematical Ability
           Qiao et al. <em>We-Math: Does Your Large Multimodal Model Achieve Human-like Mathematical Reasoning?</em> arXiv:2407.01284, 2024.
           <a href="https://arxiv.org/abs/2407.01284">论文链接</a> ·
           <a href="https://we-math.github.io/">项目主页</a>。
-          <p><b>数据规模：</b>图像约 6.3K，问题 6,524 道；Testmini 包含 1,740 道题，其中单步题 1,215 道、两步题 360 道、三步题 165 道。</p>
-          <p><b>评测指标：</b>Accuracy、IK / IG / CM / RM、Score_average（Strict / Loose）。通过原题与子题的回答情况识别不同推理问题：IK 表示知识不足，IG 表示泛化不足，CM 表示完全掌握，RM 表示机械记忆。</p>
-          <p><b>评测设置：</b>Strict 要求原题及全部子题均正确才判为 CM；Loose 则允许原题正确且部分子题错误的情况归入 CM。</p>
-          <p><b>知识概念增强（KCA）：</b>论文通过补充基础知识验证，KCA 能够缓解 IK，但对 IG 的改善有限。</p>
         </td>
       </tr>
     </tbody>
