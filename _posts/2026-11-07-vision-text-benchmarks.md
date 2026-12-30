@@ -36,6 +36,7 @@ _styles: |
   .benchmark-data-row td { white-space: normal; overflow-wrap: anywhere; }
   .benchmark-data-row td:nth-child(4):not(.benchmark-count-cell) { white-space: nowrap; overflow-wrap: normal; }
   .benchmark-data-row td.benchmark-count-cell, .benchmark-data-row td.benchmark-metric-cell { white-space: normal; overflow-wrap: anywhere; }
+  .benchmark-preview-table .benchmark-data-row td.benchmark-metric-cell { text-align: left; }
   .benchmark-citation-toggle, .benchmark-datasets-toggle, .benchmark-performance-toggle, .benchmark-examples-toggle { padding: 0; border: 0; background: none; color: var(--global-theme-color); font: inherit; font-weight: normal; text-decoration: none; cursor: pointer; }
   .benchmark-citation-toggle { max-width: 100%; white-space: normal; text-align: left; }
   .benchmark-citation-toggle { color: var(--global-text-color); font-weight: 500; }
@@ -850,7 +851,15 @@ Mathematical Ability
         <td>视觉数学推理</td>
         <td>强调<b>视觉上下文的多样性</b>，涵盖几何图形、函数图像、统计图表、自然图像和抽象场景等。包含<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mathvista-tasks" title="展开或收起五类主要任务">五类主要任务</button>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mathvista-examples" title="展开或收起MathVista样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：5.5K<br>问题：6.1K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mathvista-performance" title="展开或收起五种 Qwen 模型在 MathVista 上的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="mathvista-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          <script type="application/json" id="math-reasoning-qwen-data">
+            {% include charts/math-reasoning-qwen.chart.json %}
+          </script>
+          {% include charts/math-reasoning-qwen.liquid id="mathvista-qwen-chart" builder="buildMathVistaQwenOption" value_key="mathvista" metric="MathVista Accuracy" aria_label="MathVista Accuracy（%）：Qwen-VL-Chat 34.74，Qwen2-VL-7B 63.29，Qwen2.5-VL-7B 71.59，Qwen3-VL-8B 77.07，Qwen3.5-9B 82.14。" %}
+        </td>
       </tr>
       <tr id="mathvista-tasks" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -890,7 +899,12 @@ Mathematical Ability
         <td>竞赛级视觉数学</td>
         <td>基于<b>真实数学竞赛题</b>的视觉数学推理基准，覆盖<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="math-vision-subjects" title="展开或收起16个数学领域">16 个数学领域</button>和 5 个难度等级。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="math-vision-examples" title="展开或收起MATH-Vision样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：3.0K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="math-vision-performance" title="展开或收起五种 Qwen 模型在 MATH-Vision 上的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="math-vision-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/math-reasoning-qwen.liquid id="math-vision-qwen-chart" builder="buildMathVisionQwenOption" value_key="math_vision" metric="MATH-Vision Accuracy" aria_label="MATH-Vision Accuracy（%）：Qwen-VL-Chat 6.88，Qwen2-VL-7B 12.57，Qwen2.5-VL-7B 21.41，Qwen3-VL-8B 44.47，Qwen3.5-9B 53.06。" %}
+        </td>
       </tr>
       <tr id="math-vision-subjects" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -941,7 +955,12 @@ Mathematical Ability
         <td>依赖视觉的数学推理</td>
         <td>与 MATH-Vision 的竞赛题不同，MathVerse 聚焦高中数学的<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mathverse-subjects" title="展开或收起三大数学领域及12个子领域">三大领域</button>，排除微积分、图论等大学知识。其特点是为每道题构建<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mathverse-versions" title="展开或收起六种不同的配置">六种问题</button>，通过逐步减少文本冗余、增加图像信息，考察模型是否真正理解数学图形，而非依赖文本完成推理。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mathverse-examples" title="展开或收起MathVerse样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：2.4K<br>问题：15.7K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mathverse-performance" title="展开或收起五种 Qwen 模型在 MathVerse 上的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="mathverse-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/math-reasoning-qwen.liquid id="mathverse-qwen-chart" builder="buildMathVerseQwenOption" value_key="mathverse" metric="MathVerse Accuracy" aria_label="MathVerse Accuracy（%）：Qwen-VL-Chat 14.01，Qwen2-VL-7B 29.62，Qwen2.5-VL-7B 48.58，Qwen3-VL-8B 59.09，Qwen3.5-9B 77.79。" %}
+        </td>
       </tr>
       <tr id="mathverse-subjects" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -990,7 +1009,12 @@ Mathematical Ability
         <td>知识驱动的数学推理</td>
         <td>面向视觉数学推理的<b>知识驱动</b>评测基准。将多步数学题拆解为单步子题。联合评估原题与子题的正确性，将表现划分为<b>知识不足、泛化不足、完全掌握和机械记忆</b>，区分基础知识缺失、知识组合困难及复杂题答对但子题答错等现象，而非仅关注最终答案正确率。</td>
         <td class="benchmark-count-cell">图像：6.3K<br>问题：6.5K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="we-math-performance" title="展开或收起五种 Qwen 模型在 We-Math 上的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="we-math-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/math-reasoning-qwen.liquid id="we-math-qwen-chart" builder="buildWeMathQwenOption" value_key="we_math" metric="We-Math Accuracy" aria_label="We-Math Accuracy（%）：Qwen-VL-Chat 32.93，Qwen2-VL-7B 42.18，Qwen2.5-VL-7B 54.43，Qwen3-VL-8B 66.09，Qwen3.5-9B 62.7。" %}
+        </td>
       </tr>
       <tr id="we-math-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -1869,6 +1893,13 @@ Video Understanding
   window.buildMMMUProQwenOption = (
     {% include charts/mmmu-qwen.chart.js %}
   ).mmmuPro;
+  window.buildMathReasoningQwenOptions = (
+    {% include charts/math-reasoning-qwen.chart.js %}
+  );
+  window.buildMathVistaQwenOption = window.buildMathReasoningQwenOptions.mathvista;
+  window.buildMathVisionQwenOption = window.buildMathReasoningQwenOptions.mathVision;
+  window.buildMathVerseQwenOption = window.buildMathReasoningQwenOptions.mathverse;
+  window.buildWeMathQwenOption = window.buildMathReasoningQwenOptions.weMath;
   window.buildRealWorldQAOption = (
     {% include charts/realworldqa-qwen.chart.js %}
   );

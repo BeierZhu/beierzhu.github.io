@@ -1,0 +1,7 @@
+[
+  { "model": "Qwen-VL-Chat", "mathvista": 34.74, "math_vision": 6.88, "mathverse": 14.01, "we_math": 32.93 },
+  { "model": "Qwen2-VL-7B", "mathvista": 63.29, "math_vision": 12.57, "mathverse": 29.62, "we_math": 42.18 },
+  { "model": "Qwen2.5-VL-7B", "mathvista": 71.59, "math_vision": 21.41, "mathverse": 48.58, "we_math": 54.43 },
+  { "model": "Qwen3-VL-8B", "mathvista": 77.07, "math_vision": 44.47, "mathverse": 59.09, "we_math": 66.09 },
+  { "model": "Qwen3.5-9B", "mathvista": 82.14, "math_vision": 53.06, "mathverse": 77.79, "we_math": 62.7 }
+]
