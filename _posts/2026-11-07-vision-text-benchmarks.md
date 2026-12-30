@@ -626,6 +626,16 @@ Hallucination & Reliability
       </tr>
       <tr id="chair-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
+          <p><b>评测指标：</b>CHAIR（Caption Hallucination Assessment with Image Relevance）包含两个指标，均为越低越好。CHAIR<sub>s</sub>（Sentence-level）为包含至少一个幻觉物体的描述数占生成描述总数的比例；多句描述仍按一条完整描述统计。CHAIR<sub>i</sub>（Instance-level）为幻觉物体提及次数占全部物体提及次数的比例。</p>
+
+          $$
+          \mathrm{CHAIR}_s=\frac{\text{包含幻觉物体的描述数}}{\text{生成描述总数}}
+          $$
+
+          $$
+          \mathrm{CHAIR}_i=\frac{\text{幻觉物体提及次数}}{\text{全部物体提及次数}}
+          $$
+
           <script type="application/json" id="hallucination-qwen-data">
             {% include charts/hallucination-qwen.chart.json %}
           </script>
@@ -637,16 +647,6 @@ Hallucination & Reliability
           Rohrbach et al. <em>Object Hallucination in Image Captioning.</em> EMNLP, 2018. <a href="https://aclanthology.org/D18-1437/">论文链接</a> · <a href="https://github.com/LisaAnne/Hallucination">官方仓库</a>。
           <p><b>数据构建：</b>基于 MS COCO 的 80 个物体类别，将实例分割标注中的物体与人工参考描述中提及的物体取并集，作为图像的真实物体集合。对生成描述进行分词、单复数转换、同义词映射及复合词识别，再将提及的物体映射至对应类别；若该类别不在真实物体集合中，则判定为物体幻觉。</p>
           <p><b>评测设置：</b>原论文采用 MS COCO Karpathy Test（5,000 张图像）等划分进行评测。多模态大模型评测中常从 MS COCO 2014 验证集随机抽取 500 张图像，并使用提示词 “Please describe this image in detail.” 生成描述。</p>
-          <p><b>评测指标：</b>CHAIR（Caption Hallucination Assessment with Image Relevance）包含两个指标，均为越低越好。CHAIR<sub>s</sub>（Sentence-level）为包含至少一个幻觉物体的描述数占生成描述总数的比例；多句描述仍按一条完整描述统计。CHAIR<sub>i</sub>（Instance-level）为幻觉物体提及次数占全部物体提及次数的比例。</p>
-
-          $$
-          \mathrm{CHAIR}_s=\frac{\text{包含幻觉物体的描述数}}{\text{生成描述总数}}
-          $$
-
-          $$
-          \mathrm{CHAIR}_i=\frac{\text{幻觉物体提及次数}}{\text{全部物体提及次数}}
-          $$
-
           <p><b>局限性：</b>评测范围受限于 MS COCO 的 80 个物体类别及预定义同义词表，无法直接评估属性、数量和空间关系等其他类型的幻觉。此外，生成长度可能影响幻觉率，跨模型比较时需注意控制生成长度。</p>
         </td>
       </tr>
@@ -676,20 +676,18 @@ Hallucination & Reliability
               <tr><td>Adversarial</td><td>对抗采样</td><td>选取与图像中真实物体频繁共现、但当前图像中不存在的物体</td></tr>
             </tbody>
           </table>
-          <p><b>数据构建：</b>从 MSCOCO 验证集中选取 500 张包含超过 3 个真实物体的图像。每种采样设置下，每张图像构造 6 道 Yes/No 问题，包括 3 道正样本和 3 道负样本；每种设置共 3,000 道问题，三种设置合计 9,000 道。还可借助 SEEM 等自动分割模型，将 POPE 扩展到缺少人工物体标注的数据集。</p>
-          <p><b>评测方法：</b>将物体存在性判断视为二分类任务，采用 Accuracy、Precision、Recall 和 F1 Score 评价，其中 F1 Score 为主要指标；另统计 Yes Ratio（回答 Yes 的比例），用于分析模型的肯定回答偏置。</p>
-          <p><b>主要发现与局限：</b>多模态大模型更容易幻觉出训练数据中的高频物体，以及与图像中真实物体频繁共现的物体。相比基于开放式图像描述的 CHAIR 指标，POPE 对提示词和回答长度的变化更加稳健；但它主要衡量物体存在性判断的忠实性，不涉及物体属性、数量及空间关系等细粒度幻觉，且抗幻觉能力与通用视觉问答能力并不完全一致。</p>
         </td>
       </tr>
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hallusionbench-citation" title="展开或收起引用与详细信息">Hallusion<wbr>Bench (2023)</button></td>
         <td>视觉幻觉与语言先验</td>
-        <td>覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务及9个子类别">2 类任务、9 个子类别</button>，并通过对比原始图像、人工修改图像及无图像输入，分析模型是否依赖语言先验或忽略视觉证据。问题采用 Yes/No 二分类。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
+        <td>覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务">2 类任务、9 个子类别</button>，通过对比原始图像、修改图像及无图像输入，分析模型是否依赖语言先验或忽略视觉证据。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：346<br>问题：1,129</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="hallusionbench-performance" title="展开或收起五种 Qwen 模型在 HallusionBench 上的 aAcc、fAcc 与 qAcc 柱状图">aAcc / fAcc / qAcc</button></td>
       </tr>
       <tr id="hallusionbench-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
+          <p><b>评测指标：</b>All Accuracy（aAcc）为全部问题的单题准确率；Figure Accuracy（fAcc）为同一图像的所有问题均答对的比例；Question Pair Accuracy（qAcc）为同一问题在不同视觉条件下均答对的比例。另以 Yes Percentage Difference 和 False Positive Ratio 检测 Yes/No 偏置，并进行回答一致性及失败原因诊断。</p>
           {% include charts/hallucination-qwen.liquid prefix="hallusionbench" bench="HallusionBench" keys="hallusion_aacc,hallusion_facc,hallusion_qacc" labels="aAcc,fAcc,qAcc" summaries="Qwen-VL-Chat 50.22，Qwen2-VL-7B 65.72，Qwen2.5-VL-7B 69.18，Qwen3-VL-8B 72.01，Qwen3.5-9B 71.05|Qwen-VL-Chat 15.9，Qwen2-VL-7B 34.89，Qwen2.5-VL-7B 41.62，Qwen3-VL-8B 48.27，Qwen3.5-9B 52.31|Qwen-VL-Chat 11.87，Qwen2-VL-7B 32.97，Qwen2.5-VL-7B 40.0，Qwen3-VL-8B 41.54，Qwen3.5-9B 40.0" %}
         </td>
       </tr>
@@ -716,12 +714,6 @@ Hallucination & Reliability
       <tr id="hallusionbench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
           Guan et al. <em>HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models.</em> arXiv:2310.14566, 2023. <a href="https://arxiv.org/abs/2310.14566">论文链接</a> · <a href="https://github.com/tianyi-lab/HallusionBench">官方仓库</a>。
-          <p><b>数据构建：</b>包含 165 张原始图像和 181 张人工修改图像，平均每张图像对应 3.26 道问题。无图像问题 178 道（16%）、原始图像问题 447 道（39%）、修改图像问题 504 道（45%）。修改方式包括图像翻转、时序反转、遮挡、文字、物体及颜色修改。</p>
-          <p><b>任务分类：</b>Visual Dependent 共 591 道问题，必须依赖图像确定答案；Visual Supplement 共 538 道问题，模型可利用已有知识作答，但图像可补充或修正信息。</p>
-          <p><b>对照组设计：</b>455 组视觉问答对照中，Visual Dependent 比较原图与修改图的回答；Visual Supplement 比较无图像、原图或修改图条件下的回答，以判断模型是否忽略实际视觉信息。</p>
-          <p><b>评测指标：</b>All Accuracy（aAcc）为全部问题的单题准确率；Figure Accuracy（fAcc）为同一图像的所有问题均答对的比例；Question Pair Accuracy（qAcc）为同一问题在不同视觉条件下均答对的比例。另以 Yes Percentage Difference 和 False Positive Ratio 检测 Yes/No 偏置，并进行回答一致性及失败原因诊断。</p>
-          <p><b>评测方式与发现：</b>使用纯文本 GPT-4 判断回答为 Correct、Incorrect 或 Uncertain；Visual Supplement 的无图像问题中，Uncertain 也视为有效回答。论文发现模型常受语言先验影响，在图像内容被修改后仍沿用已有知识作答；数学与几何、视觉错觉及视频时序理解是主要薄弱环节。</p>
-          <p><b>典型样例：</b>将经典视觉错觉图中的一条线段人工改长后，模型面对修改图仍回答两条线段等长，显示其可能依赖已有知识而没有识别图像变化。</p>
         </td>
       </tr>
       <tr id="hallusionbench-examples" class="benchmark-examples-row" hidden>
