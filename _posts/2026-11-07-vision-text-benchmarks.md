@@ -1005,7 +1005,7 @@ Mathematical Ability
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="we-math-citation" title="展开或收起引用与评测说明">We-Math (2024)</button></td>
         <td>知识驱动的数学推理</td>
-        <td>面向视觉数学推理的<b>知识驱动</b>评测基准。将多步数学题拆解为单步子题。联合评估原题与子题的正确性，将表现划分为<b>知识不足、泛化不足、完全掌握和机械记忆</b>，区分基础知识缺失、知识组合困难及复杂题答对但子题答错等现象，而非仅关注最终答案正确率。</td>
+        <td>知识驱动评测基准；将多步题拆为子题，评估原题与子题，识别<b>知识不足、泛化不足、完全掌握及机械记忆</b>。</td>
         <td class="benchmark-count-cell">图像：6.3K<br>问题：6.5K</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="we-math-performance" title="展开或收起五种 Qwen 模型在 We-Math 上的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
