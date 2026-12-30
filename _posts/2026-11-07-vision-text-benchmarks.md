@@ -541,6 +541,7 @@ General Visual Understanding
       </tr>
       <tr id="simplevqa-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
+          <p><b>评测指标：</b>使用 LLM-as-a-Judge 将回答分为 Correct（正确）、Incorrect（错误）和 Not Attempted（未作答）。Correct 为全部问题中的正确率；CGA（Correct Given Attempted）为已作答问题中的正确率；F-score 为 Correct 与 CGA 的调和平均值。</p>
           {% include charts/simplevqa-qwen.liquid %}
         </td>
       </tr>
@@ -579,7 +580,6 @@ General Visual Understanding
       <tr id="simplevqa-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
           Cheng et al. <em>SimpleVQA: Multimodal Factuality Evaluation for Multimodal Large Language Models.</em> arXiv:2502.13059, 2025. <a href="https://arxiv.org/abs/2502.13059">论文链接</a>。
-          <p><b>评测指标：</b>使用 LLM-as-a-Judge 将回答分为 Correct（正确）、Incorrect（错误）和 Not Attempted（未作答）。Correct 为全部问题中的正确率；CGA（Correct Given Attempted）为已作答问题中的正确率；F-score 为 Correct 与 CGA 的调和平均值。</p>
         </td>
       </tr>
       <tr id="simplevqa-examples" class="benchmark-examples-row" hidden>
@@ -1834,9 +1834,11 @@ Video Understanding
   window.buildBlinkQwenOption = (
     {% include charts/blink-qwen.chart.js %}
   );
-  window.buildSimpleVQAQwenOption = (
+  window.buildSimpleVQAOptions = (
     {% include charts/simplevqa-qwen.chart.js %}
   );
+  window.buildSimpleVQACorrectOption = window.buildSimpleVQAOptions.correct;
+  window.buildSimpleVQAFScoreOption = window.buildSimpleVQAOptions.fscore;
   window.buildRealWorldQAOption = (
     {% include charts/realworldqa-qwen.chart.js %}
   );
