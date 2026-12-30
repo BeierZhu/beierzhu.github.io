@@ -51,7 +51,7 @@
 
   return {
     mmmu: function (data) {
-      return buildOption(data, "mmmu", "MMMU", "Micro-averaged Accuracy");
+      return buildOption(data, "mmmu", "MMMU", "Accuracy");
     },
     mmmuPro: function (data) {
       return buildOption(data, "mmmu_pro", "MMMU-Pro", "Accuracy");

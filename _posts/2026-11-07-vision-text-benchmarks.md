@@ -751,16 +751,16 @@ Multidisciplinary Knowledge
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmmu-citation" title="展开或收起引用">MMMU (2024)</button></td>
         <td>专家级多学科理解</td>
-        <td>面向<b>专家级多模态理解与推理</b>的综合基准，收集大学考试、测验和教材中的多模态问题，覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmmu-disciplines" title="展开或收起6大学科及30个专业">6 大学科</button>、30 个专业和 183 个子领域。包含图表、示意图、地图、化学结构、乐谱、医学影像等 <b>30 种异构图像类型</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmmu-examples" title="展开或收起MMMU样例">[样例]</button></td>
+        <td>收集大学考试和教材中的多模态问题，覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmmu-disciplines" title="展开或收起6大学科及30个专业">6 大学科</button>、30 个专业和 183 个子领域。包含图表、示意图、地图、化学结构、乐谱、医学影像等 <b>30 种异构图像类型</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmmu-examples" title="展开或收起MMMU样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：11.5K</td>
-        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmmu-performance" title="展开或收起五种 Qwen 模型在 MMMU 上的 Micro-averaged Accuracy 柱状图">Micro-averaged Accuracy</button></td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmmu-performance" title="展开或收起五种 Qwen 模型在 MMMU 上的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
       <tr id="mmmu-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
           <script type="application/json" id="mmmu-qwen-data">
             {% include charts/mmmu-qwen.chart.json %}
           </script>
-          {% include charts/mmmu-qwen.liquid id="mmmu-qwen-chart" builder="buildMMMUQwenOption" value_key="mmmu" metric="MMMU Micro-averaged Accuracy" aria_label="MMMU Micro-averaged Accuracy（%）：Qwen-VL-Chat 31.6，Qwen2-VL-7B 46.05，Qwen2.5-VL-7B 47.81，Qwen3-VL-8B 51.97，Qwen3.5-9B 55.2。" %}
+          {% include charts/mmmu-qwen.liquid id="mmmu-qwen-chart" builder="buildMMMUQwenOption" value_key="mmmu" metric="MMMU Accuracy" aria_label="MMMU Accuracy（%）：Qwen-VL-Chat 31.6，Qwen2-VL-7B 46.05，Qwen2.5-VL-7B 47.81，Qwen3-VL-8B 51.97，Qwen3.5-9B 55.2。" %}
         </td>
       </tr>
       <tr id="mmmu-disciplines" class="benchmark-datasets-row" hidden>
@@ -788,7 +788,7 @@ Multidisciplinary Knowledge
           <p><b>数据划分：</b>Dev / Val / Test = 150 / 900 / 10,500 道题。</p>
           <p><b>题目形式：</b>Multiple-choice Questions 10,861 道（94.03%）；Open Questions 689 道（5.97%）。</p>
           <p><b>难度分布：</b>Easy 28%、Medium 45%、Hard 27%。</p>
-          <p><b>评测指标：</b>Micro-averaged Accuracy，按样本数汇总各题的正确率。</p>
+          <p><b>评测指标：</b>Accuracy，按样本数汇总各题的正确率。</p>
         </td>
       </tr>
       <tr id="mmmu-examples" class="benchmark-examples-row" hidden>
