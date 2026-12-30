@@ -620,7 +620,7 @@ Hallucination & Reliability
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="chair-citation" title="展开或收起引用与详细信息">CHAIR (2018)</button></td>
         <td>图像描述物体幻觉</td>
-        <td>面向开放式图像描述生成的物体幻觉评测指标。结合 MS COCO 实例分割标注与人工参考描述，判断模型是否提及图像中不存在的物体，分别从描述级和物体级衡量幻觉程度。</td>
+        <td>结合 MS COCO 实例分割标注与人工参考描述，判断模型是否提及图像中不存在的物体，分别从描述级和物体级衡量幻觉程度。</td>
         <td class="benchmark-count-cell">图像：500</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="chair-performance" title="展开或收起五种 Qwen 模型在 CHAIR 上的 CHAIRs 与 CHAIRi 柱状图">CHAIR<sub>s</sub><br>CHAIR<sub>i</sub></button></td>
       </tr>
@@ -653,7 +653,7 @@ Hallucination & Reliability
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="pope-citation" title="展开或收起引用与详细信息">POPE (2023)</button></td>
         <td>物体幻觉</td>
-        <td>物体幻觉（Object Hallucination）评测基准，将开放式图像描述中的幻觉转化为 Yes/No 物体存在性判断；通过随机、高频及共现负样本，评估模型是否受数据分布与物体共现先验影响，产生与视觉证据不一致的回答。</td>
+        <td>将开放式图像描述中的幻觉转化为 Yes/No 物体存在性判断；通过随机、高频及共现负样本，评估模型是否受数据分布与物体共现先验影响，产生与视觉证据不一致的回答。</td>
         <td class="benchmark-count-cell">图像：500<br>问题：9K</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="pope-performance" title="展开或收起五种 Qwen 模型在 POPE 上的 F1 与 Accuracy 柱状图">F1 / Accuracy</button></td>
       </tr>
