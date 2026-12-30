@@ -282,9 +282,14 @@ General Visual Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmt-bench-citation" title="展开或收起引用与详细信息">MMT-Bench (2024)</button></td>
         <td>多任务视觉理解</td>
-        <td>面向多任务视觉理解的综合评测基准，覆盖视觉识别、目标定位、OCR、计数、视觉推理、时序理解、3D 感知、GUI 导航及具身智能等 14 类能力。</td>
+        <td>覆盖视觉识别、目标定位、OCR、计数、视觉推理、时序理解、3D 感知、GUI 导航及具身智能等 14 类能力。</td>
         <td class="benchmark-count-cell">问题：31.3K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmt-bench-performance" title="展开或收起五种 Qwen 模型在 MMT-Bench 上的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="mmt-bench-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/mmt-bench-qwen.liquid %}
+        </td>
       </tr>
       <tr id="mmt-bench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -1801,6 +1806,9 @@ Video Understanding
   );
   window.buildMMBenchQwenOption = (
     {% include charts/mmbench-qwen.chart.js %}
+  );
+  window.buildMMTBenchQwenOption = (
+    {% include charts/mmt-bench-qwen.chart.js %}
   );
   window.buildRealWorldQAOption = (
     {% include charts/realworldqa-qwen.chart.js %}
