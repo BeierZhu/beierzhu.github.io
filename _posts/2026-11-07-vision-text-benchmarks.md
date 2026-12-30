@@ -294,9 +294,6 @@ General Visual Understanding
       <tr id="mmt-bench-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
           Ying et al. <em>MMT-Bench: A Comprehensive Multimodal Benchmark for Evaluating Large Vision-Language Models Towards Multitask AGI.</em> arXiv:2404.16006, 2024. <a href="https://arxiv.org/abs/2404.16006">论文链接</a> · <a href="https://github.com/OpenGVLab/MMT-Bench">官方仓库</a>。
-          <p><b>数据构建：</b>从公开数据集中收集不同视觉任务的数据并统一整理为 Metadata，再通过人工设计规则或 ChatGPT 生成选择题、标准答案及干扰项。最终包含 31,325 道选择题，覆盖 13 种视觉输入类型。</p>
-          <p><b>任务体系：</b>包含 32 个 Meta-tasks 和 162 个 Subtasks，涵盖 14 类多模态能力，涉及细粒度定位、像素级感知、多图像分析、时序理解、GUI 导航和具身智能等任务。</p>
-          <p><b>Taskonomy 分析：</b>将各子任务表示为 Task Vector，通过 Cosine Distance 构建 Task Map，并采用层次聚类划分为 12 个 Cluster。进一步分析模型的 In-domain 和 Out-of-domain 任务关系，揭示不同视觉任务之间的关联，以及模型在细粒度视觉感知、空间关系理解和 GUI 导航等方面的能力短板。</p>
         </td>
       </tr>
       <tr class="benchmark-data-row">

@@ -30,6 +30,7 @@ function buildOption(data) {
       {
         name: "Accuracy",
         type: "bar",
+        barWidth: "28%",
         data: data.map(function (row) { return row.accuracy; }),
         itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
         label: {
