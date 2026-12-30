@@ -1,7 +1,7 @@
 function buildOption(data) {
   return {
     title: [
-      { text: "SimpleVQA · 五个模型", subtext: "Accuracy (%) ↑" },
+      { text: "SimpleVQA · 五个模型", subtext: "Correct / F-score (%) ↑" },
       { text: "" }
     ],
     xAxis: {
@@ -21,18 +21,34 @@ function buildOption(data) {
       trigger: "axis",
       formatter: function (params) {
         if (!params) return "";
-        var item = Array.isArray(params) ? params[0] : params;
-        if (!item || item.value == null) return "";
-        return item.name + "<br>Accuracy: " + Number(item.value).toFixed(2);
+        var items = Array.isArray(params) ? params : [params];
+        if (!items.length || !items[0]) return "";
+        return items[0].name + "<br>" + items.map(function (item) {
+          return item.seriesName + ": " + Number(item.value).toFixed(2);
+        }).join("<br>");
       }
     },
+    legend: { show: true, data: ["Correct", "F-score"] },
     series: [
       {
-        name: "Accuracy",
+        name: "Correct",
         type: "bar",
-        barWidth: "28%",
-        data: data.map(function (row) { return row.accuracy; }),
+        barWidth: "26%",
+        data: data.map(function (row) { return row.correct; }),
         itemStyle: { color: "#FF7018", borderRadius: [3, 3, 0, 0] },
+        label: {
+          show: true,
+          position: "insideTop",
+          formatter: function (params) { return Number(params.value).toFixed(2); }
+        }
+      },
+      {
+        name: "F-score",
+        type: "bar",
+        barWidth: "26%",
+        barGap: "30%",
+        data: data.map(function (row) { return row.fscore; }),
+        itemStyle: { color: "#F6B26B", borderRadius: [3, 3, 0, 0] },
         label: {
           show: true,
           position: "top",

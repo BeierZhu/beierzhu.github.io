@@ -156,6 +156,8 @@
     const data = JSON.parse(document.getElementById(container.dataset.chartData).textContent);
     const valueKey = container.dataset.chartValueKey || "em";
     const metric = container.dataset.chartMetric || "EM";
+    const secondaryValueKey = container.dataset.chartSecondaryValueKey;
+    const secondaryMetric = container.dataset.chartSecondaryMetric || "Secondary";
     // The production minifier does not accept the ?? operator.
     const valueSuffix = container.dataset.chartValueSuffix !== undefined ? container.dataset.chartValueSuffix : "%";
     const displayKey = container.dataset.chartDisplayKey;
@@ -201,10 +203,14 @@
         console.error("Benchmark chart failed:", error);
         status.hidden = false;
         status.textContent = "图表加载失败，请收起后重试。模型 " + metric + "：" +
-          data.map((item) => item.model + " " +
-            (displayKey && item[displayKey] != null ? item[displayKey] :
+          data.map((item) => {
+            const primary = displayKey && item[displayKey] != null ? item[displayKey] :
               (decimals !== undefined ? Number(item[valueKey]).toFixed(Number(decimals)) :
-                (Number.isInteger(item[valueKey]) ? item[valueKey].toFixed(1) : String(item[valueKey])))) + valueSuffix).join("；");
+                (Number.isInteger(item[valueKey]) ? item[valueKey].toFixed(1) : String(item[valueKey])));
+            const secondary = secondaryValueKey && item[secondaryValueKey] != null ?
+              "；" + secondaryMetric + " " + Number(item[secondaryValueKey]).toFixed(Number(decimals || 2)) : "";
+            return item.model + " " + primary + valueSuffix + secondary;
+          }).join("；");
       }).finally(() => {
         pending = null;
       });

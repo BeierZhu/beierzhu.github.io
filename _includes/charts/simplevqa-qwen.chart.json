@@ -1,7 +1,7 @@
 [
-  { "model": "Qwen-VL-Chat", "accuracy": 27.16 },
-  { "model": "Qwen2-VL-7B", "accuracy": 37.28 },
-  { "model": "Qwen2.5-VL-7B", "accuracy": 43.03 },
-  { "model": "Qwen3-VL-8B", "accuracy": 50.22 },
-  { "model": "Qwen3.5-9B", "accuracy": 49.21 }
+  { "model": "Qwen-VL-Chat", "correct": 27.16, "fscore": 33.85 },
+  { "model": "Qwen2-VL-7B", "correct": 37.28, "fscore": 40.26 },
+  { "model": "Qwen2.5-VL-7B", "correct": 43.03, "fscore": 48.56 },
+  { "model": "Qwen3-VL-8B", "correct": 50.22, "fscore": 51.38 },
+  { "model": "Qwen3.5-9B", "correct": 49.21, "fscore": 50.52 }
 ]

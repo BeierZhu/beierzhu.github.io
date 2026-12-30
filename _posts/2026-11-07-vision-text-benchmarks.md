@@ -523,8 +523,6 @@ General Visual Understanding
       <tr id="blink-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
           Fu et al. <em>BLINK: Multimodal Large Language Models Can See but Not Perceive.</em> ECCV, 2024. <a href="https://arxiv.org/abs/2404.12390">论文链接</a> · <a href="https://zeyofu.github.io/blink/">项目主页</a>。
-          <p><b>数据构建：</b>共 3,807 道选择题、7,358 张图像，验证集与测试集分别包含 1,901 和 1,906 道题。数据主要来自 HPatches、Depth in the Wild、TARA、LVIS、DreamSim 等视觉数据集，也包含人工收集数据。任务包括单图和多图输入，其中 2,218 道题涉及多图输入，1,946 道题使用圆圈、边界框或遮罩等视觉提示，引导模型关注指定区域。</p>
-          <p><b>评测方法：</b>使用 Accuracy 衡量整体及各子任务的选择题正确率。论文中人类平均准确率为 95.70%，GPT-4V 为 51.26%，随机猜测水平为 38.09%。进一步实验发现，将图像转换为 Dense Caption 后，纯文本模型在 BLINK 上的表现接近随机猜测；专用视觉模型在深度估计、视觉对应和多视角推理等任务上明显优于多模态大模型。</p>
         </td>
       </tr>
       <tr id="blink-examples" class="benchmark-examples-row" hidden>
@@ -537,9 +535,9 @@ General Visual Understanding
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="simplevqa-citation" title="展开或收起引用">SimpleVQA (2025)</button></td>
         <td>视觉事实性</td>
-        <td>视觉事实性评测基准，涵盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="simplevqa-tasks" title="展开或收起9类任务">9 类任务</button>和 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="simplevqa-domains" title="展开或收起9个知识领域">9 个知识领域</button>。采用开放式<b>简短问答</b>，要求模型结合视觉识别与内化知识回答客观事实问题。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="simplevqa-examples" title="展开或收起SimpleVQA样例">[样例]</button></td>
-        <td class="benchmark-count-cell">问答：2,025<br>中文：1,012<br>英文：1,013</td>
-        <td class="benchmark-metric-cell">Correct / F-score · <button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="simplevqa-performance" title="展开或收起五种 Qwen 模型在 SimpleVQA 上的 Accuracy 柱状图">Accuracy</button></td>
+        <td>涵盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="simplevqa-tasks" title="展开或收起9类任务">9 类任务</button>和 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="simplevqa-domains" title="展开或收起9个知识领域">9 个知识领域</button>。采用开放式<b>简短问答</b>，要求模型结合视觉识别与内化知识回答客观事实问题。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="simplevqa-examples" title="展开或收起SimpleVQA样例">[样例]</button></td>
+        <td class="benchmark-count-cell">问答：2,025</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="simplevqa-performance" title="展开或收起五种 Qwen 模型在 SimpleVQA 上的 Correct 与 F-score 柱状图">Correct / F-score</button></td>
       </tr>
       <tr id="simplevqa-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
