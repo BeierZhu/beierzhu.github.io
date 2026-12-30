@@ -1,0 +1,23 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="video-holmes-omni-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="Video-Holmes Accuracy（%），Qwen2.5-Omni-7B Full omni：SR 46.23，IMC 41.67，TCI 25.27，TA 37，MHR 31.33，PAR 28.35，CTI 31.85，Overall Accuracy 34.73。"
+    data-benchmark-chart
+    data-chart-builder="buildVideoHolmesOmniOption"
+    data-chart-data="video-holmes-omni-data"
+    data-chart-value-key="overall"
+    data-chart-metric="Video-Holmes Overall Accuracy"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-engine-url="{{ '/assets/js/echarts-5.5.0.min.js' | relative_url }}"
+    data-chart-engine-integrity="sha256-QvgynZibb2U53SsVu98NggJXYqwRL7tg3FeyfXvPOUY="
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="video-holmes-omni-data">
+    {% include charts/video-holmes-omni.chart.json %}
+  </script>
+</div>

@@ -567,7 +567,12 @@ General Omni-modal Understanding and Reasoning
         <td>复杂视频推理</td>
         <td>面向复杂视频推理的基准，基于悬疑短片构建，强调模型<b>主动搜寻并关联分散在不同视频片段中的线索</b>，涵盖人物关系、意图动机、时序因果、剧情重建及深层主题理解等七类推理任务。</td>
         <td title="视频：270 部；问答对：1,837；时长：1–5 分钟">1,837</td>
-        <td>Accuracy</td>
+        <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="video-holmes-performance" title="展开或收起 Qwen2.5-Omni-7B（Full omni）的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="video-holmes-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/video-holmes-omni.liquid %}
+        </td>
       </tr>
       <tr id="video-holmes-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -757,6 +762,9 @@ Emotion Understanding
   );
   window.buildVideoMmeOmniOption = (
     {% include charts/video-mme-omni.chart.js %}
+  );
+  window.buildVideoHolmesOmniOption = (
+    {% include charts/video-holmes-omni.chart.js %}
   );
   window.buildMER2023QwenOption = (
     {% include charts/mer2023-qwen.chart.js %}
