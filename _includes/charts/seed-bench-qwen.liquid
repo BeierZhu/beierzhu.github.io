@@ -1,0 +1,24 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="seed-bench-qwen-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="SEED-Bench Accuracy（%）：Qwen-VL-Chat 49.01，Qwen2-VL-7B 57.42，Qwen2.5-VL-7B 50.35，Qwen3-VL-8B 63.59，Qwen3.5-9B 60.37。"
+    data-benchmark-chart
+    data-chart-builder="buildSeedBenchQwenOption"
+    data-chart-data="seed-bench-qwen-data"
+    data-chart-value-key="accuracy"
+    data-chart-metric="SEED-Bench Accuracy"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-narrow-rotate="40"
+    data-chart-engine-url="{{ '/assets/js/echarts-5.5.0.min.js' | relative_url }}"
+    data-chart-engine-integrity="sha256-QvgynZibb2U53SsVu98NggJXYqwRL7tg3FeyfXvPOUY="
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+  <script type="application/json" id="seed-bench-qwen-data">
+    {% include charts/seed-bench-qwen.chart.json %}
+  </script>
+</div>

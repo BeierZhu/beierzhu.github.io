@@ -325,7 +325,12 @@ General Visual Understanding
         <td>感知、空间与时序理解</td>
         <td> 包含<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="seed-bench-dimensions" title="展开或收起12个评测维度">12 个评测维度</button>的<b>四选一选择题</b>。相比MME，样本数量更多，覆盖范围更广。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="seed-bench-examples" title="展开或收起SEED-Bench样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：19K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="seed-bench-performance" title="展开或收起五种 Qwen 模型在 SEED-Bench 上的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="seed-bench-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/seed-bench-qwen.liquid %}
+        </td>
       </tr>
       <tr id="seed-bench-dimensions" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -1806,6 +1811,9 @@ Video Understanding
   );
   window.buildMMTBenchQwenOption = (
     {% include charts/mmt-bench-qwen.chart.js %}
+  );
+  window.buildSeedBenchQwenOption = (
+    {% include charts/seed-bench-qwen.chart.js %}
   );
   window.buildRealWorldQAOption = (
     {% include charts/realworldqa-qwen.chart.js %}
