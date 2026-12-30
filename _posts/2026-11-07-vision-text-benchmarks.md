@@ -432,7 +432,12 @@ General Visual Understanding
         <td>多图像理解</td>
         <td><b>多图像</b>理解基准，涵盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="muirbench-tasks" title="展开或收起12类任务">12 类任务</button>和 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="muirbench-relations" title="展开或收起10种图像关系">10 种图像关系</button>，评估模型对多张图像的联合感知、比较与推理能力。通过可回答与不可回答问题配对，检验推理鲁棒性与拒答能力。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="muirbench-examples" title="展开或收起MuirBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：11.3K<br>问题：2.6K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="muirbench-performance" title="展开或收起五种 Qwen 模型在 MuirBench 上的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="muirbench-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/muirbench-qwen.chart.liquid %}
+        </td>
       </tr>
       <tr id="muirbench-tasks" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -1814,6 +1819,9 @@ Video Understanding
   );
   window.buildSeedBenchQwenOption = (
     {% include charts/seed-bench-qwen.chart.js %}
+  );
+  window.buildMuirBenchQwenOption = (
+    {% include charts/muirbench-qwen.chart.js %}
   );
   window.buildRealWorldQAOption = (
     {% include charts/realworldqa-qwen.chart.js %}
