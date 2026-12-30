@@ -1,0 +1,7 @@
+[
+  { "model": "Qwen-VL-Chat", "chairs": 7, "chairi": 4.62, "pope_f1": 81.37, "pope_accuracy": 83.96, "hallusion_aacc": 50.22, "hallusion_facc": 15.9, "hallusion_qacc": 11.87 },
+  { "model": "Qwen2-VL-7B", "chairs": 32.8, "chairi": 6.11, "pope_f1": 87.12, "pope_accuracy": 88.09, "hallusion_aacc": 65.72, "hallusion_facc": 34.89, "hallusion_qacc": 32.97 },
+  { "model": "Qwen2.5-VL-7B", "chairs": 27.4, "chairi": 6.14, "pope_f1": 86.45, "pope_accuracy": 87.69, "hallusion_aacc": 69.18, "hallusion_facc": 41.62, "hallusion_qacc": 40 },
+  { "model": "Qwen3-VL-8B", "chairs": 47.8, "chairi": 8.09, "pope_f1": 88.01, "pope_accuracy": 88.72, "hallusion_aacc": 72.01, "hallusion_facc": 48.27, "hallusion_qacc": 41.54 },
+  { "model": "Qwen3.5-9B", "chairs": 43.6, "chairi": 7.7, "pope_f1": 88.82, "pope_accuracy": 89.62, "hallusion_aacc": 71.05, "hallusion_facc": 52.31, "hallusion_qacc": 40 }
+]

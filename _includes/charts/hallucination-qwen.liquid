@@ -1,0 +1,26 @@
+{%- assign keys = include.keys | split: "," -%}
+{%- assign labels = include.labels | split: "," -%}
+{%- for key in keys -%}
+{%- assign label = labels[forloop.index0] -%}
+<div class="benchmark-performance-panel">
+  <div
+    id="{{ include.prefix }}-{{ key }}-chart"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="{{ include.bench }} {{ label }}（%）：{{ include.summaries | split: '|' | slice: forloop.index0, 1 | first }}。"
+    data-benchmark-chart
+    data-chart-builder="buildHallucination_{{ key }}"
+    data-chart-data="hallucination-qwen-data"
+    data-chart-value-key="{{ key }}"
+    data-chart-metric="{{ include.bench }} {{ label }}"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-narrow-rotate="40"
+    data-chart-engine-url="{{ '/assets/js/echarts-5.5.0.min.js' | relative_url }}"
+    data-chart-engine-integrity="sha256-QvgynZibb2U53SsVu98NggJXYqwRL7tg3FeyfXvPOUY="
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+</div>
+{%- endfor -%}

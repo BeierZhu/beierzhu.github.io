@@ -622,7 +622,15 @@ Hallucination & Reliability
         <td>图像描述物体幻觉</td>
         <td>面向开放式图像描述生成的物体幻觉评测指标。结合 MS COCO 实例分割标注与人工参考描述，判断模型是否提及图像中不存在的物体，分别从描述级和物体级衡量幻觉程度。</td>
         <td class="benchmark-count-cell">图像：500（常用设置）</td>
-        <td class="benchmark-metric-cell">CHAIR<sub>s</sub> ↓<br>CHAIR<sub>i</sub> ↓</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="chair-performance" title="展开或收起五种 Qwen 模型在 CHAIR 上的 CHAIRs 与 CHAIRi 柱状图">CHAIR<sub>s</sub> ↓<br>CHAIR<sub>i</sub> ↓</button></td>
+      </tr>
+      <tr id="chair-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          <script type="application/json" id="hallucination-qwen-data">
+            {% include charts/hallucination-qwen.chart.json %}
+          </script>
+          {% include charts/hallucination-qwen.liquid prefix="chair" bench="CHAIR" keys="chairs,chairi" labels="CHAIRs,CHAIRi" summaries="Qwen-VL-Chat 7.0，Qwen2-VL-7B 32.8，Qwen2.5-VL-7B 27.4，Qwen3-VL-8B 47.8，Qwen3.5-9B 43.6|Qwen-VL-Chat 4.62，Qwen2-VL-7B 6.11，Qwen2.5-VL-7B 6.14，Qwen3-VL-8B 8.09，Qwen3.5-9B 7.7" %}
+        </td>
       </tr>
       <tr id="chair-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -647,7 +655,12 @@ Hallucination & Reliability
         <td>物体幻觉</td>
         <td>物体幻觉（Object Hallucination）评测基准，将开放式图像描述中的幻觉转化为 Yes/No 物体存在性判断；通过随机、高频及共现负样本，评估模型是否受数据分布与物体共现先验影响，产生与视觉证据不一致的回答。</td>
         <td class="benchmark-count-cell">图像：500<br>问题：9K（每种设置 3K）</td>
-        <td class="benchmark-metric-cell">F1 / Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="pope-performance" title="展开或收起五种 Qwen 模型在 POPE 上的 F1 与 Accuracy 柱状图">F1 / Accuracy</button></td>
+      </tr>
+      <tr id="pope-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/hallucination-qwen.liquid prefix="pope" bench="POPE" keys="pope_f1,pope_accuracy" labels="F1,Accuracy" summaries="Qwen-VL-Chat 81.37，Qwen2-VL-7B 87.12，Qwen2.5-VL-7B 86.45，Qwen3-VL-8B 88.01，Qwen3.5-9B 88.82|Qwen-VL-Chat 83.96，Qwen2-VL-7B 88.09，Qwen2.5-VL-7B 87.69，Qwen3-VL-8B 88.72，Qwen3.5-9B 89.62" %}
+        </td>
       </tr>
       <tr id="pope-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -673,7 +686,12 @@ Hallucination & Reliability
         <td>视觉幻觉与语言先验</td>
         <td>视觉幻觉诊断基准，包含 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务及9个子类别">2 类任务、9 个子类别</button>。通过对比原始图像、人工修改图像及无图像输入，分析模型是否依赖语言先验、忽略视觉证据。问题为 Yes/No 二分类。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：346<br>问题：1,129<br>对照组：455</td>
-        <td class="benchmark-metric-cell">aAcc / fAcc / qAcc</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="hallusionbench-performance" title="展开或收起五种 Qwen 模型在 HallusionBench 上的 aAcc、fAcc 与 qAcc 柱状图">aAcc / fAcc / qAcc</button></td>
+      </tr>
+      <tr id="hallusionbench-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/hallucination-qwen.liquid prefix="hallusionbench" bench="HallusionBench" keys="hallusion_aacc,hallusion_facc,hallusion_qacc" labels="aAcc,fAcc,qAcc" summaries="Qwen-VL-Chat 50.22，Qwen2-VL-7B 65.72，Qwen2.5-VL-7B 69.18，Qwen3-VL-8B 72.01，Qwen3.5-9B 71.05|Qwen-VL-Chat 15.9，Qwen2-VL-7B 34.89，Qwen2.5-VL-7B 41.62，Qwen3-VL-8B 48.27，Qwen3.5-9B 52.31|Qwen-VL-Chat 11.87，Qwen2-VL-7B 32.97，Qwen2.5-VL-7B 40.0，Qwen3-VL-8B 41.54，Qwen3.5-9B 40.0" %}
+        </td>
       </tr>
       <tr id="hallusionbench-categories" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -1839,6 +1857,12 @@ Video Understanding
   );
   window.buildSimpleVQACorrectOption = window.buildSimpleVQAOptions.correct;
   window.buildSimpleVQAFScoreOption = window.buildSimpleVQAOptions.fscore;
+  window.buildHallucinationOptions = (
+    {% include charts/hallucination-qwen.chart.js %}
+  );
+  Object.keys(window.buildHallucinationOptions).forEach(function (key) {
+    window["buildHallucination_" + key] = window.buildHallucinationOptions[key];
+  });
   window.buildRealWorldQAOption = (
     {% include charts/realworldqa-qwen.chart.js %}
   );
