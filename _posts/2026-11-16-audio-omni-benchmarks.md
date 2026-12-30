@@ -565,9 +565,14 @@ General Omni-modal Understanding and Reasoning
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="video-holmes-citation" title="展开或收起引用与详细信息">Video-Holmes (2025)</button></td>
         <td>复杂视频推理</td>
-        <td>面向复杂视频推理的基准，基于悬疑短片构建，强调模型<b>主动搜寻并关联分散在不同视频片段中的线索</b>，涵盖人物关系、意图动机、时序因果、剧情重建及深层主题理解等七类推理任务。</td>
+        <td>基于悬疑短片构建，强调模型<b>主动搜寻并关联分散在不同视频片段中的线索</b>，涵盖<button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="video-holmes-task-list" title="展开或收起 Video-Holmes 的七类任务">七类任务</button>。</td>
         <td title="视频：270 部；问答对：1,837；时长：1–5 分钟">1,837</td>
         <td><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="video-holmes-performance" title="展开或收起 Qwen2.5-Omni-7B（Full omni）的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="video-holmes-task-list" class="benchmark-datasets-row" hidden>
+        <td colspan="5">
+          {% include benchmarks/video-holmes-tasks.liquid %}
+        </td>
       </tr>
       <tr id="video-holmes-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
