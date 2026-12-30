@@ -883,8 +883,6 @@ Mathematical Ability
           Lu et al. <em>MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts.</em> ICLR, 2024.
           <a href="https://arxiv.org/abs/2310.02255">论文链接</a> ·
           <a href="https://mathvista.github.io/">项目主页</a>。
-          <p><b>数据来源：</b>整合 31 个数据集，包括 9 个数学专项问答数据集、19 个通用视觉问答数据集，以及新构建的 IQTest、FunctionQA 和 PaperQA；新增数据集共 736 道题。</p>
-          <p><b>数据划分：</b>Testmini（1,000 道）用于模型开发与验证；Test（5,141 道）用于标准评测，答案不公开，通过在线评测平台评估。</p>
         </td>
       </tr>
       <tr id="mathvista-examples" class="benchmark-examples-row" hidden>
