@@ -622,7 +622,7 @@ Hallucination & Reliability
         <td>图像描述物体幻觉</td>
         <td>面向开放式图像描述生成的物体幻觉评测指标。结合 MS COCO 实例分割标注与人工参考描述，判断模型是否提及图像中不存在的物体，分别从描述级和物体级衡量幻觉程度。</td>
         <td class="benchmark-count-cell">图像：500（常用设置）</td>
-        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="chair-performance" title="展开或收起五种 Qwen 模型在 CHAIR 上的 CHAIRs 与 CHAIRi 柱状图">CHAIR<sub>s</sub> ↓<br>CHAIR<sub>i</sub> ↓</button></td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="chair-performance" title="展开或收起五种 Qwen 模型在 CHAIR 上的 CHAIRs 与 CHAIRi 柱状图">CHAIR<sub>s</sub><br>CHAIR<sub>i</sub></button></td>
       </tr>
       <tr id="chair-performance" class="benchmark-performance-row" hidden>
         <td colspan="5">
