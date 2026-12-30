@@ -751,7 +751,7 @@ Multidisciplinary Knowledge
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="mmmu-citation" title="展开或收起引用">MMMU (2024)</button></td>
         <td>专家级多学科理解</td>
-        <td>收集大学考试和教材中的多模态问题，覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmmu-disciplines" title="展开或收起6大学科及30个专业">6 大学科</button>、30 个专业和 183 个子领域。包含图表、示意图、地图、化学结构、乐谱、医学影像等 <b>30 种异构图像类型</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmmu-examples" title="展开或收起MMMU样例">[样例]</button></td>
+        <td>收集大学考试和教材中的多模态问题，覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmmu-disciplines" title="展开或收起6大学科及30个专业">6 大学科</button>。包含图表、示意图、地图、化学结构、乐谱等<b>图像类型</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmmu-examples" title="展开或收起MMMU样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：11.5K</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmmu-performance" title="展开或收起五种 Qwen 模型在 MMMU 上的 Accuracy 柱状图">Accuracy</button></td>
       </tr>
@@ -785,10 +785,6 @@ Multidisciplinary Knowledge
           Yue et al. <em>MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI.</em> arXiv:2311.16502, 2024.
           <a href="https://arxiv.org/abs/2311.16502">论文链接</a> ·
           <a href="https://mmmu-benchmark.github.io/">项目主页</a>。
-          <p><b>数据划分：</b>Dev / Val / Test = 150 / 900 / 10,500 道题。</p>
-          <p><b>题目形式：</b>Multiple-choice Questions 10,861 道（94.03%）；Open Questions 689 道（5.97%）。</p>
-          <p><b>难度分布：</b>Easy 28%、Medium 45%、Hard 27%。</p>
-          <p><b>评测指标：</b>Accuracy，按样本数汇总各题的正确率。</p>
         </td>
       </tr>
       <tr id="mmmu-examples" class="benchmark-examples-row" hidden>
