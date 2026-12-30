@@ -620,7 +620,7 @@ Hallucination & Reliability
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="chair-citation" title="展开或收起引用与详细信息">CHAIR (2018)</button></td>
         <td>图像描述物体幻觉</td>
-        <td>结合 MS COCO 实例分割标注与人工参考描述，判断模型是否提及图像中不存在的物体，分别从描述级和物体级衡量幻觉程度。</td>
+        <td>据 MS COCO 实例分割标注与人工描述，判断模型是否提及图中不存在的物体，按描述级和物体级评估幻觉程度。</td>
         <td class="benchmark-count-cell">图像：500</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="chair-performance" title="展开或收起五种 Qwen 模型在 CHAIR 上的 CHAIRs 与 CHAIRi 柱状图">CHAIR<sub>s</sub><br>CHAIR<sub>i</sub></button></td>
       </tr>
@@ -653,7 +653,7 @@ Hallucination & Reliability
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="pope-citation" title="展开或收起引用与详细信息">POPE (2023)</button></td>
         <td>物体幻觉</td>
-        <td>将开放式图像描述中的幻觉转化为 Yes/No 物体存在性判断；通过随机、高频及共现负样本，评估模型是否受数据分布与物体共现先验影响，产生与视觉证据不一致的回答。</td>
+        <td>将开放式图像描述中的幻觉转化为 Yes/No 物体存在性判断。</td>
         <td class="benchmark-count-cell">图像：500<br>问题：9K</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="pope-performance" title="展开或收起五种 Qwen 模型在 POPE 上的 F1 与 Accuracy 柱状图">F1 / Accuracy</button></td>
       </tr>
@@ -684,7 +684,7 @@ Hallucination & Reliability
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hallusionbench-citation" title="展开或收起引用与详细信息">Hallusion<wbr>Bench (2023)</button></td>
         <td>视觉幻觉与语言先验</td>
-        <td>视觉幻觉诊断基准，包含 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务及9个子类别">2 类任务、9 个子类别</button>。通过对比原始图像、人工修改图像及无图像输入，分析模型是否依赖语言先验、忽略视觉证据。问题为 Yes/No 二分类。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
+        <td>包含 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务及9个子类别">2 类任务、9 个子类别</button>。通过对比原始图像、人工修改图像及无图像输入，分析模型是否依赖语言先验、忽略视觉证据。问题为 Yes/No 二分类。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：346<br>问题：1,129</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="hallusionbench-performance" title="展开或收起五种 Qwen 模型在 HallusionBench 上的 aAcc、fAcc 与 qAcc 柱状图">aAcc / fAcc / qAcc</button></td>
       </tr>
