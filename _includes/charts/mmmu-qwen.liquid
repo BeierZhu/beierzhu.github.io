@@ -1,0 +1,21 @@
+<div class="benchmark-performance-panel">
+  <div
+    id="{{ include.id }}"
+    class="benchmark-performance-chart"
+    role="img"
+    aria-label="{{ include.aria_label }}"
+    data-benchmark-chart
+    data-chart-builder="{{ include.builder }}"
+    data-chart-data="mmmu-qwen-data"
+    data-chart-value-key="{{ include.value_key }}"
+    data-chart-metric="{{ include.metric }}"
+    data-chart-value-suffix=""
+    data-chart-layout="overlap"
+    data-chart-narrow-rotate="40"
+    data-chart-engine-url="{{ '/assets/js/echarts-5.5.0.min.js' | relative_url }}"
+    data-chart-engine-integrity="sha256-QvgynZibb2U53SsVu98NggJXYqwRL7tg3FeyfXvPOUY="
+    data-runtime-url="{{ '/assets/js/atta-chart-preview.c6b800258f92.js' | relative_url }}"
+    data-runtime-integrity="sha256-xrgAJY+SyrykdDaKStQl2ojwpji6tn5r/X2mage2Y54="
+  ></div>
+  <p class="benchmark-performance-status" role="status" aria-live="polite">正在加载图表…</p>
+</div>

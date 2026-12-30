@@ -678,7 +678,7 @@ Hallucination & Reliability
       <tr class="benchmark-data-row">
         <td><button type="button" class="benchmark-citation-toggle" aria-expanded="false" aria-controls="hallusionbench-citation" title="展开或收起引用与详细信息">Hallusion<wbr>Bench (2023)</button></td>
         <td>视觉幻觉与语言先验</td>
-        <td>覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务">2 类任务、9 个子类别</button>，通过对比原始图像、修改图像及无图像输入，分析模型是否依赖语言先验或忽略视觉证据。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
+        <td>覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="hallusionbench-categories" title="展开或收起2类任务">2 类任务</button>，通过对比原始图像、修改图像及无图像输入，分析模型是否依赖语言先验或忽略视觉证据。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="hallusionbench-examples" title="展开或收起HallusionBench样例">[样例]</button></td>
         <td class="benchmark-count-cell">图像：346<br>问题：1,129</td>
         <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="hallusionbench-performance" title="展开或收起五种 Qwen 模型在 HallusionBench 上的 aAcc、fAcc 与 qAcc 柱状图">aAcc / fAcc / qAcc</button></td>
       </tr>
@@ -753,7 +753,15 @@ Multidisciplinary Knowledge
         <td>专家级多学科理解</td>
         <td>面向<b>专家级多模态理解与推理</b>的综合基准，收集大学考试、测验和教材中的多模态问题，覆盖 <button type="button" class="benchmark-datasets-toggle" aria-expanded="false" aria-controls="mmmu-disciplines" title="展开或收起6大学科及30个专业">6 大学科</button>、30 个专业和 183 个子领域。包含图表、示意图、地图、化学结构、乐谱、医学影像等 <b>30 种异构图像类型</b>。<button type="button" class="benchmark-examples-toggle" aria-expanded="false" aria-controls="mmmu-examples" title="展开或收起MMMU样例">[样例]</button></td>
         <td class="benchmark-count-cell">问题：11.5K</td>
-        <td class="benchmark-metric-cell">Micro-averaged Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmmu-performance" title="展开或收起五种 Qwen 模型在 MMMU 上的 Micro-averaged Accuracy 柱状图">Micro-averaged Accuracy</button></td>
+      </tr>
+      <tr id="mmmu-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          <script type="application/json" id="mmmu-qwen-data">
+            {% include charts/mmmu-qwen.chart.json %}
+          </script>
+          {% include charts/mmmu-qwen.liquid id="mmmu-qwen-chart" builder="buildMMMUQwenOption" value_key="mmmu" metric="MMMU Micro-averaged Accuracy" aria_label="MMMU Micro-averaged Accuracy（%）：Qwen-VL-Chat 31.6，Qwen2-VL-7B 46.05，Qwen2.5-VL-7B 47.81，Qwen3-VL-8B 51.97，Qwen3.5-9B 55.2。" %}
+        </td>
       </tr>
       <tr id="mmmu-disciplines" class="benchmark-datasets-row" hidden>
         <td colspan="5">
@@ -795,7 +803,12 @@ Multidisciplinary Knowledge
         <td>专家级多学科推理</td>
         <td>在 MMMU 基础上<b>过滤可仅凭文本解答的问题</b>，将<b>选项从 4 个扩充至 10 个</b>，并引入 <b>Vision-only</b> 输入：把问题和选项嵌入截图或照片，要求模型依据视觉内容与专业知识推理。</td>
         <td class="benchmark-count-cell">图像：1.73K<br>问题：1.73K</td>
-        <td class="benchmark-metric-cell">Accuracy</td>
+        <td class="benchmark-metric-cell"><button type="button" class="benchmark-performance-toggle" aria-expanded="false" aria-controls="mmmu-pro-performance" title="展开或收起五种 Qwen 模型在 MMMU-Pro 上的 Accuracy 柱状图">Accuracy</button></td>
+      </tr>
+      <tr id="mmmu-pro-performance" class="benchmark-performance-row" hidden>
+        <td colspan="5">
+          {% include charts/mmmu-qwen.liquid id="mmmu-pro-qwen-chart" builder="buildMMMUProQwenOption" value_key="mmmu_pro" metric="MMMU-Pro Accuracy" aria_label="MMMU-Pro Accuracy（%）：Qwen-VL-Chat 15.64，Qwen2-VL-7B 30.61，Qwen2.5-VL-7B 35.4，Qwen3-VL-8B 41.39，Qwen3.5-9B 49.31。" %}
+        </td>
       </tr>
       <tr id="mmmu-pro-citation" class="benchmark-citation-row" hidden>
         <td colspan="5">
@@ -1852,6 +1865,12 @@ Video Understanding
   Object.keys(window.buildHallucinationOptions).forEach(function (key) {
     window["buildHallucination_" + key] = window.buildHallucinationOptions[key];
   });
+  window.buildMMMUQwenOption = (
+    {% include charts/mmmu-qwen.chart.js %}
+  ).mmmu;
+  window.buildMMMUProQwenOption = (
+    {% include charts/mmmu-qwen.chart.js %}
+  ).mmmuPro;
   window.buildRealWorldQAOption = (
     {% include charts/realworldqa-qwen.chart.js %}
   );
